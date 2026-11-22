@@ -88,6 +88,12 @@
           <span class="text-xs font-semibold text-emerald-800">累計實際花費（雲端實記）</span>
           <span class="text-sm font-bold text-emerald-700" id="actualTotalDisplay">¥0 / NT$0</span>
         </div>
+        <div class="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+          <span class="text-[11px] text-slate-500">🗺️ 行程點位可一鍵匯出至 Google 我的地圖</span>
+          <button type="button" id="exportMyMapsBtn" class="min-h-[32px] px-2.5 py-1 rounded-lg bg-sky-50 text-sky-700 border border-sky-200 text-xs font-semibold active:scale-95 transition">
+            📥 匯出 My Maps CSV
+          </button>
+        </div>
       </div>
 
       <!-- Quick Alert Banner -->
@@ -673,6 +679,417 @@
       '溫泉': 'bg-teal-100 text-teal-800'
     };
 
+    const LOC_META = {
+      "d1-0": {
+            "addr": "New Chitose Airport, Hokkaido, Japan",
+            "nextLeg": {
+                  "icon": "🚌",
+                  "text": "入境後至 1F 搭機場連絡巴士（約 65–74 分）",
+                  "tm": "transit"
+            }
+      },
+      "d1-1": {
+            "addr": "Susukino, Chuo Ward, Sapporo, Hokkaido",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "下車步行 約 5 分",
+                  "tm": "walking"
+            }
+      },
+      "d1-2": {
+            "addr": "北海道札幌市中央区南3条西5丁目16 ホテルビスタ札幌大通",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "沿狸小路拱廊步行 約 6 分（450m）",
+                  "tm": "walking"
+            }
+      },
+      "d1-3": {
+            "addr": "Majisand, Minami 2 Jonishi 1 Chome, Chuo Ward, Sapporo",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "沿狸小路拱廊步行 約 2 分（150m）",
+                  "tm": "walking"
+            }
+      },
+      "d1-4": {
+            "addr": "本陣狸大明神社 札幌市中央区南3条西5丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 3 分（250m）",
+                  "tm": "walking"
+            }
+      },
+      "d1-5": {
+            "addr": "スープカレー Suage+ 札幌市中央区南4条西5丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 4 分（300m）",
+                  "tm": "walking"
+            }
+      },
+      "d1-6": {
+            "addr": "GELATERIA La Giostra 札幌市中央区南3条西7丁目",
+            "nextLeg": null
+      },
+      "d2-0": {
+            "addr": "札幌ステラプレイス 札幌市中央区北5条西2丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "站前步行 約 5 分（350m）",
+                  "tm": "walking"
+            }
+      },
+      "d2-1": {
+            "addr": "奥芝商店 駅前創成寺 札幌市中央区北4条西1丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 6 分（450m）",
+                  "tm": "walking"
+            }
+      },
+      "d2-2": {
+            "addr": "雪印パーラー 札幌本店 札幌市中央区北2条西3丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 3 分（200m）",
+                  "tm": "walking"
+            }
+      },
+      "d2-3": {
+            "addr": "北菓楼 札幌本館 札幌市中央区北1条西5丁目",
+            "nextLeg": {
+                  "icon": "🚇",
+                  "text": "大通地下街步行約 10 分或地鐵 1 站至薄野",
+                  "tm": "transit"
+            }
+      },
+      "d2-4": {
+            "addr": "成吉思汗 大黒屋 札幌市中央区南4条西2丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 5 分（350m）",
+                  "tm": "walking"
+            }
+      },
+      "d2-5": {
+            "addr": "パフェ、珈琲、酒、佐藤 札幌市中央区南1条西2丁目",
+            "nextLeg": null
+      },
+      "d3-0": {
+            "addr": "定山渓湯の町バス停 札幌市南区定山渓温泉",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "下車步行 約 2 分",
+                  "tm": "walking"
+            }
+      },
+      "d3-1": {
+            "addr": "北海道札幌市南区定山渓温泉西4丁目356 J・glacée",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "溫泉街步行 約 3 分（200m）",
+                  "tm": "walking"
+            }
+      },
+      "d3-2": {
+            "addr": "紅葉亭 札幌市南区定山渓温泉西4丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 8 分（600m）",
+                  "tm": "walking"
+            }
+      },
+      "d3-3": {
+            "addr": "北海道札幌市南区定山渓温泉東4丁目319 tocchan cafe",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行至定山溪神社前站 約 4 分",
+                  "tm": "walking"
+            }
+      },
+      "d3-4": {
+            "addr": "定山渓神社前バス停 札幌市南区定山渓温泉東3丁目",
+            "nextLeg": {
+                  "icon": "🚌",
+                  "text": "路線巴士 12H 約 10–15 分",
+                  "tm": "transit"
+            }
+      },
+      "d3-5": {
+            "addr": "北海道札幌市南区定山渓608-2 豊平峡温泉",
+            "nextLeg": {
+                  "icon": "🚌",
+                  "text": "17:00 河童 Liner 末班車直達薄野（約 65 分）",
+                  "tm": "transit"
+            }
+      },
+      "d3-6": {
+            "addr": "北海道札幌市南区定山渓608-2 豊平峡温泉",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "薄野下車步行 約 5 分",
+                  "tm": "walking"
+            }
+      },
+      "d3-7": {
+            "addr": "麺屋 雪風 すすきの本店 札幌市中央区南7条西4丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 7 分（550m）",
+                  "tm": "walking"
+            }
+      },
+      "d3-8": {
+            "addr": "酒と銀シャリ せいす 札幌市中央区南2条西6丁目",
+            "nextLeg": null
+      },
+      "d4-0": {
+            "addr": "北海道札幌市中央区北11条西22丁目4-1 北のグルメ亭",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行至 JR 桑園站 約 9 分（700m）",
+                  "tm": "walking"
+            }
+      },
+      "d4-1": {
+            "addr": "JR Otaru Station, Hokkaido, Japan",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行至堺町通 約 12 分（或計程車 4 分）",
+                  "tm": "walking"
+            }
+      },
+      "d4-2": {
+            "addr": "北菓楼 小樽本館 北海道小樽市堺町7-22",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 8 分（600m）",
+                  "tm": "walking"
+            }
+      },
+      "d4-3": {
+            "addr": "北海道小樽市住ノ江1丁目5-1 アンデリス",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行 約 12 分（或計程車 4 分）",
+                  "tm": "walking"
+            }
+      },
+      "d4-4": {
+            "addr": "北海道小樽市色内1丁目2-17 小樽芸術村 ステンドグラス美術館",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行至運河淺草橋 約 3 分（200m）",
+                  "tm": "walking"
+            }
+      },
+      "d4-5": {
+            "addr": "小樽運河 北海道小樽市港町5",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行回 JR 小樽站 約 10 分（750m）",
+                  "tm": "walking"
+            }
+      },
+      "d4-6": {
+            "addr": "JR Otaru Station, Hokkaido, Japan",
+            "nextLeg": null
+      },
+      "d5-0": {
+            "addr": "旭山動物園 北海道旭川市東旭川町倉沼",
+            "nextLeg": {
+                  "icon": "🚌",
+                  "text": "專車於札幌站解散後步行 約 4 分（300m）",
+                  "tm": "walking"
+            }
+      },
+      "d5-1": {
+            "addr": "札幌かに本家 札幌駅前本店 札幌市中央区北3条西2丁目1-18",
+            "nextLeg": null
+      },
+      "d6-0": {
+            "addr": "北海道神宮 札幌市中央区宮ケ丘474",
+            "nextLeg": {
+                  "icon": "🚇",
+                  "text": "地鐵東西線 円山公園➔大通＋步行（約 22 分）",
+                  "tm": "transit"
+            }
+      },
+      "d6-1": {
+            "addr": "北海道庁旧本庁舎 札幌市中央区北3条西6丁目",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行至北大校園 約 12 分（或計程車 4 分）",
+                  "tm": "walking"
+            }
+      },
+      "d6-2": {
+            "addr": "北大マルシェ Cafe & Labo 札幌市北区北9条西5丁目",
+            "nextLeg": {
+                  "icon": "🚇",
+                  "text": "地鐵南北線 札幌➔大通（約 15 分）",
+                  "tm": "transit"
+            }
+      },
+      "d6-3": {
+            "addr": "大通公園 札幌市中央区大通西",
+            "nextLeg": {
+                  "icon": "🚃",
+                  "text": "市電至ロープウェイ入口＋免費接駁（約 30 分）",
+                  "tm": "transit"
+            }
+      },
+      "d6-4": {
+            "addr": "札幌もいわ山ロープウェイ 札幌市中央区伏見5丁目3-7",
+            "nextLeg": {
+                  "icon": "🚃",
+                  "text": "市電返回狸小路／Hotel Vista（約 25 分）",
+                  "tm": "transit"
+            }
+      },
+      "d6-5": {
+            "addr": "北海道札幌市中央区南3条西5丁目16 ホテルビスタ札幌大通",
+            "nextLeg": null
+      },
+      "d7-0": {
+            "addr": "北海道札幌市中央区南3条西5丁目16 ホテルビスタ札幌大通",
+            "nextLeg": {
+                  "icon": "🚇",
+                  "text": "地鐵南北線至 JR 札幌站（約 10 分）",
+                  "tm": "transit"
+            }
+      },
+      "d7-1": {
+            "addr": "JR Noboribetsu Station, Hokkaido, Japan",
+            "nextLeg": {
+                  "icon": "🚌",
+                  "text": "道南巴士上登別溫泉街（約 15 分）",
+                  "tm": "transit"
+            }
+      },
+      "d7-2": {
+            "addr": "登別地獄谷 北海道登別市登別温泉町",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "溫泉街步行至飯店 約 8 分（600m）",
+                  "tm": "walking"
+            }
+      },
+      "d7-3": {
+            "addr": "北海道登別市登別温泉町29 ホテルゆもと登別",
+            "nextLeg": null
+      },
+      "d8-0": {
+            "addr": "北海道登別市登別温泉町29 ホテルゆもと登別",
+            "nextLeg": {
+                  "icon": "🚌",
+                  "text": "對面搭道南巴士往 JR 登別站（約 15 分）",
+                  "tm": "transit"
+            }
+      },
+      "d8-1": {
+            "addr": "JR Hakodate Station, Hokkaido, Japan",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "JR 函館站步行 約 3 分（250m）",
+                  "tm": "walking"
+            }
+      },
+      "d8-2": {
+            "addr": "北海道函館市若松町6-3 ホテルリソル函館",
+            "nextLeg": {
+                  "icon": "🚃",
+                  "text": "市電 函館駅前➔十字街＋步行（約 12 分）",
+                  "tm": "transit"
+            }
+      },
+      "d8-3": {
+            "addr": "金森赤レンガ倉庫 北海道函館市末広町14-12",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行至函館山纜車站 約 10 分（上坡，冷可搭計程車 4 分）",
+                  "tm": "walking"
+            }
+      },
+      "d8-4": {
+            "addr": "函館山ロープウェイ 北海道函館市元町19-7",
+            "nextLeg": null
+      },
+      "d9-0": {
+            "addr": "函館朝市 北海道函館市若松町9-19",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行至摩周丸 約 4 分（或 JR 函館站搭特急往大沼 25 分）",
+                  "tm": "walking"
+            }
+      },
+      "d9-1": {
+            "addr": "函館市青函連絡船記念館摩周丸 北海道函館市若松町12",
+            "nextLeg": {
+                  "icon": "🚃",
+                  "text": "市電 函館駅前➔五稜郭公園前＋步行（約 25 分）",
+                  "tm": "transit"
+            }
+      },
+      "d9-2": {
+            "addr": "五稜郭タワー 北海道函館市五稜郭町43-9",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "步行至六花亭五稜郭店 約 5 分（350m）",
+                  "tm": "walking"
+            }
+      },
+      "d9-3": {
+            "addr": "六花亭 五稜郭店 北海道函館市五稜郭町27-6",
+            "nextLeg": {
+                  "icon": "🚌",
+                  "text": "公車或計程車 約 10 分（2.2km）",
+                  "tm": "transit"
+            }
+      },
+      "d9-4": {
+            "addr": "北海道函館市万代町16-25 酒ブティック越前屋",
+            "nextLeg": {
+                  "icon": "🚌",
+                  "text": "公車或計程車回五稜郭 約 10 分",
+                  "tm": "transit"
+            }
+      },
+      "d9-5": {
+            "addr": "湯の川温泉 松倉川河口 北海道函館市湯川町",
+            "nextLeg": {
+                  "icon": "🚃",
+                  "text": "市電 湯の川温泉➔五稜郭公園前（約 18 分）",
+                  "tm": "transit"
+            }
+      },
+      "d9-6": {
+            "addr": "北海道函館市本町4-7 函館海鮮居酒屋 魚まさ 五稜郭総本店",
+            "nextLeg": null
+      },
+      "d10-0": {
+            "addr": "函館朝市 北海道函館市若松町9-19",
+            "nextLeg": {
+                  "icon": "🚶",
+                  "text": "回飯店取行李至函館站前搭帝產巴士（約 3 分）",
+                  "tm": "walking"
+            }
+      },
+      "d10-1": {
+            "addr": "函館空港 北海道函館市高松町511",
+            "nextLeg": {
+                  "icon": "✈️",
+                  "text": "機場報到登機（約 2 小時前）",
+                  "tm": "transit"
+            }
+      },
+      "d10-2": {
+            "addr": "函館空港 北海道函館市高松町511",
+            "nextLeg": null
+      }
+};
+
     const GAS_URL = 'https://script.google.com/macros/s/AKfycbwDMqSvB_RNqohpC2Iy0nN-Lf-C31u42rPakVFYilB-YfSWMzjXb7GBYzUQYkzK5xBy/exec';
     const API_TOKEN = 'hkd2027-sync';
 
@@ -1151,6 +1568,22 @@
               </div>
               ${editorHtml}
             </div>
+            ${(() => {
+              const meta = LOC_META[itemId];
+              const nextItem = d.items[idx + 1];
+              if (!meta || !meta.nextLeg || !nextItem) return '';
+              const nextMeta = LOC_META[`d${d.day}-${idx + 1}`];
+              const orig = meta.addr || it.map || it.name;
+              const dest = (nextMeta && nextMeta.addr) || nextItem.map || nextItem.name;
+              const tm = meta.nextLeg.tm || 'transit';
+              const dirUrl = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(orig)}&destination=${encodeURIComponent(dest)}&travelmode=${tm}`;
+              return `
+                <div class="flex items-center justify-between gap-2 px-3 py-1.5 mx-2 rounded-lg bg-sky-50/70 border border-dashed border-sky-200 text-[11px] text-sky-900">
+                  <span class="font-medium leading-snug">↓ ${meta.nextLeg.icon} ${meta.nextLeg.text}</span>
+                  <a href="${dirUrl}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center px-2 py-0.5 rounded-md bg-white text-sky-700 border border-sky-300 font-semibold shadow-sm">🧭 路線</a>
+                </div>
+              `;
+            })()}
           `;
         }).join('');
 
@@ -1252,9 +1685,24 @@
                 <div class="text-xs font-bold text-sky-700">Day ${d.day} · ${d.date} · ${d.area}</div>
                 <h2 class="text-base font-bold text-slate-900">${d.title}</h2>
               </div>
-              <div class="text-right shrink-0">
-                ${dayEstJpy > 0 ? `<div class="text-[11px] text-slate-500">預估 ¥${dayEstJpy.toLocaleString()}</div>` : ''}
-                ${hasDayAct ? `<div class="text-xs font-bold text-emerald-700">實花 ${dayActStr}</div>` : ''}
+              <div class="flex items-center gap-2 shrink-0">
+                ${(() => {
+                  const pts = d.items.map((it, idx) => {
+                    const m = LOC_META[`d${d.day}-${idx}`];
+                    return (m && m.addr) || it.map || '';
+                  }).filter(Boolean);
+                  const uniq = pts.filter((p, i) => i === 0 || p !== pts[i - 1]);
+                  if (uniq.length < 2) return '';
+                  const origin = encodeURIComponent(uniq[0]);
+                  const dest = encodeURIComponent(uniq[uniq.length - 1]);
+                  const wps = uniq.slice(1, -1).map(encodeURIComponent).join('|');
+                  const routeUrl = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${dest}${wps ? '&waypoints=' + wps : ''}&travelmode=transit`;
+                  return `<a href="${routeUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center min-h-[32px] px-2.5 py-1 rounded-lg bg-white text-sky-700 border border-sky-300 text-[11px] font-semibold shadow-sm">🗺️ 本日路線</a>`;
+                })()}
+                <div class="text-right">
+                  ${dayEstJpy > 0 ? `<div class="text-[11px] text-slate-500">預估 ¥${dayEstJpy.toLocaleString()}</div>` : ''}
+                  ${hasDayAct ? `<div class="text-xs font-bold text-emerald-700">實花 ${dayActStr}</div>` : ''}
+                </div>
               </div>
             </div>
             ${brkHtml}
@@ -1411,7 +1859,41 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
+    function exportMyMapsCsv() {
+      const esc = (v) => '"' + String(v || '').replace(/"/g, '""') + '"';
+      const rows = [['名稱', '地址', '天數', '時間', '類別', '營業與備註', '官網連結']];
+      DAYS.forEach(d => {
+        d.items.forEach((it, idx) => {
+          const m = LOC_META[`d${d.day}-${idx}`];
+          const addr = (m && m.addr) || it.map || '';
+          if (!addr) return;
+          const desc = [it.hours ? `營業：${it.hours}` : '', it.note || ''].filter(Boolean).join('｜');
+          rows.push([
+            `D${d.day} ${it.name}`,
+            addr,
+            `Day ${d.day} (${d.date})`,
+            it.time,
+            it.cat,
+            desc,
+            it.url || ''
+          ]);
+        });
+      });
+      const csv = '\uFEFF' + rows.map(r => r.map(esc).join(',')).join('\r\n');
+      const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'hokkaido_2027_mymaps.csv';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+
     document.addEventListener('click', (e) => {
+      if (e.target.closest('#exportMyMapsBtn')) {
+        exportMyMapsCsv();
+        return;
+      }
       if (e.target.closest('#syncBtn')) {
         loadFromCloud();
         return;
