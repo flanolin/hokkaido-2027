@@ -96,6 +96,56 @@
         </div>
       </div>
 
+      <!-- 10-Day Master Overview Table -->
+      <details class="bg-white border border-slate-200 rounded-2xl p-3 shadow-sm" open>
+        <summary class="cursor-pointer flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-bold text-slate-900">
+          <span>📋 10 天行程每日重點大總表（點擊天數可快篩）</span>
+          <span class="text-[11px] font-semibold text-sky-700">展開 / 收合 ▾</span>
+        </summary>
+        <div class="mt-2.5 divide-y divide-slate-100 text-xs">
+          <div data-day="1" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/8 (五)</span>
+            <span class="text-slate-700">到日本、逛街（狸小路・Suage+・La Giostra）</span>
+          </div>
+          <div data-day="2" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/9 (六)</span>
+            <span class="text-slate-700">場外市場、Stellar Place、UNIQLO、GU；15:00～紅磚廳舍、雪印、北菓樓；成吉思汗、聖代</span>
+          </div>
+          <div data-day="3" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/10 (日)</span>
+            <span class="text-slate-700">豐平峽（定山溪）、麵屋雪風、SEIS 居酒屋</span>
+          </div>
+          <div data-day="4" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/11 (一)</span>
+            <span class="text-slate-700">北海道神宮（成人禮）、小樽</span>
+          </div>
+          <div data-day="5" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/12 (二)</span>
+            <span class="text-slate-700">旭川一日遊（✅ Klook 已訂）、螃蟹本家</span>
+          </div>
+          <div data-day="6" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/13 (三)</span>
+            <span class="text-slate-700">茨戶川冰上釣魚（✅ KKday 已訂）、奧芝商店、北海道大學、寄大行李</span>
+          </div>
+          <div data-day="7" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/14 (四)</span>
+            <span class="text-slate-700">登別、地獄谷、溫泉一泊二食</span>
+          </div>
+          <div data-day="8" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/15 (五)</span>
+            <span class="text-slate-700">函館、金森倉庫、函館山夜景</span>
+          </div>
+          <div data-day="9" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/16 (六)</span>
+            <span class="text-slate-700">函館朝市、五稜郭、六花亭、越前屋、冬花火</span>
+          </div>
+          <div data-day="10" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
+            <span class="shrink-0 font-bold text-sky-700 w-16">1/17 (日)</span>
+            <span class="text-slate-700">函館採買、回台灣</span>
+          </div>
+        </div>
+      </details>
+
       <!-- Quick Alert Banner -->
       <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3 text-xs text-amber-900 leading-relaxed">
         <span class="font-bold">⚠️ 行程與支付重點提醒：</span>札幌住宿已定 <span class="font-semibold">Hotel Vista Sapporo Odori</span>（薄野／狸小路 5 丁目）。<span class="font-semibold">Suage+ 本店、麵屋雪風、定山溪紅葉亭</span>均不收信用卡，請備妥現金；<span class="font-semibold">函館越前屋試飲</span>需準備 ¥100 硬幣。
@@ -476,15 +526,15 @@
       {
         day: 2,
         date: '01/09 (六)',
-        title: '場外市場早午餐 ➔ 站前補裝備 ＆ 經典甜點燒肉',
+        title: '場外市場 ➔ 站前商場採買 ➔ 15:00 紅磚・雪印・北菓樓 ➔ 燒肉聖代',
         area: '札幌桑園・站前・大通・薄野',
         items: [
           { time: '08:30 - 10:30', name: '札幌場外市場 － 北のグルメ亭（北之美味亭）', cat: '美食', hours: '07:00–15:00（全年無休）', note: '場外市場老字號海鮮食堂（提供中央區飯店免費接駁或 JR 桑園站步行 8 分）。吃烤帝王蟹、海鮮丼！', costJpy: 6500, url: 'https://www.kitanogurume.co.jp/zh-tw/', map: 'Kitano Gurume Tei Sapporo' },
-          { time: '11:00 - 12:30', name: 'STELLAR PLACE ＆ 東急百貨 UNIQLO 旗艦店', cat: '購物', hours: '商場 10:00–20:00（無固定公休）', note: '先留在市區確認保暖裝備，室內連通補齊發熱衣與雪地防寒配件（為隔天定山溪做準備）。', costJpy: 0, map: 'Sapporo Stellar Place' },
-          { time: '12:45 - 13:30', name: '北海道廳舊本廳舍（紅磚廳舍）', cat: '景點', hours: '外觀 24 小時免費拍攝（無休）', note: '依約定「僅拍正門外觀，不入內參觀」，拍完雪景紅磚即走。', costJpy: 0, map: 'Former Hokkaido Government Office' },
-          { time: '14:00 - 15:00', name: '雪印 Parlor 札幌本店', cat: '甜點', hours: '10:00–19:00（L.O. 18:30・僅歲末年初休）', note: '必吃昭和天皇御用「Snow Royal」冰淇淋。', costJpy: 2400, url: 'https://www.gltjp.com/zh-hant/directory/item/13764/', map: 'Snow Brand Parlor Sapporo' },
-          { time: '15:15 - 16:30', name: '北菓樓 札幌本館', cat: '甜點', hours: '賣店 10:00–18:00（無休）/ 咖啡廳 11:00–16:00（週二休）', note: '安藤忠雄改建古蹟，現場有試吃！必買夢不思議泡芙、北菓樓米果綜合包。', costJpy: 2500, url: 'https://www.visit-hokkaido.jp/tw/spot/detail_12970.html', map: 'Kitakaro Sapporo Honkan' },
-          { time: '17:30 - 19:30', name: '成吉思汗 大黑屋（札幌薄野分店）', cat: '美食', hours: '一–五 17:00–23:30 / 六日 16:00–23:30（無休）', note: '【可先線上預約／現場有抽號機領整理券】必點新鮮小羔羊肩里肌。', costJpy: 9500, url: 'https://www.bigfang.tw/blog/post/jingisukan-daikokuya-sapporo1go', map: 'Daikokuya Jingisukan Sapporo' },
+          { time: '11:00 - 14:45', name: '札幌 Stellar Place（EAST 1F/2F/B1F）＆ APIA 地下街 ＆ 東急 UNIQLO／GU', cat: '購物', hours: '商場 10:00–20:00（無固定公休）', note: '室內連通暖和好逛！重點鎖定 Stellar Place EAST 棟、APIA 地下街及東急 UNIQLO／GU 補齊保暖裝備。', costJpy: 0, map: 'Sapporo Stellar Place' },
+          { time: '15:00 - 15:30', name: '北海道廳舊本廳舍（紅磚廳舍）', cat: '景點', hours: '外觀 24 小時免費拍攝（無休）', note: '依約定「僅拍正門外觀，不入內參觀」，拍完雪景紅磚即走。', costJpy: 0, map: 'Former Hokkaido Government Office' },
+          { time: '15:35 - 16:25', name: '雪印 Parlor 札幌本店', cat: '甜點', hours: '10:00–19:00（L.O. 18:30・僅歲末年初休）', note: '必吃昭和天皇御用「Snow Royal」冰淇淋。', costJpy: 2400, url: 'https://www.gltjp.com/zh-hant/directory/item/13764/', map: 'Snow Brand Parlor Sapporo' },
+          { time: '16:30 - 17:30', name: '北菓樓 札幌本館', cat: '甜點', hours: '賣店 10:00–18:00（無休）/ 咖啡廳 11:00–16:00（週二休）', note: '安藤忠雄改建古蹟（註：咖啡廳 16:00 打烊，此時段逛賣店現場試吃、買夢不思議泡芙與開拓米果）。', costJpy: 2500, url: 'https://www.visit-hokkaido.jp/tw/spot/detail_12970.html', map: 'Kitakaro Sapporo Honkan' },
+          { time: '18:00 - 19:45', name: '成吉思汗 大黑屋（札幌薄野分店）', cat: '美食', hours: '一–五 17:00–23:30 / 六日 16:00–23:30（無休）', note: '【可先線上預約／現場有抽號機領整理券】必點新鮮小羔羊肩里肌。', costJpy: 9500, url: 'https://www.bigfang.tw/blog/post/jingisukan-daikokuya-sapporo1go', map: 'Daikokuya Jingisukan Sapporo' },
           { time: '20:00 - 21:15', name: '芭菲、咖啡、酒、佐藤（收尾聖代）', cat: '甜點', hours: '日–四 13:00–24:00 / 五六 13:00–01:00（無休）', note: '必點「鹽味焦糖與開心果」聖代，體驗札幌夜聖代文化。', costJpy: 3800, url: 'https://hokkaido.letsgojp.com/archives/565323/', map: 'Parfait Coffee Liquor Sato Sapporo' }
         ]
       },
@@ -526,7 +576,7 @@
         title: '旭山動物園 ＋ 雪上活動 ＋ 森林精靈露台一日遊',
         area: '旭川・美瑛・富良野',
         items: [
-          { time: '07:45 - 19:15', name: 'KKday / Klook 札幌出發一日遊專車', cat: '景點', hours: '旭山動物園 10:30–15:30（僅 12/30–1/1 休園）', note: '連休後平日人最少！串聯「旭山動物園（11:00 企鵝散步）」＋「四季彩之丘（雪上摩托車）」＋「森林精靈露台」。若遇大雪取消可與 Day 6 對調。', costJpy: 18000, url: 'https://www.kkday.com/zh-hk/product/135996-hokkaido-sapporo-asahiyama-zoo-biei-blue-pond-tour-japan', map: 'Asahiyama Zoo' },
+          { time: '07:50 - 18:50', name: '✅ Klook 旭山動物園＋美瑛＋四季彩之丘＋森林精靈露台一日遊（已訂 NT$2,460）', cat: '景點', hours: '07:50 去程發車 – 18:50 回抵札幌（請提早 10 分鐘集合）', note: '【已訂妥 2 人團費 NT$2,460】集合點：大通西 1 丁目（1 Chome Odorinishi）。流程：旭山動物園 1h40m（企鵝散步）➔ 孤獨聖誕樹 10m（備案車覽 Ken&Mary 之樹）➔ 四季彩之丘／千代田牧場 1h10m（雪上摩托車現場自費：雙人共乘 ¥20,000／單人 ¥15,000）➔ 森林精靈露台 30m（限流備案拓真館）。', costJpy: 20000, url: 'https://www.klook.com/', map: '1 Chome Odorinishi, Chuo Ward, Sapporo, Hokkaido 060-0042' },
           { time: '19:30 - 21:15', name: '札幌かに本家（螃蟹本家）札幌站前本店', cat: '美食', hours: '11:30–22:00（L.O. 21:30・全年無休）', note: '【薄野店已永久歇業｜建議先線上預約】專車在札幌站解散步行 3–5 分即達，專人服務螃蟹會席料理！', costJpy: 16000, url: 'https://www.kani-honke.co.jp/post/%E6%9C%AD%E5%B9%8C%E3%81%8B%E3%81%AB%E6%9C%AC%E5%AE%B6-%E6%9C%AD%E5%B9%8C%E9%A7%85%E5%89%8D%E6%9C%AC%E5%BA%97', map: 'Sapporo Kani Honke Sapporo Ekimae' }
         ]
       },
@@ -536,9 +586,9 @@
         title: '茨戶川冰上釣魚 ➔ 奧芝商店 ➔ 北大午茶 ＆ 寄大行李',
         area: '茨戶川・札幌站・北大・大通',
         items: [
-          { time: '08:50 - 12:30', name: '茨戶川 冰上釣西太公魚半日體驗（含札幌站北口接送）', cat: '景點', hours: '冬季 12 月下旬–3 月初旬｜午前場 08:50–12:30（約 3.5 小時）', note: '防風暖帳篷＋現炸西太公魚天婦羅，約 ¥7,000–¥9,000/人（符合 R08 ≤ ¥15,000）。若遇冰層過薄或暴風雪取消，改室內備案：札幌啤酒博物館／白色戀人公園。', costJpy: 16000, url: 'https://www.dolphins.gr.jp/sapporo-wakasagi/', map: 'Barato River Sapporo' },
-          { time: '12:45 - 14:00', name: '奧芝商店 駅前創成寺（湯咖哩午餐）', cat: '美食', hours: '11:00–15:00、17:00–21:00（無固定公休）', note: '冰釣在札幌站北口下車步行 5 分即達！可刷卡/PayPay，招牌鮮蝦高湯×宗谷黑牛漢堡排。', costJpy: 4500, url: 'https://www.bring-you.info/zh-tw/soup-curry-okushiba', map: 'Okushiba Shoten Ekimae Soseiji' },
-          { time: '14:30 - 16:30', name: '北海道大學 － 北大マルシェ Café & Labo', cat: '甜點', hours: '冬季 10:00–17:00（僅歲末年初休，週三正常營業）', note: '必買：北大牛乳布丁、年輪蛋糕、可麗露、發酵奶油蛋糕、紋別奶油霜蛋糕。', costJpy: 3500, url: 'https://marche-cafelabo.com/', map: 'Hokudai Marche Cafe & Labo' },
+          { time: '09:15 - 13:15', name: '✅ KKday 茨戶川冰上釣西太公魚半日體驗（已訂 NT$2,117）', cat: '景點', hours: '所需時間 4 小時（請於開始時間前 10 分鐘抵達集合）', note: '【已訂妥 2 人 NT$2,117】集合點：〒060-0808 札幌市北區北八條西 Lawson 札幌北8條西店前（札幌站北口西大廳出來直走往北步行 3 分鐘）。搭車 35–45 分至茨戶川暖帳篷冰釣＋現炸西太公魚天婦羅＋返回原集合點。', costJpy: 0, url: 'https://www.kkday.com/zh-tw/product/928306', map: 'Lawson Sapporo Kita 8-jo Nishi' },
+          { time: '13:20 - 14:30', name: '奧芝商店 駅前創成寺（湯咖哩午餐）', cat: '美食', hours: '11:00–15:00、17:00–21:00（無固定公休）', note: '冰釣於札幌站北口解散步行 5 分即達！可刷卡/PayPay，招牌鮮蝦高湯×宗谷黑牛漢堡排。', costJpy: 4500, url: 'https://www.bring-you.info/zh-tw/soup-curry-okushiba', map: 'Okushiba Shoten Ekimae Soseiji' },
+          { time: '14:45 - 16:45', name: '北海道大學 － 北大マルシェ Café & Labo', cat: '甜點', hours: '冬季 10:00–17:00（僅歲末年初休，週三正常營業）', note: '必買：北大牛乳布丁、年輪蛋糕、可麗露、發酵奶油蛋糕、紋別奶油霜蛋糕。', costJpy: 3500, url: 'https://marche-cafelabo.com/', map: 'Hokudai Marche Cafe & Labo' },
           { time: '17:00 - 18:30', name: '大通公園 ＆ 白色燈樹節 ＆ 地下街最後採買', cat: '景點', hours: '地下街 10:00–20:00 / 點燈 日落–22:00（無休）', note: '漫步光之回廊與地下街補齊札幌伴手禮。', costJpy: 0, map: 'Odori Park Sapporo' },
           { time: '19:30 - 20:30', name: 'Hotel Vista 櫃檯寄黑貓宅急便（2 大行李箱直寄函館）', cat: '交通', hours: '飯店櫃檯 24 小時可受理寄件', note: '前兩晚先寄出預留冬季天候緩衝（160 尺寸×2 約 ¥6,040），確保 Day 8 入住 Hotel Resol 函館前已送達！', costJpy: 6040, url: 'https://date.kuronekoyamato.co.jp/date/Main', map: 'Hotel Vista Sapporo Odori' }
         ]
@@ -632,14 +682,12 @@
     ];
 
     const BOOKINGS = [
-      { id: 'b1', name: 'KKday / Klook 旭川動物園＋雪上活動＋精靈露台一日遊', when: '出發前 1–2 個月預訂（建議選 01/12 週二）' },
       { id: 'b2', name: '定山溪 河童 Liner 號預約（去回程）', when: '去程 09:10 札幌（09:13 大通西1／09:18 薄野）➔ 10:06 定山溪湯之町；回程 17:00 豐平峽溫泉末班車，最晚 01/09 (六) 17:00 前預約（ネット割 ¥1,460/人）' },
       { id: 'b3', name: '成吉思汗 大黑屋（札幌薄野分店）訂位', when: '預計 01/09 (六) 晚餐，建議提前 1 個月預約' },
       { id: 'b4', name: '狸小路 SEIS 居酒屋訂位', when: '預計 01/10 (日) 晚上，假日建議先訂位' },
       { id: 'b5', name: 'JR 北海道特急指定席（札幌➔登別➔函館）', when: '乘車日 1 個月前（12 月中旬）於 JR 官網劃位' },
       { id: 'b6', name: '黑貓宅急便寄送大行李（札幌 ➔ 函館飯店）', when: '01/13 (三) 晚上於 Hotel Vista 櫃檯寄出（預留冬季天候緩衝）' },
-      { id: 'b7', name: '札幌かに本家（螃蟹本家 札幌站前本店）訂位', when: '預計 01/12 (二) 19:30 晚餐，建議提前於官網或 KKday 預約' },
-      { id: 'b8', name: '茨戶川 冰上釣西太公魚半日體驗預約（含札幌站接送）', when: '預計 01/13 (三) 上午場 08:50–12:30，建議出發前 1 個月預訂' }
+      { id: 'b7', name: '札幌かに本家（螃蟹本家 札幌站前本店）訂位', when: '預計 01/12 (二) 19:30 晚餐，建議提前於官網或 KKday 預約' }
     ];
 
 
@@ -821,10 +869,10 @@
             "nextLeg": null
       },
       "d5-0": {
-            "addr": "旭山動物園 北海道旭川市東旭川町倉沼",
+            "addr": "1 Chome Odorinishi, Chuo Ward, Sapporo, Hokkaido 060-0042",
             "nextLeg": {
                   "icon": "🚌",
-                  "text": "專車於札幌站解散後步行 約 4 分（300m）",
+                  "text": "18:50 返抵大通／札幌站後步行至站前本店（約 10 分）",
                   "tm": "walking"
             }
       },
@@ -1073,10 +1121,10 @@
             "nextLeg": null
       },
       "d6-0": {
-            "addr": "北海道石狩市生振 茨戸川 ワカサギ釣り",
+            "addr": "北海道札幌市北区北8条西 ローソン札幌北8条西店",
             "nextLeg": {
-                  "icon": "🚐",
-                  "text": "接駁車返抵札幌站北口後步行 約 5 分（400m）",
+                  "icon": "🚶",
+                  "text": "冰釣返回札幌站北口後步行至奧芝商店 約 5 分（400m）",
                   "tm": "walking"
             }
       },
