@@ -56,7 +56,7 @@
           🏨 住宿
         </button>
         <button type="button" data-tab="excluded" class="tab-btn min-h-[38px] rounded-xl text-xs font-semibold transition px-1 py-1.5 leading-tight bg-slate-800 text-slate-300 hover:bg-slate-700">
-          🚫 剔除
+          🚫 剔除備用
         </button>
         <button type="button" data-tab="rules" class="tab-btn min-h-[38px] rounded-xl text-xs font-semibold transition px-1 py-1.5 leading-tight bg-slate-800 text-slate-300 hover:bg-slate-700">
           📜 規則
@@ -153,18 +153,6 @@
 
       <!-- Day Cards Container -->
       <div id="itineraryList" class="space-y-4"></div>
-
-      <!-- Backup Spots Card -->
-      <details class="bg-white rounded-2xl p-4 shadow-sm border border-sky-200 space-y-2.5" open>
-        <summary class="cursor-pointer flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h3 class="text-sm font-bold text-slate-900">🧭 各區備案景點（彈性替換 / 防風雪室內備援）</h3>
-            <p class="text-[11px] text-slate-500 mt-0.5">札幌・定山溪・小樽・登別・函館 精選備案（依 R12 僅列 Google 地圖）</p>
-          </div>
-          <span class="text-[11px] font-bold text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-0.5 rounded-full" id="backupSpotsCount">11 處 ▾</span>
-        </summary>
-        <div id="backupSpotsList" class="space-y-2 pt-2"></div>
-      </details>
     </section>
 
     <!-- TAB 2: MUST-EAT CHECKLIST -->
@@ -183,18 +171,6 @@
       </div>
       <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5" id="foodFilterBar"></div>
       <div id="foodList" class="space-y-3"></div>
-
-      <!-- Backup Restaurants Card -->
-      <div class="bg-white rounded-2xl p-4 shadow-sm border border-amber-200 space-y-2.5">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <h3 class="text-sm font-bold text-slate-900">🍽️ 備用餐廳（候補口袋名單）</h3>
-            <p class="text-[11px] text-slate-500 mt-0.5">未排入固定行程，現場客滿、想換口味或臨時加場時直接導航前往</p>
-          </div>
-          <span class="text-[11px] font-bold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full" id="backupFoodCount">2 間</span>
-        </div>
-        <div id="backupFoodList" class="space-y-2"></div>
-      </div>
 
       <!-- Dual-City Coverage Card -->
       <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 space-y-2">
@@ -454,13 +430,48 @@
       </div>
     </section>
 
-    <!-- TAB: EXCLUDED ITEMS -->
+    <!-- TAB: EXCLUDED & BACKUP ITEMS -->
     <section id="panel-excluded" class="tab-panel hidden space-y-3">
-      <div class="bg-white rounded-2xl p-4 shadow-sm border border-rose-200">
-        <h2 class="text-base font-bold text-slate-900">🚫 剔除項目紀錄（保留地區標示）</h2>
-        <p class="text-xs text-slate-500 mt-0.5">凡從原行程移除的餐廳、景點或體驗皆移入此分頁留存，並標註城市與小地區。</p>
+      <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 space-y-1">
+        <h2 class="text-base font-bold text-slate-900">🚫 剔除與備用總覽（Day 1–10 全覆蓋）</h2>
+        <p class="text-xs text-slate-500 leading-relaxed">統一收錄「各區備用景點」「各區備用餐廳」與「已剔除項目」，依 R02 嚴禁刪除任何移出項目，依 R12 僅附 Google 地圖連結。</p>
       </div>
-      <div id="excludedList" class="space-y-2.5"></div>
+
+      <!-- Section 1: Backup Spots -->
+      <details class="bg-white rounded-2xl p-4 shadow-sm border border-sky-200 space-y-2.5" open>
+        <summary class="cursor-pointer flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">🧭 各區備用景點（防風雪 / 彈性替換）</h3>
+            <p class="text-[11px] text-slate-500 mt-0.5">涵蓋 Day 1–10 札幌・小樽・定山溪・登別・函館</p>
+          </div>
+          <span class="text-[11px] font-bold text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-0.5 rounded-full" id="backupSpotsCount">12 處 ▾</span>
+        </summary>
+        <div id="backupSpotsList" class="space-y-2 pt-2"></div>
+      </details>
+
+      <!-- Section 2: Backup Restaurants -->
+      <details class="bg-white rounded-2xl p-4 shadow-sm border border-amber-200 space-y-2.5" open>
+        <summary class="cursor-pointer flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">🍽️ 各區備用餐廳（平價在地 / 多品項口袋名單）</h3>
+            <p class="text-[11px] text-slate-500 mt-0.5">涵蓋 Day 1–10，現場客滿或想換口味時直接導航</p>
+          </div>
+          <span class="text-[11px] font-bold text-amber-800 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full" id="backupFoodCount">12 間 ▾</span>
+        </summary>
+        <div id="backupFoodList" class="space-y-2 pt-2"></div>
+      </details>
+
+      <!-- Section 3: Excluded Items -->
+      <details class="bg-white rounded-2xl p-4 shadow-sm border border-rose-200 space-y-2.5" open>
+        <summary class="cursor-pointer flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">🚫 已剔除項目紀錄（避雷與歷史留存）</h3>
+            <p class="text-[11px] text-slate-500 mt-0.5">凡從原行程移出之項目皆保留於此，標註城市與小地區</p>
+          </div>
+          <span class="text-[11px] font-bold text-rose-800 bg-rose-50 border border-rose-200 px-2.5 py-0.5 rounded-full" id="excludedCount">8 處 ▾</span>
+        </summary>
+        <div id="excludedList" class="space-y-2.5 pt-2"></div>
+      </details>
     </section>
 
     <!-- TAB: RULES -->
@@ -1525,23 +1536,133 @@
   {
     "id": "bf1",
     "area": "札幌",
-    "subArea": "二條市場",
+    "subArea": "二條市場（D3/D6）",
     "mealType": "早午餐/正餐",
     "name": "食事処 ながもり（Kitchen Nagamori）",
-    "addr": "北海道札幌市中央区南3条東1丁目8 食事処ながもり",
-    "hours": "07:00–14:00（週二公休・2026/11/30 查證）",
-    "detail": "二條市場當地居民愛店！魚舖直營，海鮮丼與烤魚定食極豐富（螃蟹味噌湯、海膽干貝甜蝦丼），離 Hotel Vista 步行約 8 分鐘。",
+    "addr": "〒060-0053 北海道札幌市中央区南3条東1丁目8",
+    "hours": "07:00–14:00（週二公休）",
+    "detail": "二條市場魚舖直營在地愛店，海鮮丼與烤魚定食極豐富，離 Hotel Vista 步行約 8 分鐘。",
     "mapUrl": "https://maps.app.goo.gl/5MSF7wqTS7o2HSxg6"
+  },
+  {
+    "id": "bf3",
+    "area": "札幌",
+    "subArea": "狸小路6丁目（D1/D4/D6）",
+    "mealType": "平價居酒屋/正餐",
+    "name": "瑠玖＆魚平（るっく＆うおへい）",
+    "addr": "〒060-0062 北海道札幌市中央区南2条西6丁目",
+    "hours": "一–五 11:30–14:30、16:00–22:30（L.O. 21:45）／六日 11:30–22:30（僅 12/31–1/1 休）",
+    "detail": "離飯店步行 2 分！在地人氣平價海鮮居酒屋，4 種小菜自取＋魚雜湯無限續（⚠️建議備現金），2 人約 ¥3,500–¥5,000。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Rukku+and+Uohei+Sapporo"
+  },
+  {
+    "id": "bf4",
+    "area": "札幌",
+    "subArea": "薄野・狸小路（D1/D4/D6）",
+    "mealType": "平價串燒/洋食",
+    "name": "串鳥 すすきの西5丁目店（或びっくりドンキー狸小路店）",
+    "addr": "〒064-0804 北海道札幌市中央区南4条西5丁目10-1",
+    "hours": "串鳥 16:30–23:30 無休（附吸菸室）／びっくりドンキー 08:00–22:30 無休",
+    "detail": "札幌國民平價多品項選擇！串鳥享免費熱雞湯＋蘿蔔泥配串燒釜飯；びっくりドンキー主打木盤漢堡排沙拉餐，2 人約 ¥2,500–¥4,500。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Kushidori+Susukino+Nishi+5+chome"
+  },
+  {
+    "id": "bf5",
+    "area": "札幌",
+    "subArea": "札幌站（D3/D5/D6）",
+    "mealType": "平價正餐",
+    "name": "十勝豚丼 いっぴん（Stellar Place 6F）",
+    "addr": "〒060-0005 北海道札幌市中央区北5条西2丁目5 ステラプレイス 6F",
+    "hours": "11:00–22:00（L.O. 21:30・無休）",
+    "detail": "可刷卡／IC 卡；炭烤香甜豬肉丼可加點豬肉湯（豚汁）、溫泉蛋、小菜沙拉套餐，2 人約 ¥2,600–¥3,400。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Tokachi+Butadon+Ippin+Stellar+Place+Sapporo"
+  },
+  {
+    "id": "bf6",
+    "area": "小樽",
+    "subArea": "小樽運河（D2）",
+    "mealType": "午/晚餐",
+    "name": "小樽倉庫 No.1（小樽啤酒）",
+    "addr": "〒047-0007 北海道小樽市港町5-4",
+    "hours": "11:00–22:00（L.O. 21:00・無休）",
+    "detail": "可刷卡；百年運河石造倉庫德式酒館，看完青之運河喝現釀啤酒配德式香腸拼盤與料理，2 人約 ¥5,000–¥7,000。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Warehouse+No+1"
+  },
+  {
+    "id": "bf7",
+    "area": "小樽",
+    "subArea": "堺町通（D2）",
+    "mealType": "午餐",
+    "name": "海鮮丼屋 小樽ポセイ丼 堺町総本店",
+    "addr": "〒047-0027 北海道小樽市堺町4-9",
+    "hours": "11:00–18:00（L.O. 17:30・歲末年初休）",
+    "detail": "可刷卡／無現金；就在堺町通上，若籔半售完可改吃海鮮丼配爐端現烤扇貝，2 人約 ¥4,000–¥5,500。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Otaru+Poseidon+Main+Shop"
+  },
+  {
+    "id": "bf8",
+    "area": "定山溪",
+    "subArea": "溫泉街（D4）",
+    "mealType": "午餐/輕食",
+    "name": "喫茶＆輕食 フランセ（或山ノ風マチ 雨ノ日と雪ノ日）",
+    "addr": "〒061-2302 北海道札幌市南区定山渓温泉東4丁目306-1",
+    "hours": "フランセ 10:30–17:00（週日休，週一營業）／雨ノ日と雪ノ日 10:00–18:00",
+    "detail": "若紅葉亭蕎麥麵售完或不想排隊，週一有開的定山溪備援！フランセ供應炸豬排咖哩、義大利麵與三明治；雨之日供應現烤披薩＋熱湯。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Cafe+Francais+Jozankei"
+  },
+  {
+    "id": "bf9",
+    "area": "登別",
+    "subArea": "登別極樂通（D7）",
+    "mealType": "午餐",
+    "name": "PIZZERIA ASTRA（或溫泉市場）",
+    "addr": "〒059-0551 北海道登別市登別温泉町60",
+    "hours": "ASTRA 11:00–16:00、17:00–21:00（週二三休，週四營業）／溫泉市場 11:00–21:00",
+    "detail": "登別石窯現烤披薩配莫札瑞拉沙拉與鬼傳說精釀啤酒（2 人約 ¥3,500–¥4,500）；溫泉市場供應閻魔炒麵與炭烤活貝。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=PIZZERIA+ASTRA+Noboribetsu"
+  },
+  {
+    "id": "bf10",
+    "area": "函館",
+    "subArea": "元町・灣區（D8）",
+    "mealType": "午/晚餐",
+    "name": "五島軒 本店 雪河亭（或函館ビヤホール）",
+    "addr": "〒040-0053 北海道函館市末広町4-5",
+    "hours": "五島軒 11:30–15:00、17:00–20:30（週二休）／函館ビヤホール 11:30–21:30 無休",
+    "detail": "可刷卡；1879 年明治洋食老舖，提供咖哩、漢堡排配沙拉湯品的完整洋食套餐，距金森倉庫與纜車站步行可達。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Gotoken+Main+Branch+Restaurant+Sekkatei+Hakodate"
+  },
+  {
+    "id": "bf11",
+    "area": "函館",
+    "subArea": "函館站前（D8/D10）",
+    "mealType": "午/晚餐",
+    "name": "函館ダイニング 雅家 駅前本店",
+    "addr": "〒040-0063 北海道函館市若松町8-14",
+    "hours": "11:30–15:00、17:00–23:30（無休）",
+    "detail": "可刷卡；Hotel Resol 步行 3 分，午間刺身／烤魚／煮魚膳皆附白飯、味噌湯、小菜與鱈魚子，2 人約 ¥3,500–¥4,800。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Hakodate+Dining+Gaya+Ekimae"
+  },
+  {
+    "id": "bf12",
+    "area": "函館",
+    "subArea": "函館站前（D8/D10）",
+    "mealType": "午/晚餐",
+    "name": "迴轉壽司 根室花丸 Kiralis 函館店",
+    "addr": "〒040-0063 北海道函館市若松町20-1 キラリス函館 B1F",
+    "hours": "11:00–22:00（L.O. 21:45・無休）",
+    "detail": "可刷卡；飯店步行 2 分，可抽號碼牌免現場罰站，握壽司＋炸雞＋茶碗蒸＋蟹湯品項豐富，2 人約 ¥4,500–¥5,500。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nemuro+Hanamaru+Kiralis+Hakodate"
   },
   {
     "id": "bf2",
     "area": "函館",
-    "subArea": "五稜郭",
+    "subArea": "五稜郭（D9）",
     "mealType": "正餐/晚餐",
     "name": "成吉思汗 大黑屋 函館五稜郭店",
-    "addr": "北海道函館市本町23-5 第7LC館1F 成吉思汗大黒屋",
+    "addr": "〒040-0011 北海道函館市本町23-5 第7LC館1F",
     "hours": "16:00–23:30（L.O. 23:00・不定休）",
-    "detail": "若札幌未吃到或想二訪之雙城備案，離 Day 9 晚餐魚まさ步行僅 3 分鐘。",
+    "detail": "雙城備案烤羊肉，離 Day 9 晚餐魚まさ步行僅 3 分鐘。",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Daikokuya+Jingisukan+Hakodate+Goryokaku"
   }
 ];
@@ -1550,9 +1671,9 @@
   {
     "id": "bs1",
     "area": "札幌",
-    "subArea": "狸小路",
+    "subArea": "狸小路（D1/D3/D5/D6）",
     "name": "AOAO SAPPORO 水族館",
-    "addr": "北海道札幌市中央区南2条西3丁目20 moyuk SAPPORO 4F-6F",
+    "addr": "〒060-0062 北海道札幌市中央区南2条西3丁目20 moyuk SAPPORO",
     "hours": "10:00–22:00（無休）",
     "detail": "飯店步行 3 分！都會型企鵝與數位藝術水族館，暴風雪或晚上無聊時的完美室內備案。",
     "map": "AOAO SAPPORO"
@@ -1560,9 +1681,9 @@
   {
     "id": "bs2",
     "area": "札幌",
-    "subArea": "苗穗",
+    "subArea": "苗穗（D6）",
     "name": "札幌啤酒博物館",
-    "addr": "北海道札幌市東区北7条東9丁目1-1 札幌啤酒博物館",
+    "addr": "〒065-8633 北海道札幌市東区北7条東9丁目1-1",
     "hours": "11:00–17:30（週一休，遇假日順延）",
     "detail": "JR 苗穗站步行 8 分／Ario 正對面；明治紅磚建築免費參觀＋3 款現釀啤酒付費試飲。",
     "map": "Sapporo Beer Museum"
@@ -1570,39 +1691,19 @@
   {
     "id": "bs3",
     "area": "札幌",
-    "subArea": "西區發寒",
+    "subArea": "西區發寒（D3）",
     "name": "AEON MALL 札幌發寒店（1F niko and ...）",
     "addr": "〒063-0828 北海道札幌市西区発寒8条12丁目1-1",
     "hours": "10:00–21:00（無休）",
-    "detail": "距白色戀人公園計程車僅 4 分；若 Day 3 APIA 沒逛足可順訪，全室內暖氣好逛。",
+    "detail": "距白色戀人公園計程車僅 4 分；若想逛大間 niko and ... 旗艦店可順訪，全室內暖氣。",
     "map": "AEON MALL Sapporo-Hassamu"
-  },
-  {
-    "id": "bs4",
-    "area": "定山溪",
-    "subArea": "溫泉西2",
-    "name": "山ノ風マチ（Yamanokaze Machi）",
-    "addr": "北海道札幌市南区定山渓温泉西2丁目1 山ノ風マチ",
-    "hours": "10:00–17:00（各店週二或週三休，週一營業）",
-    "detail": "森林系文青聚落，集結足湯麵包、雨之日與雪之日冰淇淋、洋菓子店，風雪大可室內串連。",
-    "map": "Yamanokaze Machi Jozankei"
-  },
-  {
-    "id": "bs5",
-    "area": "定山溪",
-    "subArea": "溫泉東3",
-    "name": "定山溪旅遊諮詢處 ＆ 定山源泉公園足湯",
-    "addr": "北海道札幌市南区定山渓温泉東3丁目212",
-    "hours": "諮詢處 09:00–17:00（12/29–1/3 休）／公園足湯免費",
-    "detail": "可索取河童集章地圖、在定山源泉公園泡免費足湯與煮溫泉蛋。",
-    "map": "Jozankei Tourist Information Center"
   },
   {
     "id": "bs6",
     "area": "小樽",
-    "subArea": "信香町",
+    "subArea": "信香町（D2）",
     "name": "田中酒造 龜甲藏",
-    "addr": "北海道小樽市信香町2-2 田中酒造 亀甲蔵",
+    "addr": "〒047-0016 北海道小樽市信香町2-2",
     "hours": "09:05–17:55（無休）",
     "detail": "南小樽站步行 7 分！1899 年歷史石造酒藏，免費見學＋多款甘口／季節清酒免費試飲。",
     "map": "Tanaka Sake Brewing Kikkogura Otaru"
@@ -1610,19 +1711,39 @@
   {
     "id": "bs7",
     "area": "小樽",
-    "subArea": "色內",
+    "subArea": "色內（D2）",
     "name": "小樽藝術村 似鳥美術館／舊三井銀行小樽支店",
-    "addr": "北海道小樽市色内1丁目3-10 旧三井銀行小樽支店",
+    "addr": "〒047-0031 北海道小樽市色内1丁目3-10",
     "hours": "冬季 10:00–17:00（週三休）",
     "detail": "就在花窗玻璃美術館旁，可購聯票在暖氣室內欣賞歷史銀行建築與名畫。",
     "map": "Former Mitsui Bank Otaru Branch"
   },
   {
+    "id": "bs4",
+    "area": "定山溪",
+    "subArea": "溫泉西2（D4）",
+    "name": "山ノ風マチ（Yamanokaze Machi）",
+    "addr": "〒061-2303 北海道札幌市南区定山渓温泉西2丁目1",
+    "hours": "10:00–17:00（各店週二或週三休，週一營業）",
+    "detail": "森林系文青聚落，集結足湯麵包、雨之日與雪之日冰淇淋、洋菓子店，風雪大可室內串連。",
+    "map": "Yamanokaze Machi Jozankei"
+  },
+  {
+    "id": "bs5",
+    "area": "定山溪",
+    "subArea": "溫泉東3（D4）",
+    "name": "定山溪旅遊諮詢處 ＆ 定山源泉公園足湯",
+    "addr": "〒061-2302 北海道札幌市南区定山渓温泉東3丁目212",
+    "hours": "諮詢處 09:00–17:00（12/29–1/3 休）／公園足湯免費",
+    "detail": "可索取河童集章地圖、在定山源泉公園泡免費足湯與煮溫泉蛋。",
+    "map": "Jozankei Tourist Information Center"
+  },
+  {
     "id": "bs8",
     "area": "登別",
-    "subArea": "溫泉街",
+    "subArea": "溫泉街（D7）",
     "name": "登別熊牧場",
-    "addr": "北海道登別市登別温泉町224 のぼりべつクマ牧場",
+    "addr": "〒059-0551 北海道登別市登別温泉町224",
     "hours": "09:30–16:30（無休）",
     "detail": "溫泉街搭纜車 7 分上山，近距離看蝦夷棕熊與愛努文化館，門票含來回纜車（可刷卡）。",
     "map": "Noboribetsu Bear Park"
@@ -1630,9 +1751,9 @@
   {
     "id": "bs9",
     "area": "登別",
-    "subArea": "中登別",
+    "subArea": "中登別（D7）",
     "name": "登別伊達時代村",
-    "addr": "北海道登別市中登別町53-1 登別伊達時代村",
+    "addr": "〒059-0553 北海道登別市中登別町53-1",
     "hours": "冬季 09:00–16:00（無休）",
     "detail": "道南巴士往登別站途中，江戶忍者與花魁室內劇場表演，風雪大不適合久走地獄谷時替換。",
     "map": "Noboribetsu Date Jidaimura"
@@ -1640,9 +1761,9 @@
   {
     "id": "bs10",
     "area": "函館",
-    "subArea": "元町",
+    "subArea": "元町（D8）",
     "name": "函館市舊英國領事館",
-    "addr": "北海道函館市元町33-14 函館市旧イギリス領事館",
+    "addr": "〒040-0054 北海道函館市元町33-14",
     "hours": "冬季 09:00–17:00（無固定休）",
     "detail": "市電末廣町站步行 5 分，開港歷史展館＋室內英式下午茶室，逛元町遇大雪可就近躲避。",
     "map": "Old British Consulate of Hakodate"
@@ -1650,12 +1771,22 @@
   {
     "id": "bs11",
     "area": "函館",
-    "subArea": "湯之川",
+    "subArea": "湯之川（D9）",
     "name": "函館市熱帶植物園（猴子泡溫泉）",
-    "addr": "北海道函館市湯川町3丁目1-15 函館市熱帯植物園",
+    "addr": "〒042-0932 北海道函館市湯川町3丁目1-15",
     "hours": "冬季 09:30–16:30（12/29–1/1 休）",
     "detail": "距冬花火海灘步行 3 分！12–5 月限定看日本獼猴泡溫泉＋熱帶溫室避寒。",
     "map": "Hakodate Tropical Botanical Garden"
+  },
+  {
+    "id": "bs12",
+    "area": "函館",
+    "subArea": "函館站前（D9/D10）",
+    "name": "函館市青函連絡船紀念館 摩周丸",
+    "addr": "〒040-0063 北海道函館市若松町12",
+    "hours": "冬季 09:00–17:00（最終入館 16:00・無固定休）",
+    "detail": "JR 函館站步行 4 分全室內鐵道海運歷史館（¥500/人），大沼公園遇風雪或 Day 10 退房後躲雪首選。",
+    "map": "Hakodate Mashumaru"
   }
 ];
 
@@ -3311,7 +3442,7 @@
       const box = document.getElementById('backupFoodList');
       const cnt = document.getElementById('backupFoodCount');
       if (!box) return;
-      if (cnt) cnt.textContent = `${BACKUP_FOOD.length} 間`;
+      if (cnt) cnt.textContent = `${BACKUP_FOOD.length} 間 ▾`;
       box.innerHTML = BACKUP_FOOD.map(b => `
         <div class="p-3 rounded-xl bg-amber-50/40 border border-amber-200/80 space-y-1.5">
           <div class="flex items-center gap-1.5 flex-wrap">
@@ -3331,6 +3462,8 @@
 
     function renderExcludedList() {
       const container = document.getElementById('excludedList');
+      const ecnt = document.getElementById('excludedCount');
+      if (ecnt) ecnt.textContent = `${EXCLUDED_ITEMS.length} 處 ▾`;
       if (!container) return;
       container.innerHTML = EXCLUDED_ITEMS.map(item => `
         <div class="bg-white rounded-2xl p-3.5 shadow-sm border border-rose-200 space-y-1.5">
