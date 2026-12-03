@@ -109,15 +109,15 @@
           </div>
           <div data-day="2" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/9 (六)</span>
-            <span class="text-slate-700">場外市場、Stellar Place、UNIQLO、GU；15:00～紅磚廳舍、雪印、北菓樓；山小屋成吉思汗、聖代</span>
+            <span class="text-slate-700">小樽完整一日遊（籔半蕎麥麵・堺町通・Un délice・花窗玻璃・青之運河・迴轉壽司待定）＋ 佐藤聖代</span>
           </div>
           <div data-day="3" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/10 (日)</span>
-            <span class="text-slate-700">北海道神宮（成人禮振袖）、小樽、AEON 發寒店（彈性）</span>
+            <span class="text-slate-700">場外市場、北海道神宮（成人禮振袖）、白色戀人公園、站前商場（APIA niko and ...）、紅磚・雪印・北菓樓、山小屋</span>
           </div>
           <div data-day="4" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/11 (一)</span>
-            <span class="text-slate-700">豐平峽（定山溪）、麵屋雪風、SEIS 居酒屋</span>
+            <span class="text-slate-700">定山溪（紅葉亭・週一咖啡待定）、豐平峽雪見溫泉、麵屋雪風、SEIS 居酒屋（22:00 前早睡）</span>
           </div>
           <div data-day="5" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/12 (二)</span>
@@ -125,23 +125,23 @@
           </div>
           <div data-day="6" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/13 (三)</span>
-            <span class="text-slate-700">茨戶川冰上釣魚（✅ KKday 已訂）、奧芝商店、北大、Ario 札幌（Workman Girl）、寄大行李</span>
+            <span class="text-slate-700">茨戶川冰上釣魚（✅ KKday 已訂）、奧芝商店、北大、Ario 札幌（Workman Girl）、晚餐待定、寄大行李</span>
           </div>
           <div data-day="7" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/14 (四)</span>
-            <span class="text-slate-700">登別、地獄谷、溫泉一泊二食</span>
+            <span class="text-slate-700">登別午餐待定、地獄谷、溫泉一泊二食</span>
           </div>
           <div data-day="8" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/15 (五)</span>
-            <span class="text-slate-700">函館、金森倉庫、函館山夜景</span>
+            <span class="text-slate-700">登別提早搭巴士➔函館（午晚餐待定）、金森倉庫、函館山夜景</span>
           </div>
           <div data-day="9" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/16 (六)</span>
-            <span class="text-slate-700">函館朝市、五稜郭、六花亭、越前屋、冬花火</span>
+            <span class="text-slate-700">函館朝市、五稜郭味彩、六花亭、越前屋、冬花火、魚まさ</span>
           </div>
           <div data-day="10" class="day-pill cursor-pointer py-1.5 flex items-baseline gap-2 hover:bg-slate-50 rounded px-1">
             <span class="shrink-0 font-bold text-sky-700 w-16">1/17 (日)</span>
-            <span class="text-slate-700">函館採買、回台灣</span>
+            <span class="text-slate-700">函館採買、帝產巴士往機場、回台灣</span>
           </div>
         </div>
       </details>
@@ -153,6 +153,18 @@
 
       <!-- Day Cards Container -->
       <div id="itineraryList" class="space-y-4"></div>
+
+      <!-- Backup Spots Card -->
+      <details class="bg-white rounded-2xl p-4 shadow-sm border border-sky-200 space-y-2.5" open>
+        <summary class="cursor-pointer flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900">🧭 各區備案景點（彈性替換 / 防風雪室內備援）</h3>
+            <p class="text-[11px] text-slate-500 mt-0.5">札幌・定山溪・小樽・登別・函館 精選備案（依 R12 僅列 Google 地圖）</p>
+          </div>
+          <span class="text-[11px] font-bold text-sky-800 bg-sky-50 border border-sky-200 px-2.5 py-0.5 rounded-full" id="backupSpotsCount">11 處 ▾</span>
+        </summary>
+        <div id="backupSpotsList" class="space-y-2 pt-2"></div>
+      </details>
     </section>
 
     <!-- TAB 2: MUST-EAT CHECKLIST -->
@@ -302,7 +314,7 @@
         <div class="p-3 rounded-xl bg-rose-50 border border-rose-200 space-y-1">
           <div class="text-xs sm:text-sm font-bold text-rose-950">❌ 北海道樂享周遊券（¥4,500 選 3 項）➔ 不建議購買</div>
           <p class="text-xs text-slate-700 leading-relaxed">
-            目前行程僅涵蓋「豐平峽溫泉入浴（¥1,300）」一項，五稜郭塔與函館山纜車均不在名單內，買券會倒虧 ¥3,200（除非額外加排 AOAO 水族館＋藻岩山纜車）。
+            目前行程僅涵蓋「豐平峽溫泉入浴（¥1,300）」一項，五稜郭塔與函館山纜車均不在名單內，買券會倒虧 ¥3,200。
           </p>
         </div>
 
@@ -313,15 +325,15 @@
             <li>• <span class="font-semibold">麵屋 雪風（薄野本店）</span>：僅現金／PayPay（不收信用卡）。</li>
             <li>• <span class="font-semibold">定山溪 紅葉亭</span>：不收信用卡，建議備妥現金。</li>
             <li>• <span class="font-semibold">函館 酒ブティック 越前屋</span>：2F 試飲機務必自備 <span class="font-bold">¥100 硬幣</span>。</li>
-            <li>• <span class="font-semibold">小樽三角市場</span>：部分小攤位偏好現金，建議預留現鈔。</li>
+            <li>• <span class="font-semibold">道南巴士（登別站⇄溫泉街）</span>：不支援 Suica/Kitaca，僅收現金（NA/NB 班次支援 VISA 感應）。</li>
           </ul>
         </div>
 
         <div class="p-3 rounded-xl bg-purple-50 border border-purple-200 space-y-1">
           <div class="text-xs sm:text-sm font-bold text-purple-950">🎫 整理券 / 預約提醒</div>
           <ul class="text-xs text-slate-700 space-y-1 leading-relaxed">
-            <li>• <span class="font-semibold">滝波食堂（小樽三角市場）</span>：有現場順番待ち受付（整理券），先抽號再逛市場。</li>
-            <li>• <span class="font-semibold">成吉思汗 大黑屋</span>：可先線上預約；現場亦有抽號機領取整理券。</li>
+            <li>• <span class="font-semibold">生ラムジンギスカン 山小屋（薄野）</span>：全店 25 席，TableCheck 純訂位限 16:00，晚間建議提前訂套餐或提早現場候位。</li>
+            <li>• <span class="font-semibold">小樽 籔半蕎麥麵</span>：週末午餐不接受訂位，建議 11:15 開門前抵達候位。</li>
             <li>• <span class="font-semibold">Suage+ 本店 / 麵屋雪風</span>：無預約也無整理券，需現場排隊。</li>
           </ul>
         </div>
@@ -337,43 +349,39 @@
             <span class="font-semibold">首選（免轉乘）：</span>搭「新千歲機場連絡巴士（札幌都心便）」直達 <span class="font-semibold">南3条すすきの / すすきの</span>（¥1,500/人、65–74 分），下車步行約 5 分即達飯店。<br />
             <span class="font-semibold">備案（JR）：</span>快速 Airport 至札幌（¥1,230）＋地鐵南北線至薄野/大通（¥210）。
           </p>
-          <a href="https://www.chuo-bus.co.jp/feature/airport/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[40px] px-3 py-1.5 mt-1 text-xs font-semibold rounded-lg bg-indigo-600 text-white">
-            中央巴士機場線資訊 ↗
-          </a>
         </div>
 
         <div class="p-3 rounded-xl bg-sky-50 border border-sky-200 space-y-1.5">
-          <div class="text-sm font-bold text-sky-950">01/10 (日) 北海道神宮 ➔ 小樽（中午抵達）＆ 末班車</div>
+          <div class="text-sm font-bold text-sky-950">01/09 (六) 札幌 ⇄ 小樽完整一日遊 ＆ 末班車</div>
           <p class="text-xs text-slate-700 leading-relaxed">
-            <span class="font-semibold">去程：</span>JR 札幌站搭函館本線 1 站（3 分鐘、¥210）至 <span class="font-semibold">JR 桑園站</span>，步行 8–10 分到場外市場吃烤螃蟹早午餐；約 11:10 走回桑園站搭 JR 函館本線直達小樽（約 40 分鐘），<span class="font-semibold">12:00 左右抵達小樽</span>。
+            <span class="font-semibold">去程：</span>JR 札幌站搭快速 Airport／函館本線直達小樽（約 35–45 分，單程 ¥800/人），步行 3 分即達籔半蕎麥麵。
           </p>
           <p class="text-xs text-slate-700 leading-relaxed">
-            <span class="font-semibold">小樽回札幌末班車：</span>快速 Airport 末班 <span class="font-bold text-rose-700">19:27</span>（20:01 抵）；普通列車 <span class="font-bold text-rose-700">22:31</span>（23:17 抵）、最終末班車 <span class="font-bold text-rose-700">23:08</span>（23:53 抵札幌）。
+            <span class="font-semibold">小樽回札幌末班車：</span>快速列車至晚間班次密集；普通列車至 <span class="font-bold text-rose-700">22:31</span>、最終末班 <span class="font-bold text-rose-700">23:08</span>（南小樽站亦可直接上車返札幌）。
           </p>
-          <a href="https://www.navitime.co.jp/diagram/depArrTimeList?departure=00003724&arrival=00002928&line=00000227&updown=1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[40px] px-3 py-1.5 mt-1 text-xs font-semibold rounded-lg bg-sky-600 text-white">
-            查看小樽→札幌 JR 時刻表 ↗
-          </a>
         </div>
 
         <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 space-y-1.5">
           <div class="text-sm font-bold text-emerald-950">01/11 (一) 定山溪 ＆ 豐平峽溫泉直達巴士</div>
           <p class="text-xs text-slate-700 leading-relaxed">
-            搭乘預約制 <span class="font-semibold">河童 Liner 號（かっぱライナー号）</span>：JR 札幌站前 27 號乘車處出發，首班 <span class="font-bold">09:10</span>、豐平峽溫泉回程末班 <span class="font-bold">17:00</span>，單程 ¥1,700（約 60–70 分鐘）。<span class="font-semibold text-emerald-900">最晚需於前一天 17:00 前完成預約</span>。
+            搭乘預約制 <span class="font-semibold">河童 Liner 號（かっぱライナー号）</span>：大通西 1（09:13）／薄野（09:18）直達定山溪湯之町（10:06）；豐平峽溫泉回程末班 <span class="font-bold">17:00</span>（18:05 抵薄野）。網路預約享 ネット割 <span class="font-bold">¥1,460/人</span>（來回 2 人 ¥5,840）。<span class="font-semibold text-emerald-900">最晚 01/10 (日) 17:00 前完成預約</span>。
           </p>
-          <a href="https://www.gltjp.com/zh-hant/directory/item/13932/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[40px] px-3 py-1.5 mt-1 text-xs font-semibold rounded-lg bg-emerald-700 text-white">
-            河童 Liner 號指南 ↗
+          <a href="https://www.jotetsu.co.jp/bus/kappa_liner/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[40px] px-3 py-1.5 mt-1 text-xs font-semibold rounded-lg bg-emerald-700 text-white">
+            河童 Liner 號預約 ↗
           </a>
         </div>
 
         <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
           <div class="text-sm font-bold text-slate-900">🎫 JR 車票單買明細（❌ 不需買 JR Pass）</div>
-          <p class="text-xs text-slate-600">5 日券預購 ¥22,000（札幌-登別 4 日券 ¥10,000 不含函館），全程單買僅約 ¥14,090–¥18,720/人，單買省更多！</p>
+          <p class="text-xs text-slate-600">5 日券預購 ¥22,000（札幌-登別 4 日券 ¥10,000 不含函館），全程單買僅約 ¥17,970/人，2 人現省 ¥8,060！</p>
           <ul class="text-xs text-slate-700 space-y-1">
-            <li>• 01/08 機場 ➔ 札幌（巴士 ¥1,500 或 JR ¥1,230/人）</li>
-            <li>• 01/11 札幌 ➔ 桑園 ➔ 小樽 ⇄ 札幌：約 ¥1,810/人</li>
+            <li>• 01/08 機場 ➔ 札幌（連絡巴士 ¥1,500/人）</li>
+            <li>• 01/09 札幌 ⇄ 小樽（單程 ¥800/人，來回 ¥1,600/人）</li>
             <li>• 01/14 札幌 ➔ 登別（特急北斗／鈴蘭指定席）：¥4,890/人</li>
-            <li>• 01/15 登別 ➔ 函館（特急北斗指定席）：¥7,390/人</li>
-            <li>• 01/16（若去大沼公園來回）：約 ¥3,400/人（不去更省）</li>
+            <li>• 01/15 登別 ➔ 函館（特急北斗指定席）：<span class="font-semibold">¥7,790/人</span>（09:20 提早搭道南巴士往登別站）</li>
+            <li>• 01/16（若去大沼公園來回）：¥3,400/人（不去更省）</li>
+            <li>• 01/17 函館站前 ➔ 函館機場（帝產巴士）：<span class="font-semibold">¥700/人</span>（支援現金／信用卡感應）</li>
+            <li>• 市區點到點交通（地鐵、市電、定鐵 12H、神宮計程車、函館 1 日券與冬季備用）：2 人合計預算 <span class="font-semibold">¥11,500</span></li>
           </ul>
         </div>
       </div>
@@ -402,7 +410,6 @@
             </div>
             <p class="text-xs text-slate-700">狸小路 5 丁目步行 1 分｜15㎡ 三點分離式衛浴｜總計 <span class="font-bold">¥64,600</span>（約 ¥10,767/晚）</p>
             <div class="flex gap-2 pt-1">
-              <a href="https://odori.hotel-vista.jp/ja/rooms" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-700 underline">官網</a>
               <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Vista+Sapporo+Odori" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-600 underline">地圖</a>
             </div>
           </div>
@@ -418,9 +425,7 @@
               <span class="font-semibold">早餐提醒：</span>2F 餐廳「ポプラ」和洋自助（07:00–09:30，和食為主）；若想吃西式麵包可至 08:00 開門的 adex BAKERY&amp;CAFE。
             </p>
             <div class="flex gap-3 pt-1 flex-wrap">
-              <a href="https://travel.yahoo.co.jp/00001873/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-rose-700 underline">Yahoo!トラベル 訂房 ↗</a>
-              <a href="https://yumoto-noboribetu.com/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-700 underline">官網 ↗</a>
-              <a href="https://www.adexinn.com/ja-bakerycafe" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-600 underline">adex 咖啡廳 ↗</a>
+              <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Yumoto+Noboribetsu" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-600 underline">地圖</a> <a href="https://www.google.com/maps/search/?api=1&query=adex+BAKERY%26CAFE+Noboribetsu" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-600 underline">adex 咖啡廳地圖</a>
             </div>
           </div>
 
@@ -433,7 +438,6 @@
               JR 函館站步行 3 分、門口即市電站、對面即函館朝市｜15㎡ 全室「脫鞋式」溫馨設計、大廳免費迎賓飲料吧（至 24:00）｜總計 <span class="font-bold">¥12,740</span>（約 ¥6,370/晚）。
             </p>
             <div class="flex gap-2 pt-1">
-              <a href="https://zh-cht.www.resol-hotel.jp/hakodate/" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-sky-700 underline">官網</a>
               <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Resol+Hakodate" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-600 underline">地圖</a>
             </div>
           </div>
@@ -486,7 +490,7 @@
           <li>• <span class="font-semibold">作息與節奏：</span>喜歡早起（06:00–07:00 出門）避開人潮，討厭排隊。</li>
           <li>• <span class="font-semibold">泡澡與溫泉：</span>喜歡泡澡與泡溫泉，在意溫泉旅館<span class="font-semibold">男女湯是否相同與交換時間</span>（希望能兩邊都體驗到）。</li>
           <li>• <span class="font-semibold">用餐與早餐：</span>偏好餐廳<span class="font-semibold">安靜不吵雜</span>（排斥吵鬧的大廳百匯），並<span class="font-semibold">重視早餐品質</span>（不希望像商旅簡餐過於陽春，會在意登別是否有好吃早餐或烘焙咖啡廳）。</li>
-          <li>• <span class="font-semibold">飲食與清酒：</span>重視道地特色、B 級美食與地方名物；清酒偏好<span class="font-semibold">甘口、果香、輕爽順口</span>。</li>
+          <li>• <span class="font-semibold">飲食與清酒：</span>重視道地特色、B 級美食與地方名物；<span class="font-semibold text-sky-800">喜歡在地庶民美食，不一定要高單價餐廳，高單價可偶爾穿插但不要大部分正餐都是較高額餐廳</span>；清酒偏好<span class="font-semibold">甘口、果香、輕爽順口</span>。</li>
           <li>• <span class="font-semibold">CP 值與效率：</span>重視 CP 值（精算票券與折扣券）；購物能早買就早買。</li>
           <li>• <span class="font-semibold">移動與習慣：</span>Android 手機、喜歡共享單車／滑板車（雪地改地鐵或計程車）；<span class="font-semibold">有抽紙菸習慣</span>（需標出吸菸區）；偏好重點精煉＋地圖／官網連結。</li>
         </ul>
@@ -498,7 +502,7 @@
           <li>• <span class="font-semibold">看雪必做 3 件事：</span>打雪仗玩雪（積雪深厚安全地點）、拍美照（雪景與冬季點燈）、泡溫泉。</li>
           <li>• <span class="font-semibold">景點偏好與排除：</span><span class="font-semibold text-rose-700">不喜歡純觀賞性的日式庭園</span>；自然景點與逛街購物約 50/50（藥妝、地下街、伴手禮）；偏好北海道神宮、紅磚廳舍（僅拍外觀不入內）、小樽街區、場外市場與函館朝市。</li>
           <li>• <span class="font-semibold">作息與體力：</span>可配合早起，但<span class="font-semibold">每天下午一定要安排咖啡廳吃甜點、坐下休息</span>；零下戶外只接受短距離步行，遠或風大改搭計程車，偏好拱廊或室內連通動線。</li>
-          <li>• <span class="font-semibold">正餐與喝酒：</span>喜歡螃蟹、和牛、在地小吃、用餐喝點酒；<span class="font-semibold">不要螃蟹吃到飽或自助餐</span>，偏好專人服務會席料理或質感海鮮居酒屋單點現烤大蟹腳（如 Suage+、奧芝商店、大黑屋、麵屋雪風、SEIS 居酒屋、越前屋試飲）。</li>
+          <li>• <span class="font-semibold">正餐與喝酒：</span>喜歡螃蟹、和牛、在地小吃、用餐喝點酒；<span class="font-semibold">不要螃蟹吃到飽或自助餐</span>，偏好專人服務會席料理或質感海鮮居酒屋單點。<span class="font-semibold text-pink-800">不喜歡一餐內只吃單調的單一品項（例如只有麵與湯、配料很少的陽春拉麵風格），但若店家有其他副食可點選搭配亦可接受（例如拉麵店配煎餃或叉燒）</span>。</li>
           <li>• <span class="font-semibold">指定甜點與伴手禮：</span>Majisand、雪印 Parlor、La Giostra、佐藤夜聖代、北大 Café &amp; Labo、Un délice 布丁、定山溪蘋果派、大黑屋黑糖饅頭、北菓樓、六花亭五稜郭店。</li>
           <li>• <span class="font-semibold">住宿細節：</span>喜歡三點獨立型衛浴與舒適泡澡浴缸（如 Hotel Vista 札幌大通、fav HAKODATE）。</li>
         </ul>
@@ -506,252 +510,1465 @@
     </section>
   </main>
 
-  <script>
+    <script>
     const DAYS = [
+  {
+    "day": 1,
+    "date": "01/08 (五)",
+    "title": "抵達札幌 ➔ 狸小路美食夜",
+    "area": "新千歲・札幌薄野",
+    "items": [
       {
-        day: 1,
-        date: '01/08 (五)',
-        title: '抵達札幌 ➔ 狸小路美食夜',
-        area: '新千歲・札幌薄野',
-        items: [
-          { time: '09:15 - 14:05', name: '星宇 JX850 桃園 ➔ 新千歲', cat: '航班', note: '含 23kg 托運行李×2（已開票，總計 NT$40,480）。', costJpy: 0 },
-          { time: '14:50 - 16:00', name: '新千歲機場連絡巴士 ➔ 南3条すすきの/すすきの', cat: '交通', hours: '每日約 08:30–22:45（每 10–15 分一班・無休）', note: '¥1,500/人（約 65–74 分）免在札幌站換乘地鐵，直達薄野步行約 5 分到飯店！備案：JR ¥1,230＋地鐵 ¥210。', costJpy: 3000, url: 'https://www.chuo-bus.co.jp/feature/airport/', map: 'Susukino Station' },
-          { time: '16:10 - 16:40', name: 'Hotel Vista Sapporo Odori Check-in（已訂）', cat: '住宿', hours: 'Check-in 15:00 起 / Check-out 11:00（全年無休）', note: '狸小路 5 丁目旁，15㎡ 三點分離式衛浴，6 晚總計 ¥64,600。', costJpy: 64600, url: 'https://odori.hotel-vista.jp/ja/rooms', map: 'Hotel Vista Sapporo Odori' },
-          { time: '16:45 - 17:15', name: 'Majisand 水果三明治專賣店', cat: '美食', hours: '11:00–20:00（無休）', note: '狸小路 1 丁目。北海道鮮奶油×當季水果戚風吐司。', costJpy: 1500, url: 'https://majisand.shop/', map: 'Majisand Sapporo' },
-          { time: '17:20 - 18:15', name: '本陣狸大明神社 ＆ 狸小路散策', cat: '景點', hours: '神社 24 小時 / 商店街各店約 10:00–21:00（無休）', note: '狸小路 2 丁目拱廊，有屋頂不怕下雪。', costJpy: 0, map: 'Honjin Tanuki Daimyojin Shrine' },
-          { time: '18:30 - 20:00', name: '湯咖哩 Suage+ 本店', cat: '美食', hours: '一四 11:30–20:30 / 二三五 11:30–21:00 / 六日 11:00–21:00（無休）', note: '【僅收現金/PayPay・不收信用卡｜無預約無整理券】飯店步行約 3 分！必點脆皮知床雞肉串湯咖哩與炙燒起司飯（可免費加選柚子胡椒）。', costJpy: 3800, url: 'https://suage.info/stores/suage-plus/', map: 'Soup Curry Suage+ Sapporo' },
-          { time: '20:15 - 21:00', name: 'GELATERIA La Giostra 義式冰淇淋', cat: '甜點', hours: '僅週五・週六 20:00–24:00（週日–四公休）', note: '狸小路 7 丁目，推薦開心果與教皇之鹽。', costJpy: 1400, map: 'GELATERIA La Giostra Sapporo' },
-          { time: '21:15 / 22:30 睡', name: '🛏️ 返回 Hotel Vista 泡澡休息（建議 22:30 就寢）', cat: '住宿', note: '享受獨立大浴缸洗去搭機疲勞，養足精神迎接明天。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' }
-        ]
+        "time": "09:15 - 14:05",
+        "name": "星宇 JX850 桃園 ➔ 新千歲",
+        "cat": "航班",
+        "note": "含 23kg 托運行李×2（已開票，總計 NT$40,480）。",
+        "costJpy": 0
       },
       {
-        day: 2,
-        date: '01/09 (六)',
-        title: '場外市場 ➔ 站前商場採買 ➔ 15:00 紅磚・雪印・北菓樓 ➔ 山小屋聖代',
-        area: '札幌桑園・站前・大通・薄野',
-        items: [
-          { time: '08:00 出發', name: '🚪 離開 Hotel Vista 出發', cat: '交通', note: '預約飯店免費接駁車或搭 JR 至桑園站前往場外市場。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' },
-          { time: '08:30 - 10:30', name: '札幌場外市場 － 北のグルメ亭（北之美味亭）', cat: '美食', hours: '07:00–15:00（全年無休）', note: '場外市場老字號海鮮食堂（提供中央區飯店免費接駁或 JR 桑園站步行 8 分）。吃烤帝王蟹、海鮮丼！', costJpy: 6500, url: 'https://www.kitanogurume.co.jp/zh-tw/', map: 'Kitano Gurume Tei Sapporo' },
-          { time: '11:00 - 14:45', name: '札幌 Stellar Place（EAST 1F/2F/B1F）＆ APIA 地下街 ＆ 東急 UNIQLO／GU', cat: '購物', hours: '商場 10:00–20:00（無固定公休）', note: '室內連通暖和好逛！重點鎖定 Stellar Place EAST 棟、APIA 地下街（內有 niko and ... 女裝雜貨）及東急 UNIQLO／GU。', costJpy: 0, map: 'Sapporo Stellar Place' },
-          { time: '15:00 - 15:30', name: '北海道廳舊本廳舍（紅磚廳舍）', cat: '景點', hours: '外觀 24 小時免費拍攝（無休）', note: '依約定「僅拍正門外觀，不入內參觀」，拍完雪景紅磚即走。', costJpy: 0, map: 'Former Hokkaido Government Office' },
-          { time: '15:35 - 16:25', name: '雪印 Parlor 札幌本店', cat: '甜點', hours: '10:00–19:00（L.O. 18:30・僅歲末年初休）', note: '必吃昭和天皇御用「Snow Royal」冰淇淋。', costJpy: 2400, url: 'https://www.gltjp.com/zh-hant/directory/item/13764/', map: 'Snow Brand Parlor Sapporo' },
-          { time: '16:30 - 17:30', name: '北菓樓 札幌本館', cat: '甜點', hours: '賣店 10:00–18:00（無休）/ 咖啡廳 11:00–16:00（週二休）', note: '安藤忠雄改建古蹟（註：咖啡廳 16:00 打烊，此時段逛賣店現場試吃、買夢不思議泡芙與開拓米果）。', costJpy: 2500, url: 'https://www.visit-hokkaido.jp/tw/spot/detail_12970.html', map: 'Kitakaro Sapporo Honkan' },
-          { time: '18:00 - 19:45', name: '生ラムジンギスカン 山小屋（薄野）', cat: '美食', hours: '11:30–14:30（L.O. 14:00）、16:00–24:00（L.O. 23:30・無休）', note: '可刷卡｜25 席（TableCheck 純訂位限 16:00，晚間建議訂套餐或提早候位）。日文菜單有「四種肉拼盤」先點再加點；必點「特製もち」放鍋邊用羊油煎到膨脹微焦沾醬！', costJpy: 9500, url: 'https://suginome.jp/shop/yamagoya', map: 'Nama Lamb Jingisukan Yamagoya Sapporo' },
-          { time: '20:00 - 21:15', name: '芭菲、咖啡、酒、佐藤（收尾聖代）', cat: '甜點', hours: '日–四 13:00–24:00 / 五六 13:00–01:00（無休）', note: '必點「鹽味焦糖與開心果」聖代，體驗札幌夜聖代文化。', costJpy: 3800, url: 'https://hokkaido.letsgojp.com/archives/565323/', map: 'Parfait Coffee Liquor Sato Sapporo' },
-          { time: '21:30 / 22:30 睡', name: '🛏️ 返回 Hotel Vista 休息（建議 22:30 就寢）', cat: '住宿', note: '明天 08:00 才出門，可充裕休息。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' }
-        ]
+        "time": "14:50 - 16:00",
+        "name": "新千歲機場連絡巴士 ➔ 南3条すすきの/すすきの",
+        "cat": "交通",
+        "hours": "每日約 08:30–22:45（每 10–15 分一班・無休）",
+        "note": "¥1,500/人（約 65–74 分）免在札幌站換乘地鐵，直達薄野步行約 5 分到飯店！備案：JR ¥1,230＋地鐵 ¥210。",
+        "costJpy": 3000,
+        "map": "Susukino Station"
       },
       {
-        day: 3,
-        date: '01/10 (日)',
-        title: '北海道神宮（成人禮振袖）➔ 小樽深度散策 ＆ AEON（彈性）',
-        area: '札幌圓山・小樽',
-        items: [
-          { time: '08:00 出發', name: '🚪 離開 Hotel Vista 出發（悠閒早餐時段）', cat: '交通', note: '08:00–09:15 可吃飯店周邊早餐（如二條市場 Nagamori 或 Cafe Ranban），09:20 搭地鐵東西線往円山公園。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' },
-          { time: '09:45 - 11:15', name: '北海道神宮（札幌成人式振袖參拜 ＆ 六花亭現烤判官餅）', cat: '景點', hours: '冬季 07:00–16:00（授與所 09:00 起・無休）', note: '2027/01/10 (日) 為札幌各區成人式典禮日，10:00–11:15 可欣賞穿華麗振袖和服的新成人參拜拍照！順吃六花亭神宮茶屋現烤判官餅（現金）。', costJpy: 1200, url: 'https://www.city.sapporo.jp/s374/190057.html', map: 'Hokkaido Jingu' },
-          { time: '11:15 - 12:15', name: '計程車至 JR 琴似站 ➔ JR 函館本線往小樽', cat: '交通', hours: '每日約 06:00–23:30 密集發車（無休）', note: '參拜完搭計程車約 10 分至 JR 琴似站轉 JR 函館本線，約 12:15 抵達小樽站！', costJpy: 3000, map: 'JR Otaru Station' },
-          { time: '12:30 - 14:30', name: '堺町通歷史街區 ＆ 八音盒堂蒸氣鐘 ＆ 北菓樓小樽本館', cat: '購物', hours: '北菓樓小樽本館 10:00–18:00（僅元旦休）', note: '現吃北菓樓夢不思議泡芙、逛 LeTAO 與小樽音樂盒堂（小樽午餐待新串補推薦店名）。', costJpy: 2500, url: 'https://www.kitakaro.com/', map: 'Kitakaro Otaru Main Shop' },
-          { time: '14:40 - 15:30', name: 'Un délice (アンデリス) 布丁專賣店', cat: '甜點', hours: '10:00–17:00（週二・週三公休，週日正常營業）', note: '必買：布丁大福、余市威士忌布丁、布丁銅鑼燒。', costJpy: 1500, url: 'https://shinblog.com.tw/undelice/', map: 'Un delice Otaru' },
-          { time: '15:40 - 16:45', name: '小樽藝術村 花窗玻璃美術館（舊高橋倉庫）', cat: '景點', hours: '冬季 10:00–17:00（最終入館 16:30・週三公休，週日正常營業）', note: '歷史石造倉庫室內溫暖觀展，Asoview 前售券 ¥1,080/人。', costJpy: 2400, url: 'https://otaru.gr.jp/shop/stained-glass-museum', map: 'Otaru Art Base Stained Glass Museum' },
-          { time: '17:00 - 18:45', name: '小樽「青之運河」點燈與藍調時刻', cat: '景點', hours: '點燈 日落–22:30（無休）', note: '傍晚看 1 萬顆藍色 LED 倒映運河雪景。', costJpy: 0, map: 'Otaru Canal' },
-          { time: '19:00 - 20:30', name: '【當日彈性決定】AEON MALL 札幌發寒店（1F niko and ...）', cat: '購物', hours: '10:00–21:00（無休）', note: '小樽回札幌搭 JR 於「JR 發寒站」順路下車步行 9 分（若 Day 2 APIA 已逛夠或體力累，可直接搭 19:27 JR 回札幌吃晚餐）。', costJpy: 1600, url: 'https://sapporohassamu.aeonmallhokkaido.com/shops/detail/73', map: 'AEON MALL Sapporo-Hassamu' },
-          { time: '21:15 / 22:30 睡', name: '🛏️ 返回 Hotel Vista 休息（建議 22:30 就寢）', cat: '住宿', note: '明天 08:15 出門買外帶飯糰搭河童 Liner。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' }
-        ]
+        "time": "16:10 - 16:40",
+        "name": "Hotel Vista Sapporo Odori Check-in（已訂）",
+        "cat": "住宿",
+        "hours": "Check-in 15:00 起 / Check-out 11:00（全年無休）",
+        "note": "狸小路 5 丁目旁，15㎡ 三點分離式衛浴，6 晚總計 ¥64,600。",
+        "costJpy": 64600,
+        "map": "Hotel Vista Sapporo Odori"
       },
       {
-        day: 4,
-        date: '01/11 (一)',
-        title: '定山溪點心咖啡 ＆ 豐平峽溫泉 ➔ 麵屋雪風 ＆ SEIS 居酒屋',
-        area: '定山溪・豐平峽・薄野',
-        items: [
-          { time: '08:15 出發', name: '🚪 離開 Hotel Vista 出發（外帶現捏飯糰早餐）', cat: '交通', note: '出發先買「ありんこ」或「名代にぎりめし」現捏飯糰帶上車，09:05 到大通西1／薄野站牌候車。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' },
-          { time: '09:10 - 10:06', name: '河童 Liner 號去程（札幌站 09:10／大通西1 09:13／薄野 09:18 ➔ 定山溪湯之町）', cat: '交通', hours: '全預約制（最晚 01/10 17:00 前預約）｜車程約 50–56 分', note: '最早班 10:06 抵「定山溪湯之町」！網路預購享 ネット割 ¥1,460/人（原價 ¥1,700）。', costJpy: 2920, url: 'https://www.jotetsu.co.jp/bus/kappa_liner/', map: 'Jozankei Yunomachi Bus Stop' },
-          { time: '10:06 - 11:00', name: '大黑屋商店（黑糖溫泉饅頭）＆ ふる川果日（舊：J・glacée 蘋果派）', cat: '甜點', hours: '大黑屋 09:00–15:00（週三休・現金）/ ふる川果日 週一 09:30–13:00（週二休）', note: '下車後先買現蒸溫泉饅頭與蘋果派點心（註：週一ふる川果日開至 13:00，早上買剛剛好）。', costJpy: 2500, url: 'https://jozankei.jp/tw/store/j-glacee/', map: 'Daikokuya Shoten Jozankei' },
-          { time: '11:00 - 12:15', name: '定山溪溫泉街 － 紅葉亭蕎麥餐廳', cat: '美食', hours: '11:00–16:00（週三・週四公休，週一正常營業）', note: '【不收信用卡・請備現金】1927 年創業老字號石磨手打蕎麥麵。', costJpy: 2600, url: 'https://jozankei.jp/tw/store/kouyoutei/', map: 'Kouyoutei Jozankei' },
-          { time: '12:25 - 13:00', name: '定山溪週一咖啡待選（Birch terrace 或 ZENERAL COFFEE）', cat: '甜點', hours: 'Birch terrace 08:00–18:00（足湯露台）/ ZENERAL COFFEE 10:00–17:00', note: '原 tocchan cafe 週一公休已移入剔除，暫列此兩間週一營業名店，待新串最終確認。', costJpy: 1200, url: 'https://www.milione.jp/floorguide/birch-terrace/', map: 'Birch terrace bakery & cafe Jozankei' },
-          { time: '13:00 - 13:25', name: '定山溪神社前等公車（搭路線巴士 12H 往豐平峽溫泉）', cat: '交通', hours: '一般路線巴士 12H（車程約 10–15 分，可使用 IC 卡／現金）', note: '※ 河童 Liner 號在定山溪神社前「僅能下車不可上車」，須搭一般路線巴士 12H 前往豐平峽。', costJpy: 600, url: 'https://www.jotetsu.co.jp/bus/', map: 'Jozankei Jinja Mae Bus Stop' },
-          { time: '13:30 - 16:40', name: '豐平峽溫泉（100% 源泉掛流露天溫泉）', cat: '溫泉', hours: '10:00–22:30（全年無休）', note: '入浴費 ¥1,300/人（不含毛巾，毛巾租購 ¥220～¥700），邊賞雪景邊泡美肌之湯。', costJpy: 2600, url: 'https://jozankei.jp/tw/oneday/hoheikyo-onsen/', map: 'Hoheikyo Onsen' },
-          { time: '16:40 - 18:05', name: '豐平峽溫泉等河童 Liner 末班車（17:00 發車回札幌）', cat: '交通', hours: '17:00 豐平峽溫泉末班發車（全預約制・全席自由席）', note: '16:40 到站牌排隊（17:00 發 ➔ 18:05 抵薄野／18:19 抵札幌站）；ネット割 ¥1,460/人。', costJpy: 2920, url: 'https://www.jotetsu.co.jp/bus/kappa_liner/', map: 'Hoheikyo Onsen' },
-          { time: '18:30 - 19:45', name: '麵屋 雪風（薄野本店）', cat: '美食', hours: '一–四 11:00–14:00、18:00–02:30（無休）', note: '【僅收現金/PayPay・不收信用卡｜現場排隊】泡完湯吃濃厚味噌拉麵超療癒！', costJpy: 2400, url: 'https://menyayukikaze.com/shop/', map: 'Menya Yukikaze Susukino' },
-          { time: '20:00 - 21:15', name: '狸小路 SEIS 居酒屋（酒と銀シャリ せいす）', cat: '美食', hours: '一–六 15:00–01:00（不定休）', note: '狸小路 6 丁目，離飯店步行 2 分！建議先訂位，因隔天 07:50 旭川集合建議 21:15 前結束。', costJpy: 6500, url: 'https://seis.gorp.jp/', map: 'Seisu Tanukikoji Sapporo' },
-          { time: '21:30 / 22:00 睡', name: '🛏️ 返回 Hotel Vista 休息（建議 22:00 前就寢）', cat: '住宿', note: '⚠️ 明天 07:35 出門趕 07:50 Klook 旭川專車，今晚務必早睡！', costJpy: 0, map: 'Hotel Vista Sapporo Odori' }
-        ]
+        "time": "16:45 - 17:15",
+        "name": "Majisand 水果三明治專賣店",
+        "cat": "美食",
+        "hours": "11:00–20:00（無休）",
+        "note": "狸小路 1 丁目。北海道鮮奶油×當季水果戚風吐司。",
+        "costJpy": 1500,
+        "map": "Majisand Sapporo"
       },
       {
-        day: 5,
-        date: '01/12 (二)',
-        title: '旭山動物園 ＋ 雪上活動 ＋ 森林精靈露台一日遊',
-        area: '旭川・美瑛・富良野',
-        items: [
-          { time: '07:35 出發', name: '🚪 離開 Hotel Vista 出發（步行至大通西 1 丁目集合）', cat: '交通', note: '步行約 10 分鐘至集合點，提早買好早餐麵包／飯糰帶上車。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' },
-          { time: '07:50 - 18:50', name: '✅ Klook 旭山動物園＋美瑛＋四季彩之丘＋森林精靈露台一日遊（已訂 NT$2,460）', cat: '景點', hours: '07:50 去程發車 – 18:50 回抵札幌（請提早 10 分鐘集合）', note: '【已訂妥 2 人團費 NT$2,460】集合點：大通西 1 丁目（1 Chome Odorinishi）。流程：旭山動物園 1h40m（11:00 企鵝散步建議 10:40 先卡轉角第一排）➔ 孤獨聖誕樹 10m（備案車覽 Ken&Mary 之樹）➔ 四季彩之丘／千代田牧場 1h10m（雪上摩托車現場自費：雙人共乘 ¥20,000／單人 ¥15,000）➔ 森林精靈露台 30m（限流備案拓真館）。', costJpy: 20000, url: 'https://www.klook.com/', map: '1 Chome Odorinishi, Chuo Ward, Sapporo, Hokkaido 060-0042' },
-          { time: '19:30 - 21:15', name: '札幌かに本家（螃蟹本家）札幌站前本店', cat: '美食', hours: '11:30–22:00（L.O. 21:30・全年無休）', note: '【薄野店已永久歇業｜建議先線上預約】專車下車步行即達，專人服務螃蟹會席料理！', costJpy: 16000, url: 'https://www.kani-honke.co.jp/post/%E6%9C%AD%E5%B9%8C%E3%81%8B%E3%81%AB%E6%9C%AC%E5%AE%B6-%E6%9C%AD%E5%B9%8C%E9%A7%85%E5%89%8D%E6%9C%AC%E5%BA%97', map: 'Sapporo Kani Honke Sapporo Ekimae' },
-          { time: '21:45 / 22:30 睡', name: '🛏️ 返回 Hotel Vista 休息（建議 22:30 就寢）', cat: '住宿', note: '明天 08:30 出門參加 09:15 冰上釣魚。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' }
-        ]
+        "time": "17:20 - 18:15",
+        "name": "本陣狸大明神社 ＆ 狸小路散策",
+        "cat": "景點",
+        "hours": "神社 24 小時 / 商店街各店約 10:00–21:00（無休）",
+        "note": "狸小路 2 丁目拱廊，有屋頂不怕下雪。",
+        "costJpy": 0,
+        "map": "Honjin Tanuki Daimyojin Shrine"
       },
       {
-        day: 6,
-        date: '01/13 (三)',
-        title: '茨戶川冰上釣魚 ➔ 奧芝商店 ➔ 北大午茶 ＆ Ario ＆ 寄大行李',
-        area: '茨戶川・札幌站・北大・大通',
-        items: [
-          { time: '08:30 出發', name: '🚪 離開 Hotel Vista 出發（前往札幌站北口集合）', cat: '交通', note: '搭地鐵南北線至札幌站北口步行 3 分，09:05 前抵達 Lawson 札幌北8條西店前。', costJpy: 0, map: 'Hotel Vista Sapporo Odori' },
-          { time: '09:15 - 13:15', name: '✅ KKday 茨戶川冰上釣西太公魚半日體驗（已訂 NT$2,117）', cat: '景點', hours: '所需時間 4 小時（請於開始時間前 10 分鐘抵達集合）', note: '【已訂妥 2 人 NT$2,117】集合點：〒060-0808 札幌市北區北八條西 Lawson 札幌北8條西店前（札幌站北口西大廳出來直走往北步行 3 分鐘）。搭車 35–45 分至茨戶川暖帳篷冰釣＋現炸西太公魚天婦羅＋返回原集合點。', costJpy: 0, url: 'https://www.kkday.com/zh-tw/product/928306', map: 'Lawson Sapporo Kita 8-jo Nishi' },
-          { time: '13:20 - 14:30', name: '奧芝商店 駅前創成寺（湯咖哩午餐）', cat: '美食', hours: '11:00–15:00、17:00–21:00（無固定公休）', note: '冰釣於札幌站北口解散步行 5 分即達！可刷卡/PayPay，招牌鮮蝦高湯×宗谷黑牛漢堡排。', costJpy: 4500, url: 'https://www.bring-you.info/zh-tw/soup-curry-okushiba', map: 'Okushiba Shoten Ekimae Soseiji' },
-          { time: '14:45 - 16:45', name: '北海道大學 － 北大マルシェ Café & Labo', cat: '甜點', hours: '冬季 10:00–17:00（僅歲末年初休，週三正常營業）', note: '必買：北大牛乳布丁、年輪蛋糕、可麗露、發酵奶油蛋糕、紋別奶油霜蛋糕。', costJpy: 3500, url: 'https://marche-cafelabo.com/', map: 'Hokudai Marche Cafe & Labo' },
-          { time: '17:00 - 18:30', name: 'Ario 札幌店（2F Workman Girl／#ワークマン女子）', cat: '購物', hours: '10:00–21:00（無休）', note: 'JR 札幌站搭 1 站至苗穗站步行 3 分（或計程車 8 分）；正對面即札幌啤酒博物館，男方可順遊小酌！', costJpy: 420, url: 'https://sapporo.ario.jp/shop/1100000164/', map: 'Ario Sapporo' },
-          { time: '18:45 - 19:30', name: '大通公園 ＆ 白色燈樹節 ＆ 地下街最後採買', cat: '景點', hours: '地下街 10:00–20:00 / 點燈 日落–22:00（無休）', note: '漫步光之回廊與地下街補齊札幌伴手禮（晚餐待新串補推薦店名）。', costJpy: 0, map: 'Odori Park Sapporo' },
-          { time: '19:45 - 20:45', name: 'Hotel Vista 櫃檯寄黑貓宅急便（2 大行李箱直寄函館）', cat: '交通', hours: '飯店櫃檯 24 小時可受理寄件', note: '前兩晚先寄出預留冬季天候緩衝（160 尺寸×2 約 ¥6,040），確保 Day 8 入住 Hotel Resol 函館前已送達！', costJpy: 6040, url: 'https://date.kuronekoyamato.co.jp/date/Main', map: 'Hotel Vista Sapporo Odori' },
-          { time: '20:45 / 22:30 睡', name: '🛏️ 回房整理登別過夜包休息（建議 22:30 就寢）', cat: '住宿', note: '明天 10:30 才退房，可以睡飽慢慢吃早餐！', costJpy: 0, map: 'Hotel Vista Sapporo Odori' }
-        ]
+        "time": "18:30 - 20:00",
+        "name": "湯咖哩 Suage+ 本店",
+        "cat": "美食",
+        "hours": "一四 11:30–20:30 / 二三五 11:30–21:00 / 六日 11:00–21:00（無休）",
+        "note": "【僅收現金/PayPay・不收信用卡｜無預約無整理券】飯店步行約 3 分！必點脆皮知床雞肉串湯咖哩與炙燒起司飯（可免費加選柚子胡椒）。",
+        "costJpy": 3800,
+        "map": "Soup Curry Suage+ Sapporo"
       },
       {
-        day: 7,
-        date: '01/14 (四)',
-        title: '輕裝出發 ➔ 登別地獄谷 ＆ 溫泉一泊二食',
-        area: '札幌 ➔ 登別溫泉',
-        items: [
-          { time: '10:30 出發', name: '🚪 離開 Hotel Vista 退房出發（雙人背包輕裝）', cat: '交通', hours: 'Check-out 11:00 前', note: '大行李已於 Day 6 晚寄往函館，只背輕便過夜包前往札幌站。', costJpy: 0, map: 'JR Sapporo Station' },
-          { time: '11:30 - 13:20', name: 'JR 特急北斗／鈴蘭號 札幌 ➔ 登別 ＋ 道南巴士', cat: '交通', hours: 'JR 特急每日運行 / 道南巴士配合列車接駁（無休）', note: 'JR 指定席 ¥4,890/人（2 人 ¥9,780），出站轉乘道南巴士往登別溫泉街（2 人來回 ¥1,800）。', costJpy: 11580, map: 'JR Noboribetsu Station' },
-          { time: '13:30 - 15:30', name: '登別地獄谷 ＆ 大湯沼川天然足湯散策', cat: '景點', hours: '24 小時開放（全年無休）', note: '白雪覆蓋的火山谷地與冒煙足湯，溫泉街品嚐烤糰子（登別午餐待新串補推薦店名）。', costJpy: 2500, map: 'Noboribetsu Jigokudani' },
-          { time: '15:30 - 20:30', name: 'ホテルゆもと登別 Check-in（已訂）＆ 鬼火之路夜散策', cat: '住宿', hours: 'Check-in 15:00 起 / 換湯 13:00–02:00 & 04:00–09:30（無休）', note: '【已訂妥 ¥27,504】10 疊和室（約 30㎡），登別牛味噌霙鍋會席（一泊二食）。4 種泉質源泉掛流，02:00–04:00 清場交換，浴場無毛巾需自房攜帶；飯後夜探地獄谷鬼火之路。', costJpy: 27504, url: 'https://yumoto-noboribetu.com/', map: 'Hotel Yumoto Noboribetsu' },
-          { time: '21:00 / 22:30 睡', name: '🛏️ 回房泡湯休息（建議 22:30 就寢）', cat: '住宿', note: '記得明早 04:00 後男女湯對調，早起泡另一側！', costJpy: 0, map: 'Hotel Yumoto Noboribetsu' }
-        ]
+        "time": "20:15 - 21:00",
+        "name": "GELATERIA La Giostra 義式冰淇淋",
+        "cat": "甜點",
+        "hours": "僅週五・週六 20:00–24:00（週日–四公休）",
+        "note": "狸小路 7 丁目，推薦開心果與教皇之鹽。",
+        "costJpy": 1400,
+        "map": "GELATERIA La Giostra Sapporo"
       },
       {
-        day: 8,
-        date: '01/15 (五)',
-        title: '登別晨湯 ➔ 函館灣區 ＆ 函館山百萬夜景',
-        area: '登別 ➔ 函館',
-        items: [
-          { time: '07:00 - 10:00', name: '🚪 晨湯交換 ＆ 早餐 ➔ 10:00 離開 ホテルゆもと登別 退房', cat: '溫泉', hours: '換湯 04:00–09:30 / 早餐 ポプラ 07:00–09:30 / adex 08:00 起（週一二休）', note: '04:00 後男女湯對調（桑拿 07:00 開放）；2F 餐廳和洋自助早餐（週五 adex BAKERY&CAFE 亦有營業），10:00 步行至對面搭巴士。', costJpy: 0, url: 'https://www.adexinn.com/ja-bakerycafe', map: 'adex BAKERY&CAFE Noboribetsu' },
-          { time: '10:30 - 12:50', name: 'JR 特急北斗號 登別 ➔ 函館', cat: '交通', hours: '每日運行（全車指定席・無休）', note: '全車指定席 ¥7,390/人，沿途欣賞噴火灣海景。', costJpy: 14780, map: 'JR Hakodate Station' },
-          { time: '13:00 - 13:30', name: 'Hotel Resol 函館 Check-in（已訂）＆ 領取宅急便行李', cat: '住宿', hours: 'Check-in 15:00 起（可先寄放領行李）/ 免費飲料吧至 24:00（無休）', note: '【已訂妥 2 晚 ¥12,740】15㎡ 全室脫鞋式設計，JR 函館站步行 3 分、對面即函館朝市；領取 Day 6 晚寄出的大行李（午餐待新串補推薦店名）。', costJpy: 12740, url: 'https://zh-cht.www.resol-hotel.jp/hakodate/', map: 'Hotel Resol Hakodate' },
-          { time: '13:45 - 15:45', name: '金森紅磚倉庫群 ＆ 元町八幡坂雪景散策', cat: '景點', hours: '倉庫商場 09:30–19:00（無休）', note: '明治時代紅磚倉庫與筆直面海的八幡坂雪景漫步。', costJpy: 0, map: 'Kanemori Red Brick Warehouse' },
-          { time: '16:00 - 18:30', name: '函館山百萬夜景（纜車來回）', cat: '景點', hours: '冬季纜車 10:00–21:00（強風時可能停駛）', note: '💡 上去 2F 先抽號碼牌，再去 3F 看夜景！不趕冬花火（改 Day 9 看），從容賞百萬夜景（晚餐待新串補推薦店名）。', costJpy: 3600, map: 'Mount Hakodate Ropeway' },
-          { time: '21:00 / 22:00 睡', name: '🛏️ 返回 Hotel Resol 休息（建議 22:00 前就寢）', cat: '住宿', note: '享受全室脫鞋式空間與免費飲料吧；明早 06:30 逛對面函館朝市免排隊！', costJpy: 0, map: 'Hotel Resol Hakodate' }
-        ]
-      },
-      {
-        day: 9,
-        date: '01/16 (六)',
-        title: '函館朝市 ➔ 五稜郭味彩 ＆ 六花亭 ＆ 越前屋 ➔ 冬花火 ＆ 個室居酒屋',
-        area: '函館',
-        items: [
-          { time: '06:30 出發', name: '🚪 離開 Hotel Resol 出發（步行 3 分至函館朝市）', cat: '交通', note: '早起免排隊直接開吃朝市現釣烏賊與海鮮早餐！', costJpy: 0, map: 'Hotel Resol Hakodate' },
-          { time: '06:30 - 08:30', name: '函館朝市（現釣烏賊・海鮮早餐）', cat: '美食', hours: '冬季 06:00–14:00（市場無休，各店不定）', note: '站前飯店步行 1–3 分鐘即達，早起免排隊。', costJpy: 6000, map: 'Hakodate Morning Market' },
-          { time: '09:00 - 12:00', name: '大沼國定公園 或 市區替代點（摩周丸／修道院／猴子泡湯）', cat: '景點', hours: '摩周丸冬季 09:00–17:00（最終入館 16:00・無固定休）', note: '晴天可搭 JR 去大沼公園；若遇風雪改步行 4 分的「摩周丸（¥500/人）」或搭巴士至女子修道院／熱帶植物園。', costJpy: 1000, url: 'https://www.visit-hokkaido.jp/tw/spot/detail_10201.html', map: 'Hakodate Mashumaru' },
-          { time: '12:30 - 14:00', name: '五稜郭塔 ＆ 函館麺厨房あじさい（味彩）本店鹽味拉麵午餐', cat: '美食', hours: '味彩本店 11:00–20:25 L.O.（第 4 週三休，週六正常營業）', note: '登 107m 五稜郭塔俯瞰星形雪要塞（2 人 ¥2,000），步行至塔旁品嚐 90 年老舖鹽味拉麵（2 人約 ¥2,600）。', costJpy: 4600, url: 'https://ajisai.tv/shop/', map: 'Hakodate Menchubo Ajisai Main Store' },
-          { time: '14:15 - 15:15', name: '六花亭 五稜郭店（落地窗喫茶室下午茶）', cat: '甜點', hours: '賣店 09:30–17:30 / 喫茶室 10:30–16:00（週三休，週六有開）', note: '💡 進店先抽喫茶室號碼牌再逛賣店！內用限定雪粉泡芙、草莓蛋糕與夾心餅，採買六花之露酒糖。', costJpy: 2400, url: 'https://www.rokkatei.co.jp/shop/hakodate/', map: 'Rokkatei Goryokaku' },
-          { time: '15:30 - 16:30', name: '酒ブティック 越前屋（500 元地酒投幣試飲）', cat: '美食', hours: '一–六 10:00–19:00 / 日 14:00–18:00（無固定公休）', note: '【務必準備 ¥100 硬幣！】2F 投幣機 ¥100/杯，¥500 可試喝 5 種道南地酒！', costJpy: 1000, url: 'https://www.etizenya.jp/%E5%BA%97%E8%88%97%E6%83%85%E5%A0%B1/%E6%9C%89%E6%96%99%E8%A9%A6%E9%A3%B2%E8%A9%A6%E9%A3%B2%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC/', map: 'Sake Boutique Echizenya Hakodate' },
-          { time: '16:45 - 18:20', name: '五稜星之夢點燈 ➔ 湯之川「2027 はこだて冬花火」（18:00）', cat: '景點', hours: '五稜星之夢 日落–19:00 / 冬花火 2027/01/16(六) 18:00 施放約 10 分鐘（免費）', note: '五稜郭看星形點燈後，17:35 搭市電約 15–20 分鐘直達湯之川松倉川河口看冬花火！', costJpy: 0, url: 'https://www.hakobura.jp/events/456', map: 'Yunokawa Onsen Hakodate' },
-          { time: '18:45 - 20:30', name: '函館海鮮居酒屋 魚まさ 五稜郭總本店（或成吉思汗大黑屋 函館五稜郭店）', cat: '美食', hours: '魚まさ 17:00–22:00（無休・全席掘りごたつ個室）/ 大黑屋 16:00–23:30（L.O. 23:00）', note: '看完煙火搭市電回本町用餐！魚まさ全席個室安靜品嚐道南海鮮與地酒（建議預約）；若想再吃烤羊肉可改選步行 3 分的大黑屋五稜郭店。', costJpy: 10000, url: 'https://r.gnavi.co.jp/eki/0008869/izakaya/kods00066/rs/', map: 'Uomasa Goryokaku Main Store Hakodate' },
-          { time: '21:00 / 22:30 睡', name: '🛏️ 返回 Hotel Resol 整理戰利品休息（建議 22:30 就寢）', cat: '住宿', note: '今晚先把常溫伴手禮打包裝箱。', costJpy: 0, map: 'Hotel Resol Hakodate' }
-        ]
-      },
-      {
-        day: 10,
-        date: '01/17 (日)',
-        title: '函館最後採買 ➔ 返抵台灣',
-        area: '函館 ➔ 桃園',
-        items: [
-          { time: '08:30 出發', name: '🚪 離開 Hotel Resol（退房寄放行李）', cat: '交通', note: '退房後將行李寄放櫃檯，輕鬆做最後巡禮採買。', costJpy: 0, map: 'Hotel Resol Hakodate' },
-          { time: '09:00 - 14:30', name: '函館市區補買伴手禮 ＆ 午餐', cat: '購物', hours: '函館朝市 06:00–14:00（無休）', note: '將六花之露酒糖、Snaffle\'s 起司蛋糕等戰利品裝箱整理。', costJpy: 4000, map: 'JR Hakodate Station' },
-          { time: '15:15 - 15:35', name: '函館帝產巴士 函館站前 ➔ 函館機場', cat: '交通', hours: '配合航班每日行駛（車程約 20 分・無休）', note: '¥500/人，從函館站前直達國際線航廈；國內線 2F 可補買北菓樓米果與 LeTAO。', costJpy: 1000, map: 'Hakodate Airport' },
-          { time: '18:00 - 21:40', name: '星宇 JX861 函館 ➔ 桃園（返抵溫暖的家）', cat: '航班', note: '平安賦歸，結束 10 天 9 夜雪國之旅！', costJpy: 0 }
-        ]
+        "time": "21:15 / 22:30 睡",
+        "name": "🛏️ 返回 Hotel Vista 泡澡休息（建議 22:30 就寢）",
+        "cat": "住宿",
+        "note": "享受獨立大浴缸洗去搭機疲勞，養足精神迎接明天小樽一日遊。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
       }
-    ];
+    ]
+  },
+  {
+    "day": 2,
+    "date": "01/09 (六)",
+    "title": "小樽完整一日遊（籔半蕎麥麵・青之運河・迴轉壽司待定）➔ 佐藤聖代",
+    "area": "札幌 ➔ 小樽 ➔ 薄野",
+    "items": [
+      {
+        "time": "08:30 出發",
+        "name": "🚪 離開 Hotel Vista 出發（飯店周邊吃早餐後往 JR 札幌站）",
+        "cat": "交通",
+        "note": "可先吃飯店旁 Cafe Ranban 或外帶ありんこ／名代にぎりめし飯糰，搭地鐵往 JR 札幌站。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      },
+      {
+        "time": "09:15 - 10:15",
+        "name": "JR 函館本線（札幌 ➔ 小樽）",
+        "cat": "交通",
+        "hours": "每日約 06:00–23:30 密集發車（無休）",
+        "note": "單程 ¥800/人（2 人 ¥1,600），沿石狩灣雪海風景前往小樽，約 10:15 抵 JR 小樽站。",
+        "costJpy": 1600,
+        "map": "JR Otaru Station"
+      },
+      {
+        "time": "11:15 - 12:30",
+        "name": "小樽・蕎麦屋 籔半（蕎麥麵午餐）",
+        "cat": "美食",
+        "hours": "11:15–14:30 L.O.、17:00–20:00 L.O.（週二・週三休，週六營業）",
+        "note": "JR 小樽站步行 3 分！可刷卡／電子支付／QR Pay；週末午餐不接受訂位，建議 11:00 前到場候位；可點石磨蕎麥麵搭天婦羅、鴨肉等豐富配菜（售完提早收）。",
+        "costJpy": 3200,
+        "map": "Otaru Sobaya Yabuhan"
+      },
+      {
+        "time": "12:40 - 14:30",
+        "name": "堺町通歷史街區 ＆ 八音盒堂蒸氣鐘 ＆ 北菓樓小樽本館",
+        "cat": "購物",
+        "hours": "北菓樓小樽本館 10:00–18:00（僅元旦休）",
+        "note": "現吃北菓樓夢不思議泡芙、開拓米果試吃，逛 LeTAO 與小樽音樂盒堂。",
+        "costJpy": 2500,
+        "map": "Kitakaro Otaru Main Shop"
+      },
+      {
+        "time": "14:40 - 15:30",
+        "name": "Un délice (アンデリス) 布丁專賣店",
+        "cat": "甜點",
+        "hours": "10:00–17:00（週二・週三公休，週六正常營業）",
+        "note": "必買：布丁大福、余市威士忌布丁、布丁銅鑼燒。",
+        "costJpy": 1500,
+        "map": "Un delice Otaru"
+      },
+      {
+        "time": "15:40 - 16:45",
+        "name": "小樽藝術村 花窗玻璃美術館（舊高橋倉庫）",
+        "cat": "景點",
+        "hours": "冬季 10:00–17:00（最終入館 16:30・週三公休，週六正常營業）",
+        "note": "歷史石造倉庫室內溫暖觀展，門票 ¥1,200/人（前售券 ¥1,080/人）。",
+        "costJpy": 2400,
+        "map": "Otaru Art Base Stained Glass Museum"
+      },
+      {
+        "time": "17:00 - 18:15",
+        "name": "小樽「青之運河」點燈與藍調時刻",
+        "cat": "景點",
+        "hours": "點燈 日落–22:30（2026/11/01–2027/01/31・無休）",
+        "note": "【冬季祭典】傍晚看 1 萬顆藍色 LED 倒映運河雪景。",
+        "costJpy": 0,
+        "url": "https://otaru.gr.jp/story/aonounga",
+        "map": "Otaru Canal"
+      },
+      {
+        "time": "18:30 - 19:45",
+        "name": "南小樽站周邊迴轉壽司晚餐（待定案）",
+        "cat": "美食",
+        "hours": "和楽 17:00–22:00（僅現金）/ とっぴ～ 11:00–21:00（可刷卡）",
+        "note": "待選名店：① 回転寿し 和楽 小樽店（堺町 3-1，⚠️僅收現金）；② 回転寿司 とっぴ～ 小樽運河通り店（可刷卡／IC／PayPay）。餐後由南小樽／小樽站搭 JR 回札幌。",
+        "costJpy": 4500,
+        "map": "Kaitenzushi Waraku Otaru"
+      },
+      {
+        "time": "20:00 - 20:45",
+        "name": "JR 函館本線（南小樽／小樽 ➔ 札幌）",
+        "cat": "交通",
+        "hours": "晚間班次密集，最終末班 23:08",
+        "note": "單程 ¥800/人（2 人 ¥1,600）返回札幌市區。",
+        "costJpy": 1600,
+        "map": "JR Sapporo Station"
+      },
+      {
+        "time": "21:00 - 22:00",
+        "name": "芭菲、咖啡、酒、佐藤（收尾聖代）",
+        "cat": "甜點",
+        "hours": "五六 13:00–01:00（無休）",
+        "note": "必點「鹽味焦糖與開心果」聖代，體驗札幌夜聖代文化。",
+        "costJpy": 3800,
+        "map": "Parfait Coffee Liquor Sato Sapporo"
+      },
+      {
+        "time": "22:15 / 23:00 睡",
+        "name": "🛏️ 返回 Hotel Vista 休息（建議 23:00 就寢）",
+        "cat": "住宿",
+        "note": "回房泡澡舒緩雙腿，明早 07:50 出發場外市場與北海道神宮成人式。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "date": "01/10 (日)",
+    "title": "場外市場 ➔ 北海道神宮（成人式）➔ 白色戀人公園 ➔ 站前逛街 ➔ 山小屋",
+    "area": "札幌西區（桑園・圓山・宮之澤）・站前・薄野",
+    "items": [
+      {
+        "time": "07:50 出發",
+        "name": "🚪 離開 Hotel Vista 出發（前往札幌場外市場）",
+        "cat": "交通",
+        "note": "搭乘飯店免費接駁專車或 JR 桑園站步行 8 分前往場外市場。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      },
+      {
+        "time": "08:15 - 09:25",
+        "name": "札幌場外市場 － 北のグルメ亭（北之美味亭）早午餐",
+        "cat": "美食",
+        "hours": "07:00–15:00（全年無休）",
+        "note": "75 年老字號市場直營食堂！海鮮丼、現烤鱈場蟹腳一次滿足，早起避開人潮。",
+        "costJpy": 6500,
+        "map": "Kitano Gurume Tei Sapporo"
+      },
+      {
+        "time": "09:45 - 11:15",
+        "name": "北海道神宮（2027 札幌成人式振袖參拜 ＆ 六花亭現烤判官餅）",
+        "cat": "景點",
+        "hours": "冬季 07:00–16:00（授與所 09:00 起・無休）",
+        "note": "自場外市場搭計程車約 8–10 分即達（約 ¥1,200）！今日 10:00–11:15 為札幌各區成人式典禮，可欣賞穿華麗振袖和服的新成人參拜！順吃六花亭神宮茶屋現烤判官餅（現金）。",
+        "costJpy": 1200,
+        "url": "https://www.city.sapporo.jp/s374/190057.html",
+        "map": "Hokkaido Jingu"
+      },
+      {
+        "time": "11:25 - 13:20",
+        "name": "白色戀人公園（歐風巧克力城堡 ＆ 室內工廠見學）",
+        "cat": "景點",
+        "hours": "冬季 10:00–19:00（付費區最終入館 16:30、點燈 16:00–19:00・僅 1/1–1/2 休）",
+        "note": "圓山公園站搭地鐵東西線 10 分直達「宮之澤站」步行 7 分！2026/07 起付費區大人 ¥1,200/人（2 人 ¥2,400，可刷卡）；若只逛中庭花園、機關鐘塔與商店為免費區。",
+        "costJpy": 2400,
+        "map": "Shiroi Koibito Park Sapporo"
+      },
+      {
+        "time": "13:30 - 14:50",
+        "name": "札幌 Stellar Place（EAST）＆ APIA 地下街 ＆ 東急 UNIQLO／GU（含 AEON 發寒彈性選項）",
+        "cat": "購物",
+        "hours": "商場 10:00–20:00（無休）",
+        "note": "APIA 地下街（Center B1F）已有 niko and ... 女裝雜貨；另 AEON MALL 札幌發寒店（1F niko and ...）距白色戀人公園計程車僅 4 分，當日可視體力彈性決定是否順逛。",
+        "costJpy": 0,
+        "map": "Sapporo Stellar Place"
+      },
+      {
+        "time": "15:00 - 15:30",
+        "name": "北海道廳舊本廳舍（紅磚廳舍）",
+        "cat": "景點",
+        "hours": "外觀 24 小時免費拍攝（無休）",
+        "note": "依約定「僅拍正門外觀，不入內參觀」，拍完雪景紅磚即走。",
+        "costJpy": 0,
+        "map": "Former Hokkaido Government Office"
+      },
+      {
+        "time": "15:35 - 16:25",
+        "name": "雪印 Parlor 札幌本店",
+        "cat": "甜點",
+        "hours": "10:00–19:00（L.O. 18:30・僅歲末年初休）",
+        "note": "必吃昭和天皇御用「Snow Royal」皇家香草冰淇淋。",
+        "costJpy": 2400,
+        "map": "Snow Brand Parlor Sapporo"
+      },
+      {
+        "time": "16:30 - 17:30",
+        "name": "北菓樓 札幌本館",
+        "cat": "甜點",
+        "hours": "賣店 10:00–18:00（無休）/ 咖啡廳 11:00–16:00（週二休）",
+        "note": "安藤忠雄改建古蹟（咖啡廳 16:00 打烊，此時段逛賣店試吃、買夢不思議泡芙與開拓米果）。",
+        "costJpy": 2500,
+        "map": "Kitakaro Sapporo Honkan"
+      },
+      {
+        "time": "18:00 - 19:45",
+        "name": "生ラムジンギスカン 山小屋（薄野）",
+        "cat": "美食",
+        "hours": "11:30–14:30（L.O. 14:00）、16:00–24:00（L.O. 23:30・無休）",
+        "note": "可刷卡｜25 席安靜老店（TableCheck 純訂位限 16:00，晚間建議提前訂套餐或提早候位）。日文菜單「四種肉拼盤」先點再加點；必點「特製もち」放鍋邊用羊油煎到膨脹微焦沾醬！",
+        "costJpy": 9500,
+        "map": "Nama Lamb Jingisukan Yamagoya Sapporo"
+      },
+      {
+        "time": "20:00 / 22:30 睡",
+        "name": "🛏️ 返回 Hotel Vista 休息（建議 22:30 就寢）",
+        "cat": "住宿",
+        "note": "明天 08:15 出門買外帶飯糰搭河童 Liner 前往定山溪。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      }
+    ]
+  },
+  {
+    "day": 4,
+    "date": "01/11 (一)",
+    "title": "定山溪點心咖啡 ＆ 豐平峽溫泉 ➔ 麵屋雪風 ＆ SEIS 居酒屋",
+    "area": "定山溪・豐平峽・薄野",
+    "items": [
+      {
+        "time": "08:15 出發",
+        "name": "🚪 離開 Hotel Vista 出發（外帶現捏飯糰早餐）",
+        "cat": "交通",
+        "note": "出發先買「ありんこ」或「名代にぎりめし」現捏飯糰帶上車，09:05 到大通西1／薄野站牌候車。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      },
+      {
+        "time": "09:10 - 10:06",
+        "name": "河童 Liner 號去程（札幌站 09:10／大通西1 09:13／薄野 09:18 ➔ 定山溪湯之町）",
+        "cat": "交通",
+        "hours": "全預約制（最晚 01/10 17:00 前預約）｜車程約 50–56 分",
+        "note": "最早班 10:06 抵「定山溪湯之町」！網路預購享 ネット割 ¥1,460/人（原價 ¥1,700）。",
+        "costJpy": 2920,
+        "url": "https://www.jotetsu.co.jp/bus/kappa_liner/",
+        "map": "Jozankei Yunomachi Bus Stop"
+      },
+      {
+        "time": "10:06 - 11:00",
+        "name": "大黑屋商店（黑糖溫泉饅頭）＆ ふる川果日（舊：J・glacée 蘋果派）",
+        "cat": "甜點",
+        "hours": "大黑屋 09:00–15:00（週三休・現金）/ ふる川果日 週一 09:30–13:00（週二休）",
+        "note": "下車後先買現蒸溫泉饅頭與蘋果派點心（週一ふる川果日開至 13:00，早上買剛剛好）。",
+        "costJpy": 2500,
+        "map": "Daikokuya Shoten Jozankei"
+      },
+      {
+        "time": "11:00 - 12:15",
+        "name": "定山溪溫泉街 － 紅葉亭蕎麥餐廳",
+        "cat": "美食",
+        "hours": "11:00–16:00（週三・週四公休，週一正常營業）",
+        "note": "【不收信用卡・請備現金】1927 年創業老字號石磨手打蕎麥麵，可配炸西太公魚天婦羅。",
+        "costJpy": 2600,
+        "map": "Kouyoutei Jozankei"
+      },
+      {
+        "time": "12:25 - 13:00",
+        "name": "定山溪週一咖啡廳（待定案）",
+        "cat": "甜點",
+        "hours": "週一營業候選：Birch terrace 08:00–18:00 / エクスクラメーション 10:00–17:00 / 雨ノ日と雪ノ日 10:00–18:00 / 坂ノ上の最中 10:00–14:30 / フランセ 10:30–17:00 / ZENERAL 10:00–17:00",
+        "note": "原 tocchan cafe 週一休已移入剔除，以上 6 間均週一正常營業待選（Birch terrace 離公車站最近且有免費足湯）。",
+        "costJpy": 1600,
+        "map": "Birch terrace bakery & cafe Jozankei"
+      },
+      {
+        "time": "13:00 - 13:25",
+        "name": "定山溪神社前等公車（搭路線巴士 12H 往豐平峽溫泉）",
+        "cat": "交通",
+        "hours": "一般路線巴士 12H（車程約 10–15 分，可使用 IC 卡／現金）",
+        "note": "※ 河童 Liner 號在定山溪神社前「僅能下車不可上車」，須搭一般路線巴士 12H 前往豐平峽（2 人 ¥500，已列入市區交通費）。",
+        "costJpy": 500,
+        "map": "Jozankei Jinja Mae Bus Stop"
+      },
+      {
+        "time": "13:30 - 16:40",
+        "name": "豐平峽溫泉（100% 源泉掛流露天溫泉）",
+        "cat": "溫泉",
+        "hours": "10:00–22:30（全年無休）",
+        "note": "入浴費 ¥1,300/人（不含毛巾，毛巾租購 ¥220～¥700），邊賞雪景邊泡美肌之湯。",
+        "costJpy": 2600,
+        "map": "Hoheikyo Onsen"
+      },
+      {
+        "time": "16:40 - 18:05",
+        "name": "豐平峽溫泉等河童 Liner 末班車（17:00 發車回札幌）",
+        "cat": "交通",
+        "hours": "17:00 豐平峽溫泉末班發車（全預約制・全席自由席）",
+        "note": "16:40 到站牌排隊（17:00 發 ➔ 18:05 抵薄野／18:19 抵札幌站）；ネット割 ¥1,460/人。",
+        "costJpy": 2920,
+        "url": "https://www.jotetsu.co.jp/bus/kappa_liner/",
+        "map": "Hoheikyo Onsen"
+      },
+      {
+        "time": "18:15 - 19:15",
+        "name": "麵屋 雪風（薄野本店）",
+        "cat": "美食",
+        "hours": "一–四 11:00–14:00、18:00–02:30（無休）",
+        "note": "【僅收現金/PayPay・不收信用卡｜現場排隊】濃厚味噌拉麵可搭配手作煎餃＆炙燒叉燒分食！",
+        "costJpy": 2600,
+        "map": "Menya Yukikaze Susukino"
+      },
+      {
+        "time": "19:30 - 21:00",
+        "name": "狸小路 SEIS 居酒屋（酒と銀シャリ せいす）",
+        "cat": "美食",
+        "hours": "一–六 15:00–01:00（不定休）",
+        "note": "狸小路 6 丁目，離飯店步行 2 分！羽釜銀飯、炭烤魚、玉米天婦羅與地酒；建議先訂位，21:00 前結束以銜接明早早起。",
+        "costJpy": 8000,
+        "map": "Seisu Tanukikoji Sapporo"
+      },
+      {
+        "time": "21:15 / 22:00 睡",
+        "name": "🛏️ 返回 Hotel Vista 休息（建議 22:00 前就寢）",
+        "cat": "住宿",
+        "note": "⚠️ 明天 07:35 出門趕 07:50 Klook 旭川專車，今晚務必 22:00 前就寢！",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "date": "01/12 (二)",
+    "title": "旭山動物園 ＋ 雪上活動 ＋ 森林精靈露台一日遊 ➔ 螃蟹本家",
+    "area": "旭川・美瑛・富良野",
+    "items": [
+      {
+        "time": "07:35 出發",
+        "name": "🚪 離開 Hotel Vista 出發（步行至大通西 1 丁目集合）",
+        "cat": "交通",
+        "note": "步行約 10 分鐘至集合點，提早買好早餐麵包／飯糰帶上車。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      },
+      {
+        "time": "07:50 - 18:50",
+        "name": "✅ Klook 旭山動物園＋美瑛＋四季彩之丘＋森林精靈露台一日遊（已訂 NT$2,460）",
+        "cat": "景點",
+        "hours": "07:50 去程發車 – 18:50 回抵札幌（請提早 10 分鐘集合）",
+        "note": "【已訂妥 2 人團費 NT$2,460】集合點：大通西 1 丁目。旭山動物園 1h40m（11:00 企鵝散步建議 10:40 卡轉角第一排）➔ 孤獨聖誕樹 10m ➔ 四季彩之丘／千代田牧場 1h10m（雪上摩托車現場自費：雙人共乘 ¥20,000／單人 ¥15,000）➔ 森林精靈露台 30m（限流備案拓真館）。",
+        "costJpy": 20000,
+        "url": "https://www.klook.com/",
+        "map": "1 Chome Odorinishi, Chuo Ward, Sapporo, Hokkaido 060-0042"
+      },
+      {
+        "time": "19:30 - 21:15",
+        "name": "札幌かに本家（螃蟹本家）札幌站前本店",
+        "cat": "美食",
+        "hours": "11:30–22:00（L.O. 21:30・全年無休）",
+        "note": "【薄野店已永久歇業｜建議先線上預約】專車下車步行即達，和風個室專人服務螃蟹會席料理！",
+        "costJpy": 16000,
+        "map": "Sapporo Kani Honke Sapporo Ekimae"
+      },
+      {
+        "time": "21:45 / 22:30 睡",
+        "name": "🛏️ 返回 Hotel Vista 休息（建議 22:30 就寢）",
+        "cat": "住宿",
+        "note": "明天 08:30 出門參加 09:15 冰上釣魚。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "date": "01/13 (三)",
+    "title": "茨戶川冰上釣魚 ➔ 奧芝商店 ➔ 北大午茶 ＆ Ario ＆ 晚餐待定 ＆ 寄大行李",
+    "area": "茨戶川・札幌站・北大・大通",
+    "items": [
+      {
+        "time": "08:30 出發",
+        "name": "🚪 離開 Hotel Vista 出發（前往札幌站北口集合）",
+        "cat": "交通",
+        "note": "搭地鐵南北線至札幌站北口步行 3 分，09:05 前抵達 Lawson 札幌北8條西店前。",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      },
+      {
+        "time": "09:15 - 13:15",
+        "name": "✅ KKday 茨戶川冰上釣西太公魚半日體驗（已訂 NT$2,117）",
+        "cat": "景點",
+        "hours": "所需時間 4 小時（請於開始時間前 10 分鐘抵達集合）",
+        "note": "【已訂妥 2 人 NT$2,117】集合點：Lawson 札幌北8條西店前（札幌站北口西大廳直走往北步行 3 分）。暖帳篷冰釣＋現炸西太公魚天婦羅＋返回原集合點。",
+        "costJpy": 0,
+        "url": "https://www.kkday.com/zh-tw/product/928306",
+        "map": "Lawson Sapporo Kita 8-jo Nishi"
+      },
+      {
+        "time": "13:20 - 14:30",
+        "name": "奧芝商店 駅前創成寺（湯咖哩午餐）",
+        "cat": "美食",
+        "hours": "11:00–15:00（L.O. 14:30）、17:00–21:00（無固定公休）",
+        "note": "冰釣解散步行 5 分即達！可刷卡/PayPay，鮮蝦高湯×宗谷黑牛漢堡排×十種野菜。",
+        "costJpy": 4500,
+        "map": "Okushiba Shoten Ekimae Soseiji"
+      },
+      {
+        "time": "14:45 - 16:45",
+        "name": "北海道大學 － 北大マルシェ Café & Labo",
+        "cat": "甜點",
+        "hours": "冬季 10:00–17:00（僅歲末年初休，週三正常營業）",
+        "note": "必買：北大牛乳布丁、年輪蛋糕、可麗露、發酵奶油蛋糕、紋別奶油霜蛋糕。",
+        "costJpy": 3500,
+        "map": "Hokudai Marche Cafe & Labo"
+      },
+      {
+        "time": "17:00 - 18:15",
+        "name": "Ario 札幌店（2F Workman Girl／#ワークマン女子）",
+        "cat": "購物",
+        "hours": "10:00–21:00（無休）",
+        "note": "JR 札幌站搭 1 站至苗穗站步行 3 分（或計程車 8 分）；正對面即札幌啤酒博物館，男方可順遊小酌！",
+        "costJpy": 420,
+        "map": "Ario Sapporo"
+      },
+      {
+        "time": "18:30 - 19:45",
+        "name": "札幌平價在地晚餐（待定案）",
+        "cat": "美食",
+        "hours": "均週三營業至 22:00–23:30",
+        "note": "待選平價多品項名店：① 瑠玖＆魚平（狸小路6丁目，4種小菜自取＋魚雜湯無限續）；② びっくりドンキー狸小路店（木盤漢堡排沙拉餐）；③ 串鳥薄野西5丁目店（附吸菸室）；④ 十勝豚丼いっぴん；⑤ 根室花丸 COCONO 薄野店。",
+        "costJpy": 4000,
+        "map": "Rukku and Uohei Sapporo"
+      },
+      {
+        "time": "19:45 - 20:15",
+        "name": "大通公園 ＆ 白色燈樹節 ＆ 地下街最後採買",
+        "cat": "景點",
+        "hours": "點燈 日落–22:00（無休）",
+        "note": "【冬季祭典】漫步光之回廊與補齊札幌伴手禮。",
+        "costJpy": 0,
+        "url": "https://www.sapporo.travel/white-illumination/",
+        "map": "Odori Park Sapporo"
+      },
+      {
+        "time": "20:15 - 21:00",
+        "name": "Hotel Vista 櫃檯寄黑貓宅急便（2 大行李箱直寄函館）",
+        "cat": "交通",
+        "hours": "飯店櫃檯 24 小時可受理寄件",
+        "note": "前兩晚先寄出預留冬季天候緩衝（160 尺寸×2 約 ¥6,040），確保 Day 8 入住 Hotel Resol 函館前送達！",
+        "costJpy": 6040,
+        "map": "Hotel Vista Sapporo Odori"
+      },
+      {
+        "time": "21:00 / 22:30 睡",
+        "name": "🛏️ 回房整理登別過夜包休息（建議 22:30 就寢）",
+        "cat": "住宿",
+        "note": "明天 10:30 才退房，可以睡飽慢慢吃早餐！",
+        "costJpy": 0,
+        "map": "Hotel Vista Sapporo Odori"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "date": "01/14 (四)",
+    "title": "輕裝出發 ➔ 登別午餐待定 ＆ 地獄谷 ＆ 溫泉一泊二食",
+    "area": "札幌 ➔ 登別溫泉",
+    "items": [
+      {
+        "time": "10:30 出發",
+        "name": "🚪 離開 Hotel Vista 退房出發（雙人背包輕裝）",
+        "cat": "交通",
+        "hours": "Check-out 11:00 前",
+        "note": "大行李已於 Day 6 晚寄往函館，只背輕便過夜包前往札幌站（可順買弁菜亭或佐藤水產火車便當）。",
+        "costJpy": 0,
+        "map": "JR Sapporo Station"
+      },
+      {
+        "time": "11:30 - 13:20",
+        "name": "JR 特急北斗／鈴蘭號 札幌 ➔ 登別 ＋ 道南巴士",
+        "cat": "交通",
+        "hours": "JR 特急每日運行 / 道南巴士不支援 IC 卡（備現金或 VISA 感應）",
+        "note": "JR 指定席 ¥4,890/人（2 人 ¥9,780），出站轉乘道南巴士往登別溫泉街（2 人來回 ¥1,800）。",
+        "costJpy": 11580,
+        "map": "JR Noboribetsu Station"
+      },
+      {
+        "time": "13:25 - 14:20",
+        "name": "登別午餐／札幌站火車便當（待定案）",
+        "cat": "美食",
+        "hours": "PIZZERIA ASTRA 11:00–16:00（週二三休）/ 溫泉市場 11:00–21:00 / 弁菜亭站內 05:40–19:00",
+        "note": "待選多品項名店：① PIZZERIA ASTRA（登別石窯披薩＋莫札瑞拉沙拉＋鬼傳說啤酒）；② 溫泉市場（閻魔炒麵＋炭烤活貝）；③ 札幌站弁菜亭／佐藤水產火車便當。",
+        "costJpy": 3500,
+        "map": "PIZZERIA ASTRA Noboribetsu"
+      },
+      {
+        "time": "14:20 - 15:40",
+        "name": "登別地獄谷 ＆ 大湯沼川天然足湯散策",
+        "cat": "景點",
+        "hours": "24 小時開放（全年無休）",
+        "note": "白雪覆蓋的火山谷地與冒煙足湯，溫泉街品嚐烤糰子點心。",
+        "costJpy": 1500,
+        "map": "Noboribetsu Jigokudani"
+      },
+      {
+        "time": "15:45 - 20:30",
+        "name": "ホテルゆもと登別 Check-in（已訂）＆ 鬼火之路夜散策",
+        "cat": "住宿",
+        "hours": "Check-in 15:00 起 / 換湯 13:00–02:00 & 04:00–09:30（無休）",
+        "note": "【已訂妥 ¥27,504】10 疊和室（約 30㎡），登別牛味噌霙鍋會席（一泊二食）。4 種泉質源泉掛流，02:00–04:00 清場交換，浴場無毛巾需自房攜帶；飯後夜探地獄谷鬼火之路。",
+        "costJpy": 27504,
+        "map": "Hotel Yumoto Noboribetsu"
+      },
+      {
+        "time": "21:00 / 22:30 睡",
+        "name": "🛏️ 回房泡湯休息（建議 22:30 就寢）",
+        "cat": "住宿",
+        "note": "記得明早 04:00 後男女湯對調，早起泡另一側！",
+        "costJpy": 0,
+        "map": "Hotel Yumoto Noboribetsu"
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "date": "01/15 (五)",
+    "title": "登別晨湯（09:20 提早搭巴士）➔ 函館灣區 ＆ 函館山百萬夜景",
+    "area": "登別 ➔ 函館",
+    "items": [
+      {
+        "time": "07:00 - 09:20",
+        "name": "🚪 晨湯交換 ＆ 早餐 ➔ 09:20 提早退房搭道南巴士往 JR 登別站",
+        "cat": "溫泉",
+        "hours": "換湯 04:00–09:30 / 早餐 ポプラ 07:00–09:30 / adex 08:00 起（週一二休）",
+        "note": "⚠️ 冬季巴士單程 15–27 分且不支援 IC 卡，提早至 09:20 退房至對面總站搭車，預留 30 分以上候車緩衝穩搭特急！",
+        "costJpy": 0,
+        "map": "Hotel Yumoto Noboribetsu"
+      },
+      {
+        "time": "10:30 - 12:50",
+        "name": "JR 特急北斗號 登別 ➔ 函館",
+        "cat": "交通",
+        "hours": "每日運行（全車指定席・無休）",
+        "note": "全車指定席現行票價 ¥7,790/人（2 人 ¥15,580），沿途欣賞噴火灣海景。",
+        "costJpy": 15580,
+        "map": "JR Hakodate Station"
+      },
+      {
+        "time": "13:00 - 13:25",
+        "name": "Hotel Resol 函館 寄放＆領取宅急便大行李（已訂）",
+        "cat": "住宿",
+        "hours": "Check-in 15:00 起（可先寄放領行李）/ 免費飲料吧至 24:00（無休）",
+        "note": "【已訂妥 2 晚 ¥12,740】15㎡ 全室脫鞋式設計，JR 函館站步行 3 分、對面即函館朝市；領取 Day 6 晚寄出的大行李。",
+        "costJpy": 12740,
+        "map": "Hotel Resol Hakodate"
+      },
+      {
+        "time": "13:30 - 14:30",
+        "name": "函館灣區／站前平價午餐（待定案）",
+        "cat": "美食",
+        "hours": "小丑漢堡 09:30–22:00 / 長谷川商店 07:00–22:00 / 雅家 11:30–15:00 / 五島軒 11:30–15:00",
+        "note": "待選多品項名店：① 幸運小丑漢堡 マリーナ末広店＋長谷川商店烤肉串便當分食；② 函館ダイニング雅家午間膳；③ 五島軒雪河亭洋食套餐。",
+        "costJpy": 3500,
+        "map": "Lucky Pierrot Marina Suehiro Hakodate"
+      },
+      {
+        "time": "14:30 - 15:50",
+        "name": "金森紅磚倉庫群 ＆ 元町八幡坂雪景散策",
+        "cat": "景點",
+        "hours": "倉庫商場 09:30–19:00（無休）",
+        "note": "明治時代紅磚倉庫與筆直面海的八幡坂雪景漫步。",
+        "costJpy": 0,
+        "map": "Kanemori Red Brick Warehouse"
+      },
+      {
+        "time": "16:00 - 18:30",
+        "name": "函館山百萬夜景（纜車來回）",
+        "cat": "景點",
+        "hours": "冬季纜車 10:00–21:00（強風時可能停駛）",
+        "note": "💡 上去 2F 先抽號碼牌，再去 3F 看夜景！不趕冬花火（改 Day 9 看），從容賞百萬夜景。",
+        "costJpy": 3600,
+        "map": "Mount Hakodate Ropeway"
+      },
+      {
+        "time": "19:00 - 20:30",
+        "name": "函館平價在地晚餐（待定案）",
+        "cat": "美食",
+        "hours": "根室花丸 11:00–22:00 / 函館ビヤホール 11:30–21:30 / 五島軒 17:00–20:30 / 大門橫丁 17:00–23:00",
+        "note": "待選多品項名店：① 迴轉壽司 根室花丸 Kiralis 函館店（飯店步行 2 分）；② 函館ビヤホール；③ 五島軒雪河亭；④ 大門橫丁。",
+        "costJpy": 5000,
+        "map": "Nemuro Hanamaru Kiralis Hakodate"
+      },
+      {
+        "time": "21:00 / 22:00 睡",
+        "name": "🛏️ 返回 Hotel Resol 休息（建議 22:00 前就寢）",
+        "cat": "住宿",
+        "note": "享受全室脫鞋式空間與免費飲料吧；明早 06:30 逛對面函館朝市免排隊！",
+        "costJpy": 0,
+        "map": "Hotel Resol Hakodate"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "date": "01/16 (六)",
+    "title": "函館朝市 ➔ 五稜郭味彩 ＆ 六花亭 ＆ 越前屋 ➔ 冬花火 ＆ 魚まさ",
+    "area": "函館",
+    "items": [
+      {
+        "time": "06:30 出發",
+        "name": "🚪 離開 Hotel Resol 出發（步行 3 分至函館朝市）",
+        "cat": "交通",
+        "note": "建議購買「市電・函館巴士共通 1 日券」（¥1,200/人，2 人 ¥2,400 已列入市區交通費）。",
+        "costJpy": 0,
+        "map": "Hotel Resol Hakodate"
+      },
+      {
+        "time": "06:30 - 08:30",
+        "name": "函館朝市（現釣烏賊・海鮮早餐）",
+        "cat": "美食",
+        "hours": "冬季 06:00–14:00（市場無休，各店不定）",
+        "note": "站前飯店步行 1–3 分鐘即達，早起免排隊。",
+        "costJpy": 6000,
+        "map": "Hakodate Morning Market"
+      },
+      {
+        "time": "09:00 - 12:00",
+        "name": "大沼國定公園 或 市區替代點（摩周丸／修道院／猴子泡湯）",
+        "cat": "景點",
+        "hours": "摩周丸冬季 09:00–17:00（最終入館 16:00・無固定休）",
+        "note": "晴天可搭 JR 去大沼公園；若遇風雪改步行 4 分的「摩周丸（¥500/人）」或搭巴士至女子修道院／熱帶植物園。",
+        "costJpy": 1000,
+        "map": "Hakodate Mashumaru"
+      },
+      {
+        "time": "12:30 - 14:00",
+        "name": "五稜郭塔 ＆ 函館麺厨房あじさい（味彩）本店鹽味拉麵午餐",
+        "cat": "美食",
+        "hours": "味彩本店 11:00–20:25 L.O.（第 4 週三休，週六正常營業）",
+        "note": "登 107m 五稜郭塔俯瞰星形雪要塞（2 人 ¥2,000），步行至塔旁品嚐 90 年老舖鹽味拉麵＋煎餃／炸雞副食（2 人約 ¥2,600）。",
+        "costJpy": 4600,
+        "map": "Hakodate Menchubo Ajisai Main Store"
+      },
+      {
+        "time": "14:15 - 15:15",
+        "name": "六花亭 五稜郭店（落地窗喫茶室下午茶）",
+        "cat": "甜點",
+        "hours": "賣店 09:30–17:30 / 喫茶室 10:30–16:00（週三休，週六有開）",
+        "note": "💡 進店先抽喫茶室號碼牌再逛賣店！內用限定雪粉泡芙、草莓蛋糕與夾心餅，採買六花之露酒糖。",
+        "costJpy": 2400,
+        "map": "Rokkatei Goryokaku"
+      },
+      {
+        "time": "15:30 - 16:30",
+        "name": "酒ブティック 越前屋（500 元地酒投幣試飲）",
+        "cat": "美食",
+        "hours": "一–六 10:00–19:00 / 日 14:00–18:00（無固定公休）",
+        "note": "【務必準備 ¥100 硬幣！】2F 投幣機 ¥100/杯，¥500 可試喝 5 種道南地酒！",
+        "costJpy": 1000,
+        "map": "Sake Boutique Echizenya Hakodate"
+      },
+      {
+        "time": "16:45 - 18:20",
+        "name": "五稜星之夢點燈（16:45–17:15）➔ 17:15 提早出發往湯之川「2027 はこだて冬花火」（18:00）",
+        "cat": "景點",
+        "hours": "五稜星之夢 日落–19:00 / 冬花火 2027/01/16(六) 18:00 施放約 10 分鐘（免費）",
+        "note": "【冬季祭典】五稜郭看星形點燈後，17:15 準時搭市電（或計程車 10 分）往湯之川松倉川河口，17:45 抵達沙灘卡位看 18:00 花火！",
+        "costJpy": 0,
+        "url": "https://www.hakobura.jp/events/456",
+        "map": "Yunokawa Onsen Hakodate"
+      },
+      {
+        "time": "18:45 - 20:30",
+        "name": "函館海鮮居酒屋 魚まさ 五稜郭總本店（或成吉思汗大黑屋 函館五稜郭店）",
+        "cat": "美食",
+        "hours": "魚まさ 17:00–22:00（無休・全席掘りごたつ個室）/ 大黑屋 16:00–23:30（L.O. 23:00）",
+        "note": "看完煙火搭市電回本町用餐！魚まさ全席個室安靜品嚐道南海鮮與地酒（建議預約）；或改選步行 3 分的大黑屋五稜郭店。",
+        "costJpy": 10000,
+        "map": "Uomasa Goryokaku Main Store Hakodate"
+      },
+      {
+        "time": "21:00 / 22:30 睡",
+        "name": "🛏️ 返回 Hotel Resol 整理戰利品休息（建議 22:30 就寢）",
+        "cat": "住宿",
+        "note": "今晚先把常溫伴手禮打包裝箱。",
+        "costJpy": 0,
+        "map": "Hotel Resol Hakodate"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "date": "01/17 (日)",
+    "title": "函館最後採買 ➔ 返抵台灣",
+    "area": "函館 ➔ 桃園",
+    "items": [
+      {
+        "time": "08:30 出發",
+        "name": "🚪 離開 Hotel Resol（退房寄放行李）",
+        "cat": "交通",
+        "note": "退房後將行李寄放櫃檯，輕鬆做最後巡禮採買。",
+        "costJpy": 0,
+        "map": "Hotel Resol Hakodate"
+      },
+      {
+        "time": "09:00 - 14:30",
+        "name": "函館市區補買伴手禮 ＆ 午餐",
+        "cat": "購物",
+        "hours": "函館朝市 06:00–14:00（無休）",
+        "note": "將六花之露酒糖、Snaffle's 起司蛋糕等戰利品裝箱整理。",
+        "costJpy": 4000,
+        "map": "JR Hakodate Station"
+      },
+      {
+        "time": "15:15 - 15:35",
+        "name": "函館帝產巴士 函館站前 ➔ 函館機場",
+        "cat": "交通",
+        "hours": "配合航班每日行駛（車程約 20 分・無休）",
+        "note": "現行票價 ¥700/人（2 人 ¥1,400，支援現金／信用卡感應），直達航廈；國內線 2F 可補買北菓樓米果與 LeTAO。",
+        "costJpy": 1400,
+        "map": "Hakodate Airport"
+      },
+      {
+        "time": "18:00 - 21:40",
+        "name": "星宇 JX861 函館 ➔ 桃園（返抵溫暖的家）",
+        "cat": "航班",
+        "note": "平安賦歸，結束 10 天 9 夜雪國之旅！",
+        "costJpy": 0
+      }
+    ]
+  }
+];
 
-    // 依造訪地區順序（札幌 ➔ 定山溪 ➔ 小樽 ➔ 函館）> 正餐 > 甜點 > 宵夜 排列
     const MUST_EAT = [
-      // 札幌 - 正餐
-      { id: 'f5', area: '札幌', subArea: '薄野・狸小路', mealType: '正餐', linkedId: 'd1-5', hours: '一四 11:30–20:30 / 二三五 11:30–21:00 / 六日 11:00–21:00（無休）', name: '湯咖哩 Suage+ 本店', day: 'D1 晚餐', detail: '僅現金/PayPay（不收信用卡）｜無預約無整理券，脆皮知床雞肉串湯咖哩', url: 'https://suage.info/stores/suage-plus/', map: 'Soup Curry Suage+ Sapporo' },
-      { id: 'f7', area: '札幌', subArea: '桑園(場外市場)', mealType: '正餐', linkedId: 'd2-1', hours: '07:00–15:00（全年無休）', name: '北のグルメ亭（北之美味亭・場外市場）', day: 'D2 早午餐', detail: '烤帝王蟹＆海鮮丼｜可搭免費飯店接駁或 JR 桑園站步行 8 分', url: 'https://www.kitanogurume.co.jp/zh-tw/', map: 'Kitano Gurume Tei Sapporo' },
-      { id: 'f3', area: '札幌', subArea: '薄野・狸小路', mealType: '正餐', linkedId: 'd2-6', hours: '11:30–14:30、16:00–24:00（L.O. 23:30・無休）', name: '生ラムジンギスカン 山小屋（薄野）', day: 'D2 晚餐', detail: '可刷卡｜25 席安靜老店；日文菜單「四種肉拼盤」＋必點「特製もち」羊油煎至膨脹微焦沾醬！', url: 'https://suginome.jp/shop/yamagoya', map: 'Nama Lamb Jingisukan Yamagoya Sapporo' },
-      { id: 'f18', area: '札幌', subArea: '札幌站', mealType: '正餐', linkedId: 'd5-2', hours: '11:30–22:00（全年無休）', name: '札幌かに本家（螃蟹本家）札幌站前本店', day: 'D5 晚餐', detail: '薄野店已永久歇業｜專人服務螃蟹會席料理（建議先訂位）', url: 'https://www.kani-honke.co.jp/post/%E6%9C%AD%E5%B9%8C%E3%81%8B%E3%81%AB%E6%9C%AC%E5%AE%B6-%E6%9C%AD%E5%B9%8C%E9%A7%85%E5%89%8D%E6%9C%AC%E5%BA%97', map: 'Sapporo Kani Honke Sapporo Ekimae' },
-      { id: 'f2', area: '札幌', subArea: '札幌站', mealType: '正餐', linkedId: 'd6-2', hours: '11:00–15:00、17:00–21:00（無固定公休）', name: '奧芝商店 駅前創成寺', day: 'D6 午餐', detail: '可刷卡/PayPay｜鮮蝦湯咖哩×宗谷黑牛漢堡排', url: 'https://www.bring-you.info/zh-tw/soup-curry-okushiba', map: 'Okushiba Shoten Ekimae Soseiji' },
-      // 札幌 - 甜點
-      { id: 'f4', area: '札幌', subArea: '薄野・狸小路', mealType: '甜點', linkedId: 'd1-3', hours: '11:00–20:00（無休）', name: 'Majisand 水果三明治專賣店', day: 'D1 下午', detail: '狸小路 1 丁目｜北海道鮮奶油×當季水果戚風吐司', url: 'https://majisand.shop/', map: 'Majisand Sapporo' },
-      { id: 'f10', area: '札幌', subArea: '札幌站・大通', mealType: '甜點', linkedId: 'd2-4', hours: '10:00–19:00（L.O. 18:30・僅歲末年初休）', name: '雪印 Parlor 札幌本店', day: 'D2 下午', detail: '昭和天皇御用 Snow Royal 冰淇淋', url: 'https://www.gltjp.com/zh-hant/directory/item/13764/', map: 'Snow Brand Parlor Sapporo' },
-      { id: 'f14', area: '札幌', subArea: '札幌站・大通', mealType: '甜點', linkedId: 'd2-5', hours: '賣店 10:00–18:00（無休）/ 咖啡廳 11:00–16:00（週二休）', name: '北菓樓 札幌本館', day: 'D2 下午', detail: '現場有試吃！泡芙需在札幌/小樽吃；常溫開拓米果在函館機場 2F 也買得到', url: 'https://www.visit-hokkaido.jp/tw/spot/detail_12970.html', map: 'Kitakaro Sapporo Honkan' },
-      { id: 'f8', area: '札幌', subArea: '北大', mealType: '甜點', linkedId: 'd6-3', hours: '冬季 10:00–17:00（僅歲末年初休）', name: '北海道大學 － 北大マルシェ Café & Labo', day: 'D6 午茶', detail: '必買：牛乳布丁、年輪蛋糕、可麗露、發酵奶油蛋糕、紋別奶油霜蛋糕', url: 'https://marche-cafelabo.com/', map: 'Hokudai Marche Cafe & Labo' },
-      // 札幌 - 宵夜
-      { id: 'f6', area: '札幌', subArea: '薄野・狸小路', mealType: '宵夜', linkedId: 'd1-6', hours: '僅週五・週六 20:00–24:00（週日–四公休）', name: 'GELATERIA La Giostra', day: 'D1 宵夜', detail: '狸小路 7 丁目義式冰淇淋｜推薦開心果與教皇之鹽', url: '', map: 'GELATERIA La Giostra Sapporo' },
-      { id: 'f11', area: '札幌', subArea: '札幌站・大通', mealType: '宵夜', linkedId: 'd2-7', hours: '日–四 13:00–24:00 / 五六 13:00–01:00（無休）', name: '芭菲、咖啡、酒、佐藤', day: 'D2 宵夜', detail: '收尾聖代必點：鹽味焦糖與開心果', url: 'https://hokkaido.letsgojp.com/archives/565323/', map: 'Parfait Coffee Liquor Sato Sapporo' },
-      { id: 'f1', area: '札幌', subArea: '薄野・狸小路', mealType: '宵夜', linkedId: 'd4-8', hours: '一–四 11:00–14:00、18:00–02:30（無休）', name: '麵屋 雪風（薄野本店）', day: 'D4 晚/宵夜', detail: '僅現金/PayPay（不收信用卡）｜濃厚味噌拉麵現場排隊名店', url: 'https://menyayukikaze.com/shop/', map: 'Menya Yukikaze Susukino' },
-      { id: 'f15', area: '札幌', subArea: '薄野・狸小路', mealType: '宵夜', linkedId: 'd4-9', hours: '一–六 15:00–01:00（不定休）', name: '狸小路 SEIS 居酒屋', day: 'D4 宵夜', detail: '狸小路 6 丁目羽釜銀飯與地酒（建議訂位）', url: 'https://seis.gorp.jp/', map: 'Seisu Tanukikoji Sapporo' },
-      // 定山溪 - 甜點
-      { id: 'f16', area: '定山溪', subArea: '溫泉街', mealType: '甜點', linkedId: 'd4-2', hours: '週一 09:30–13:00（週二休）', name: 'ふる川果日（舊：J・glacée 蘋果派）', day: 'D4 上午', detail: '定山溪溫泉街現烤蘋果派（週一開至 13:00）', url: 'https://jozankei.jp/tw/store/j-glacee/', map: 'J glacee Jozankei' },
-      // 小樽 - 甜點
-      { id: 'f12', area: '小樽', subArea: '堺町通周邊', mealType: '甜點', linkedId: 'd3-4', hours: '10:00–17:00（週二・週三公休）', name: 'Un délice (アンデリス) 小樽', day: 'D3 下午', detail: '布丁大福、余市威士忌布丁、布丁銅鑼燒', url: 'https://shinblog.com.tw/undelice/', map: 'Un delice Otaru' },
-      // 函館 - 正餐
-      { id: 'f17', area: '函館', subArea: '函館站前', mealType: '正餐', linkedId: 'd9-1', hours: '冬季 06:00–14:00（市場無休，各店不定）', name: '函館朝市（現釣烏賊・海鮮丼）', day: 'D9 早餐', detail: 'Hotel Resol 對面步行 1–3 分鐘即達，早起免排隊', url: 'https://www.visit-hokkaido.jp/tw/spot/detail_10031.html', map: 'Hakodate Morning Market' },
-      // 函館 - 甜點
-      { id: 'f9', area: '函館', subArea: '五稜郭', mealType: '甜點', linkedId: 'd9-4', hours: '賣店 09:30–17:30 / 喫茶室 10:30–16:00（週三公休）', name: '六花亭（五稜郭店內用甜點）', day: 'D9 下午', detail: '進店先抽喫茶室號碼牌再逛賣店！短效期夾心餅建議留到函館買', url: 'https://www.rokkatei.co.jp/shop/hakodate/', map: 'Rokkatei Goryokaku' }
-    ];
+  {
+    "id": "f5",
+    "area": "札幌",
+    "subArea": "薄野・狸小路",
+    "mealType": "正餐",
+    "linkedId": "d1-5",
+    "hours": "一四 11:30–20:30 / 二三五 11:30–21:00 / 六日 11:00–21:00（無休）",
+    "name": "湯咖哩 Suage+ 本店",
+    "day": "D1 晚餐",
+    "detail": "僅現金/PayPay（不收信用卡）｜無預約無整理券，脆皮知床雞肉串湯咖哩",
+    "map": "Soup Curry Suage+ Sapporo"
+  },
+  {
+    "id": "f7",
+    "area": "札幌",
+    "subArea": "桑園(場外市場)",
+    "mealType": "正餐",
+    "linkedId": "d3-1",
+    "hours": "07:00–15:00（全年無休）",
+    "name": "北のグルメ亭（北之美味亭・場外市場）",
+    "day": "D3 早午餐",
+    "detail": "烤帝王蟹＆海鮮丼｜免費飯店接駁或 JR 桑園站步行 8 分",
+    "map": "Kitano Gurume Tei Sapporo"
+  },
+  {
+    "id": "f3",
+    "area": "札幌",
+    "subArea": "薄野・狸小路",
+    "mealType": "正餐",
+    "linkedId": "d3-8",
+    "hours": "11:30–14:30、16:00–24:00（L.O. 23:30・無休）",
+    "name": "生ラムジンギスカン 山小屋（薄野）",
+    "day": "D3 晚餐",
+    "detail": "可刷卡｜25 席安靜老店；日文菜單「四種肉拼盤」＋必點「特製もち」羊油煎至膨脹微焦沾醬！",
+    "map": "Nama Lamb Jingisukan Yamagoya Sapporo"
+  },
+  {
+    "id": "f18",
+    "area": "札幌",
+    "subArea": "札幌站",
+    "mealType": "正餐",
+    "linkedId": "d5-2",
+    "hours": "11:30–22:00（全年無休）",
+    "name": "札幌かに本家（螃蟹本家）札幌站前本店",
+    "day": "D5 晚餐",
+    "detail": "薄野店已永久歇業｜專人服務螃蟹會席料理（建議先訂位）",
+    "map": "Sapporo Kani Honke Sapporo Ekimae"
+  },
+  {
+    "id": "f2",
+    "area": "札幌",
+    "subArea": "札幌站",
+    "mealType": "正餐",
+    "linkedId": "d6-2",
+    "hours": "11:00–15:00、17:00–21:00（無固定公休）",
+    "name": "奧芝商店 駅前創成寺",
+    "day": "D6 午餐",
+    "detail": "可刷卡/PayPay｜鮮蝦湯咖哩×宗谷黑牛漢堡排",
+    "map": "Okushiba Shoten Ekimae Soseiji"
+  },
+  {
+    "id": "f4",
+    "area": "札幌",
+    "subArea": "薄野・狸小路",
+    "mealType": "甜點",
+    "linkedId": "d1-3",
+    "hours": "11:00–20:00（無休）",
+    "name": "Majisand 水果三明治專賣店",
+    "day": "D1 下午",
+    "detail": "狸小路 1 丁目｜北海道鮮奶油×當季水果戚風吐司",
+    "map": "Majisand Sapporo"
+  },
+  {
+    "id": "f10",
+    "area": "札幌",
+    "subArea": "札幌站・大通",
+    "mealType": "甜點",
+    "linkedId": "d3-6",
+    "hours": "10:00–19:00（L.O. 18:30・僅歲末年初休）",
+    "name": "雪印 Parlor 札幌本店",
+    "day": "D3 下午",
+    "detail": "昭和天皇御用 Snow Royal 冰淇淋",
+    "map": "Snow Brand Parlor Sapporo"
+  },
+  {
+    "id": "f14",
+    "area": "札幌",
+    "subArea": "札幌站・大通",
+    "mealType": "甜點",
+    "linkedId": "d3-7",
+    "hours": "賣店 10:00–18:00（無休）/ 咖啡廳 11:00–16:00（週二休）",
+    "name": "北菓樓 札幌本館",
+    "day": "D3 下午",
+    "detail": "現場有試吃！泡芙需在札幌/小樽吃；常溫開拓米果在函館機場 2F 也買得到",
+    "map": "Kitakaro Sapporo Honkan"
+  },
+  {
+    "id": "f8",
+    "area": "札幌",
+    "subArea": "北大",
+    "mealType": "甜點",
+    "linkedId": "d6-3",
+    "hours": "冬季 10:00–17:00（僅歲末年初休）",
+    "name": "北海道大學 － 北大マルシェ Café & Labo",
+    "day": "D6 午茶",
+    "detail": "必買：牛乳布丁、年輪蛋糕、可麗露、發酵奶油蛋糕、紋別奶油霜蛋糕",
+    "map": "Hokudai Marche Cafe & Labo"
+  },
+  {
+    "id": "f6",
+    "area": "札幌",
+    "subArea": "薄野・狸小路",
+    "mealType": "宵夜",
+    "linkedId": "d1-6",
+    "hours": "僅週五・週六 20:00–24:00（週日–四公休）",
+    "name": "GELATERIA La Giostra",
+    "day": "D1 宵夜",
+    "detail": "狸小路 7 丁目義式冰淇淋｜推薦開心果與教皇之鹽",
+    "map": "GELATERIA La Giostra Sapporo"
+  },
+  {
+    "id": "f11",
+    "area": "札幌",
+    "subArea": "札幌站・大通",
+    "mealType": "宵夜",
+    "linkedId": "d2-9",
+    "hours": "日–四 13:00–24:00 / 五六 13:00–01:00（無休）",
+    "name": "芭菲、咖啡、酒、佐藤",
+    "day": "D2 宵夜",
+    "detail": "收尾聖代必點：鹽味焦糖與開心果",
+    "map": "Parfait Coffee Liquor Sato Sapporo"
+  },
+  {
+    "id": "f1",
+    "area": "札幌",
+    "subArea": "薄野・狸小路",
+    "mealType": "宵夜",
+    "linkedId": "d4-8",
+    "hours": "一–四 11:00–14:00、18:00–02:30（無休）",
+    "name": "麵屋 雪風（薄野本店）",
+    "day": "D4 晚餐",
+    "detail": "僅現金/PayPay（不收信用卡）｜濃厚味噌拉麵配手作煎餃＆炙燒叉燒",
+    "map": "Menya Yukikaze Susukino"
+  },
+  {
+    "id": "f15",
+    "area": "札幌",
+    "subArea": "薄野・狸小路",
+    "mealType": "宵夜",
+    "linkedId": "d4-9",
+    "hours": "一–六 15:00–01:00（不定休）",
+    "name": "狸小路 SEIS 居酒屋",
+    "day": "D4 晚/微醺",
+    "detail": "狸小路 6 丁目羽釜銀飯與地酒（建議訂位）",
+    "map": "Seisu Tanukikoji Sapporo"
+  },
+  {
+    "id": "f16",
+    "area": "定山溪",
+    "subArea": "溫泉街",
+    "mealType": "甜點",
+    "linkedId": "d4-2",
+    "hours": "週一 09:30–13:00（週二休）",
+    "name": "ふる川果日（舊：J・glacée 蘋果派）",
+    "day": "D4 上午",
+    "detail": "定山溪溫泉街現烤蘋果派（週一開至 13:00）",
+    "map": "J glacee Jozankei"
+  },
+  {
+    "id": "f19",
+    "area": "小樽",
+    "subArea": "小樽站前",
+    "mealType": "正餐",
+    "linkedId": "d2-2",
+    "hours": "11:15–14:30 L.O.、17:00–20:00 L.O.（週二・週三休）",
+    "name": "小樽・蕎麦屋 籔半",
+    "day": "D2 午餐",
+    "detail": "小樽老字號手打蕎麥麵｜可刷卡/電子支付，週末午餐現場候位，可搭天婦羅與鴨肉",
+    "map": "Otaru Sobaya Yabuhan"
+  },
+  {
+    "id": "f12",
+    "area": "小樽",
+    "subArea": "堺町通周邊",
+    "mealType": "甜點",
+    "linkedId": "d2-4",
+    "hours": "10:00–17:00（週二・週三公休）",
+    "name": "Un délice (アンデリス) 小樽",
+    "day": "D2 下午",
+    "detail": "布丁大福、余市威士忌布丁、布丁銅鑼燒",
+    "map": "Un delice Otaru"
+  },
+  {
+    "id": "f17",
+    "area": "函館",
+    "subArea": "函館站前",
+    "mealType": "正餐",
+    "linkedId": "d9-1",
+    "hours": "冬季 06:00–14:00（市場無休，各店不定）",
+    "name": "函館朝市（現釣烏賊・海鮮丼）",
+    "day": "D9 早餐",
+    "detail": "Hotel Resol 對面步行 1–3 分鐘即達，早起免排隊",
+    "map": "Hakodate Morning Market"
+  },
+  {
+    "id": "f9",
+    "area": "函館",
+    "subArea": "五稜郭",
+    "mealType": "甜點",
+    "linkedId": "d9-4",
+    "hours": "賣店 09:30–17:30 / 喫茶室 10:30–16:00（週三公休）",
+    "name": "六花亭（五稜郭店內用甜點）",
+    "day": "D9 下午",
+    "detail": "進店先抽喫茶室號碼牌再逛賣店！短效期夾心餅建議留到函館買",
+    "map": "Rokkatei Goryokaku"
+  }
+];
 
     const BACKUP_FOOD = [
-      { id: 'bf1', area: '札幌', subArea: '二條市場', mealType: '早午餐/正餐', name: '食事処 ながもり（Kitchen Nagamori）', addr: '北海道札幌市中央区南3条東1丁目8 食事処ながもり', hours: '07:00–14:00（週二公休・2026/11/30 查證）', detail: '二條市場當地居民愛店！魚舖直營，海鮮丼與烤魚定食極豐富（螃蟹味噌湯、海膽干貝甜蝦丼），離 Hotel Vista 步行約 8 分鐘。', url: 'https://rurubu.jp/andmore/spot/80000075', mapUrl: 'https://maps.app.goo.gl/5MSF7wqTS7o2HSxg6' },
-      { id: 'bf2', area: '函館', subArea: '五稜郭', mealType: '正餐/晚餐', name: '成吉思汗 大黑屋 函館五稜郭店', addr: '北海道函館市本町23-5 第7LC館1F 成吉思汗大黒屋', hours: '16:00–23:30（L.O. 23:00・不定休）', detail: '若札幌未吃到或想二訪之雙城備案，離 Day 9 晚餐魚まさ步行僅 3 分鐘。', url: 'https://daikoku-jgs.com/free/hakodate', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Daikokuya+Jingisukan+Hakodate+Goryokaku' }
-    ];
+  {
+    "id": "bf1",
+    "area": "札幌",
+    "subArea": "二條市場",
+    "mealType": "早午餐/正餐",
+    "name": "食事処 ながもり（Kitchen Nagamori）",
+    "addr": "北海道札幌市中央区南3条東1丁目8 食事処ながもり",
+    "hours": "07:00–14:00（週二公休・2026/11/30 查證）",
+    "detail": "二條市場當地居民愛店！魚舖直營，海鮮丼與烤魚定食極豐富（螃蟹味噌湯、海膽干貝甜蝦丼），離 Hotel Vista 步行約 8 分鐘。",
+    "mapUrl": "https://maps.app.goo.gl/5MSF7wqTS7o2HSxg6"
+  },
+  {
+    "id": "bf2",
+    "area": "函館",
+    "subArea": "五稜郭",
+    "mealType": "正餐/晚餐",
+    "name": "成吉思汗 大黑屋 函館五稜郭店",
+    "addr": "北海道函館市本町23-5 第7LC館1F 成吉思汗大黒屋",
+    "hours": "16:00–23:30（L.O. 23:00・不定休）",
+    "detail": "若札幌未吃到或想二訪之雙城備案，離 Day 9 晚餐魚まさ步行僅 3 分鐘。",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Daikokuya+Jingisukan+Hakodate+Goryokaku"
+  }
+];
+
+    const BACKUP_SPOTS = [
+  {
+    "id": "bs1",
+    "area": "札幌",
+    "subArea": "狸小路",
+    "name": "AOAO SAPPORO 水族館",
+    "addr": "北海道札幌市中央区南2条西3丁目20 moyuk SAPPORO 4F-6F",
+    "hours": "10:00–22:00（無休）",
+    "detail": "飯店步行 3 分！都會型企鵝與數位藝術水族館，暴風雪或晚上無聊時的完美室內備案。",
+    "map": "AOAO SAPPORO"
+  },
+  {
+    "id": "bs2",
+    "area": "札幌",
+    "subArea": "苗穗",
+    "name": "札幌啤酒博物館",
+    "addr": "北海道札幌市東区北7条東9丁目1-1 札幌啤酒博物館",
+    "hours": "11:00–17:30（週一休，遇假日順延）",
+    "detail": "JR 苗穗站步行 8 分／Ario 正對面；明治紅磚建築免費參觀＋3 款現釀啤酒付費試飲。",
+    "map": "Sapporo Beer Museum"
+  },
+  {
+    "id": "bs3",
+    "area": "札幌",
+    "subArea": "西區發寒",
+    "name": "AEON MALL 札幌發寒店（1F niko and ...）",
+    "addr": "〒063-0828 北海道札幌市西区発寒8条12丁目1-1",
+    "hours": "10:00–21:00（無休）",
+    "detail": "距白色戀人公園計程車僅 4 分；若 Day 3 APIA 沒逛足可順訪，全室內暖氣好逛。",
+    "map": "AEON MALL Sapporo-Hassamu"
+  },
+  {
+    "id": "bs4",
+    "area": "定山溪",
+    "subArea": "溫泉西2",
+    "name": "山ノ風マチ（Yamanokaze Machi）",
+    "addr": "北海道札幌市南区定山渓温泉西2丁目1 山ノ風マチ",
+    "hours": "10:00–17:00（各店週二或週三休，週一營業）",
+    "detail": "森林系文青聚落，集結足湯麵包、雨之日與雪之日冰淇淋、洋菓子店，風雪大可室內串連。",
+    "map": "Yamanokaze Machi Jozankei"
+  },
+  {
+    "id": "bs5",
+    "area": "定山溪",
+    "subArea": "溫泉東3",
+    "name": "定山溪旅遊諮詢處 ＆ 定山源泉公園足湯",
+    "addr": "北海道札幌市南区定山渓温泉東3丁目212",
+    "hours": "諮詢處 09:00–17:00（12/29–1/3 休）／公園足湯免費",
+    "detail": "可索取河童集章地圖、在定山源泉公園泡免費足湯與煮溫泉蛋。",
+    "map": "Jozankei Tourist Information Center"
+  },
+  {
+    "id": "bs6",
+    "area": "小樽",
+    "subArea": "信香町",
+    "name": "田中酒造 龜甲藏",
+    "addr": "北海道小樽市信香町2-2 田中酒造 亀甲蔵",
+    "hours": "09:05–17:55（無休）",
+    "detail": "南小樽站步行 7 分！1899 年歷史石造酒藏，免費見學＋多款甘口／季節清酒免費試飲。",
+    "map": "Tanaka Sake Brewing Kikkogura Otaru"
+  },
+  {
+    "id": "bs7",
+    "area": "小樽",
+    "subArea": "色內",
+    "name": "小樽藝術村 似鳥美術館／舊三井銀行小樽支店",
+    "addr": "北海道小樽市色内1丁目3-10 旧三井銀行小樽支店",
+    "hours": "冬季 10:00–17:00（週三休）",
+    "detail": "就在花窗玻璃美術館旁，可購聯票在暖氣室內欣賞歷史銀行建築與名畫。",
+    "map": "Former Mitsui Bank Otaru Branch"
+  },
+  {
+    "id": "bs8",
+    "area": "登別",
+    "subArea": "溫泉街",
+    "name": "登別熊牧場",
+    "addr": "北海道登別市登別温泉町224 のぼりべつクマ牧場",
+    "hours": "09:30–16:30（無休）",
+    "detail": "溫泉街搭纜車 7 分上山，近距離看蝦夷棕熊與愛努文化館，門票含來回纜車（可刷卡）。",
+    "map": "Noboribetsu Bear Park"
+  },
+  {
+    "id": "bs9",
+    "area": "登別",
+    "subArea": "中登別",
+    "name": "登別伊達時代村",
+    "addr": "北海道登別市中登別町53-1 登別伊達時代村",
+    "hours": "冬季 09:00–16:00（無休）",
+    "detail": "道南巴士往登別站途中，江戶忍者與花魁室內劇場表演，風雪大不適合久走地獄谷時替換。",
+    "map": "Noboribetsu Date Jidaimura"
+  },
+  {
+    "id": "bs10",
+    "area": "函館",
+    "subArea": "元町",
+    "name": "函館市舊英國領事館",
+    "addr": "北海道函館市元町33-14 函館市旧イギリス領事館",
+    "hours": "冬季 09:00–17:00（無固定休）",
+    "detail": "市電末廣町站步行 5 分，開港歷史展館＋室內英式下午茶室，逛元町遇大雪可就近躲避。",
+    "map": "Old British Consulate of Hakodate"
+  },
+  {
+    "id": "bs11",
+    "area": "函館",
+    "subArea": "湯之川",
+    "name": "函館市熱帶植物園（猴子泡溫泉）",
+    "addr": "北海道函館市湯川町3丁目1-15 函館市熱帯植物園",
+    "hours": "冬季 09:30–16:30（12/29–1/1 休）",
+    "detail": "距冬花火海灘步行 3 分！12–5 月限定看日本獼猴泡溫泉＋熱帶溫室避寒。",
+    "map": "Hakodate Tropical Botanical Garden"
+  }
+];
 
     const BOOKINGS = [
-      { id: 'b2', name: '定山溪 河童 Liner 號預約（去回程）', when: '去程 09:10 札幌（09:13 大通西1／09:18 薄野）➔ 10:06 定山溪湯之町；回程 17:00 豐平峽溫泉末班車，最晚 01/10 (日) 17:00 前預約（ネット割 ¥1,460/人）' },
-      { id: 'b3', name: '生ラムジンギスカン 山小屋（薄野）訂位', when: '預計 01/09 (六) 晚餐，TableCheck 純訂位限 16:00，晚間建議提前線上訂套餐（前日 21:00 止）或提早現場候位' },
-      { id: 'b4', name: '狸小路 SEIS 居酒屋訂位', when: '預計 01/11 (一) 晚上，連休假日建議先訂位' },
-      { id: 'b5', name: 'JR 北海道特急指定席（札幌➔登別➔函館）', when: '乘車日 1 個月前（12 月中旬）於 JR 官網劃位' },
-      { id: 'b6', name: '黑貓宅急便寄送大行李（札幌 ➔ 函館飯店）', when: '01/13 (三) 晚上於 Hotel Vista 櫃檯寄出（預留冬季天候緩衝）' },
-      { id: 'b7', name: '札幌かに本家（螃蟹本家 札幌站前本店）訂位', when: '預計 01/12 (二) 19:30 晚餐，建議提前於官網或 KKday 預約' }
-    ];
-
+  {
+    "id": "b2",
+    "name": "定山溪 河童 Liner 號預約（去回程）",
+    "when": "2026/12/11 起開放｜去程 09:13 大通西1／09:18 薄野 ➔ 10:06 定山溪；回程 17:00 豐平峽末班車，最晚 01/10 (日) 17:00 截止（ネット割 ¥1,460/人）"
+  },
+  {
+    "id": "b3",
+    "name": "生ラムジンギスカン 山小屋（薄野）訂位",
+    "when": "預計 01/10 (日) 18:00 晚餐｜TableCheck 純訂位限 16:00，晚間建議提前線上訂套餐或提早現場候位"
+  },
+  {
+    "id": "b4",
+    "name": "狸小路 SEIS 居酒屋訂位",
+    "when": "預計 01/11 (一) 19:30 晚餐｜連休假日建議出發前 2–4 週訂位"
+  },
+  {
+    "id": "b5",
+    "name": "JR 北海道特急指定席（札幌➔登別➔函館）",
+    "when": "2026/12/07 起えきねっと事前受付（12/14 正式開賣）｜札幌➔登別 ¥4,890、登別➔函館 ¥7,790"
+  },
+  {
+    "id": "b6",
+    "name": "黑貓宅急便寄送大行李（札幌 ➔ 函館飯店）",
+    "when": "01/13 (三) 晚上於 Hotel Vista 櫃檯寄出（預留冬季天候緩衝）"
+  },
+  {
+    "id": "b7",
+    "name": "札幌かに本家（螃蟹本家 札幌站前本店）訂位",
+    "when": "預計 01/12 (二) 19:30 晚餐｜出發前 1 個月預約和風個室（薄野店已歇業）"
+  },
+  {
+    "id": "b8",
+    "name": "函館海鮮居酒屋 魚まさ 五稜郭總本店訂位",
+    "when": "預計 01/16 (六) 18:45 晚餐｜週六熱門時段建議出發前 2–4 週預訂掘りごたつ個室"
+  }
+];
 
     const BREAKFAST_OPTS = {
-      sapporo: [
-        { id: 'brk-arinko', type: '🍙 飯糰專門店', name: 'おにぎりのありんこ オーロラタウン店', hours: '08:00–20:00（無休）', note: '⭐ Day 3 外帶首選｜大通地下街直結，現點現捏三角飯糰方便帶上車', url: 'https://www.sapporo-chikagai.jp/shop/single/18', map: 'Onigiri no Arinko Aurora Town Sapporo' },
-        { id: 'brk-nigirimeshi', type: '🍙 飯糰・食堂', name: '名代にぎりめし（薄野市場）', hours: '24H 營業（無休）', note: '⭐ Day 3 外帶首選｜離飯店 5 分，現捏飯糰與豚汁可外帶或內用', url: 'https://r.gnavi.co.jp/rdkpycdw0000/', map: 'Nadai Nigirimeshi Sapporo' },
-        { id: 'brk-nijo', type: '🍚 大眾食堂', name: '二條市場海鮮早餐', hours: '07:00–17:00（無休）', note: '步行約 8 分，現烤干貝與海鮮丼', url: 'https://www.hopetrip.com/news/detail-30839.html', map: 'Nijo Market Sapporo' },
-        { id: 'brk-asalemon', type: '🐟 日式定食', name: '朝れもん（薄野）', hours: '06:00–11:00（無休）', note: '清晨現烤魚和食定食，安靜吃早餐', url: 'https://www.hopetrip.com/news/detail-30839.html', map: 'Asalemon Susukino Sapporo' },
-        { id: 'brk-yayoiken', type: '🐟 日式定食', name: 'やよい軒 札幌駅南口店', hours: '10:00–23:00（無休）', note: '札幌站南口平價日式定食（10:00 開門）', url: 'https://www.yayoiken.com/', map: 'Yayoiken Sapporo Station South' },
-        { id: 'brk-ranban', type: '☕ 復古喫茶店', name: 'Cafe Ranban（カフェランバン）', hours: '08:00–18:00（週四休）', note: '就在 Hotel Vista 旁！自家烘焙咖啡＋蛋沙拉吐司', url: 'https://www.bigfang.tw/blog/post/cafe-ranban-sapporo', map: 'Cafe Ranban Sapporo' },
-        { id: 'brk-morihico', type: '🥐 咖啡廳', name: 'MORIHICO. 藝術劇場店', hours: '09:00–19:00（無休）', note: '大通直結市民交流中心 1F，質感手沖早午餐', url: 'https://www.bigfang.tw/blog/post/sapporo-cafe-dessert', map: 'MORIHICO Art Theater Sapporo' },
-        { id: 'brk-saera', type: '🥐 咖啡廳', name: 'Saera 咖啡與三明治店', hours: '10:00–18:00（週三休）', note: '地下街直達，人氣帝王蟹肉＆水果三明治', url: 'https://tasting-japan.com/archives/4842', map: 'Coffee and Sandwich Saera Sapporo' }
-      ],
-      hakodate: [
-        { id: 'brk-hanamaru', type: '🍙 飯糰專門店', name: '花丸（函館朝市廣場內）', hours: '06:00–15:00（市場無休）', note: 'Hotel Resol 對面步行 3 分，朝市內平價手作飯糰與三明治', url: 'https://www.hakodate-asaichi.com/shop/', map: 'Hakodate Asaichi Hiroba' },
-        { id: 'brk-enmusubi', type: '🍙 飯糰專門店', name: 'えんむすび（Enmusubi）', hours: '08:00–18:00（飯糰 08:00–11:00・週日休）', note: '的場町岩海苔飯糰名店（01/16 週六營業，01/17 週日公休）', url: 'https://hakodata.com/enmusubi/', map: 'Enmusubi Hakodate' },
-        { id: 'brk-kikuyo', type: '🍚 大眾食堂', name: 'きくよ食堂 本店', hours: '冬季 06:00–13:00（無休）', note: '元祖函館巴丼（海膽・鮭魚卵・干貝）', url: 'https://hakodate-kikuyo.com/', map: 'Kikuyo Shokudo Main Store Hakodate' },
-        { id: 'brk-nibankan', type: '🍚 大眾食堂', name: '朝市食堂 二番館', hours: '08:00–14:00（無休）', note: '駅二市場 2F，平價 ¥500 海鮮丼', url: 'https://asaichi-ekini.com/shop/jujigaicoffee/', map: 'Asaichi Shokudo Nibankan Hakodate' },
-        { id: 'brk-yakizakana', type: '🐟 日式定食', name: '函館朝市烤魚定食（馬子とやすべ等）', hours: '07:00–14:00（週三休）', note: '現烤花魚定食與味噌湯', url: 'https://donburiyokocho.com/01_listShop.html', map: 'Mako and Yasube Hakodate' },
-        { id: 'brk-jujiya', type: '☕ 復古喫茶店', name: '十字屋珈琲店 函館駅二朝市店', hours: '07:00–12:00（週三休）', note: '1932 年老牌手沖咖啡', url: 'https://asaichi-ekini.com/shop/jujigaicoffee/', map: 'Jujiya Coffee Hakodate Ekini' },
-        { id: 'brk-komeda', type: '🥐 咖啡廳', name: '客美多咖啡 函館港濱店', hours: '07:00–23:00（無休）', note: '11:00 前點飲料免費送厚片吐司水煮蛋', url: 'https://www.bubu-jp.com/archives/53911', map: 'Komeda Coffee Hakodate' }
-      ]
-    };
+  "sapporo": [
+    {
+      "id": "brk-arinko",
+      "type": "🍙 飯糰專門店",
+      "name": "おにぎりのありんこ オーロラタウン店",
+      "hours": "08:00–20:00（無休）",
+      "note": "⭐ Day 4 外帶首選｜大通地下街直結，現點現捏三角飯糰方便帶上車",
+      "map": "Onigiri no Arinko Aurora Town Sapporo"
+    },
+    {
+      "id": "brk-nigirimeshi",
+      "type": "🍙 飯糰・食堂",
+      "name": "名代にぎりめし（薄野市場）",
+      "hours": "24H 營業（無休）",
+      "note": "⭐ Day 4 外帶首選｜離飯店 5 分，現捏飯糰與豚汁可外帶或內用",
+      "map": "Nadai Nigirimeshi Sapporo"
+    },
+    {
+      "id": "brk-nijo",
+      "type": "🍚 大眾食堂",
+      "name": "二條市場海鮮早餐",
+      "hours": "07:00–17:00（無休）",
+      "note": "步行約 8 分，現烤干貝與海鮮丼",
+      "map": "Nijo Market Sapporo"
+    },
+    {
+      "id": "brk-asalemon",
+      "type": "🐟 日式定食",
+      "name": "朝れもん（薄野）",
+      "hours": "06:00–11:00（無休）",
+      "note": "清晨現烤魚和食定食，安靜吃早餐",
+      "map": "Asalemon Susukino Sapporo"
+    },
+    {
+      "id": "brk-yayoiken",
+      "type": "🐟 日式定食",
+      "name": "やよい軒 札幌駅南口店",
+      "hours": "10:00–23:00（無休）",
+      "note": "札幌站南口平價日式定食（10:00 開門）",
+      "map": "Yayoiken Sapporo Station South"
+    },
+    {
+      "id": "brk-ranban",
+      "type": "☕ 復古喫茶店",
+      "name": "Cafe Ranban（カフェランバン）",
+      "hours": "08:00–18:00（週四休）",
+      "note": "就在 Hotel Vista 旁！自家烘焙咖啡＋蛋沙拉吐司",
+      "map": "Cafe Ranban Sapporo"
+    },
+    {
+      "id": "brk-morihico",
+      "type": "🥐 咖啡廳",
+      "name": "MORIHICO. 藝術劇場店",
+      "hours": "09:00–19:00（無休）",
+      "note": "大通直結市民交流中心 1F，質感手沖早午餐",
+      "map": "MORIHICO Art Theater Sapporo"
+    },
+    {
+      "id": "brk-saera",
+      "type": "🥐 咖啡廳",
+      "name": "Saera 咖啡與三明治店",
+      "hours": "10:00–18:00（週三休）",
+      "note": "地下街直達，人氣帝王蟹肉＆水果三明治",
+      "map": "Coffee and Sandwich Saera Sapporo"
+    }
+  ],
+  "hakodate": [
+    {
+      "id": "brk-hanamaru",
+      "type": "🍙 飯糰專門店",
+      "name": "花丸（函館朝市廣場內）",
+      "hours": "06:00–15:00（市場無休）",
+      "note": "Hotel Resol 對面步行 3 分，朝市內平價手作飯糰與三明治",
+      "map": "Hakodate Asaichi Hiroba"
+    },
+    {
+      "id": "brk-enmusubi",
+      "type": "🍙 飯糰專門店",
+      "name": "えんむすび（Enmusubi）",
+      "hours": "08:00–18:00（飯糰 08:00–11:00・週日休）",
+      "note": "的場町岩海苔飯糰名店（01/16 週六營業，01/17 週日公休）",
+      "map": "Enmusubi Hakodate"
+    },
+    {
+      "id": "brk-kikuyo",
+      "type": "🍚 大眾食堂",
+      "name": "きくよ食堂 本店",
+      "hours": "冬季 06:00–13:00（無休）",
+      "note": "元祖函館巴丼（海膽・鮭魚卵・干貝）",
+      "map": "Kikuyo Shokudo Main Store Hakodate"
+    },
+    {
+      "id": "brk-nibankan",
+      "type": "🍚 大眾食堂",
+      "name": "朝市食堂 二番館",
+      "hours": "08:00–14:00（無休）",
+      "note": "駅二市場 2F，平價海鮮丼",
+      "map": "Asaichi Shokudo Nibankan Hakodate"
+    },
+    {
+      "id": "brk-yakizakana",
+      "type": "🐟 日式定食",
+      "name": "函館朝市烤魚定食（馬子とやすべ等）",
+      "hours": "07:00–14:00（週三休）",
+      "note": "現烤花魚定食與味噌湯",
+      "map": "Mako and Yasube Hakodate"
+    },
+    {
+      "id": "brk-jujiya",
+      "type": "☕ 復古喫茶店",
+      "name": "十字屋珈琲店 函館駅二朝市店",
+      "hours": "07:00–12:00（週三休）",
+      "note": "1932 年老牌手沖咖啡",
+      "map": "Jujiya Coffee Hakodate Ekini"
+    },
+    {
+      "id": "brk-komeda",
+      "type": "🥐 咖啡廳",
+      "name": "客美多咖啡 函館港濱店",
+      "hours": "07:00–23:00（無休）",
+      "note": "11:00 前點飲料免費送厚片吐司水煮蛋",
+      "map": "Komeda Coffee Hakodate"
+    }
+  ]
+};
 
     const EXCLUDED_ITEMS = [
-      { area: '小樽', subArea: '小樽運河・堺町通', origDay: 'Day 4 (01/11)', cat: '美食', name: '小樽三角市場用餐', reason: '市場人潮過度擁擠且排隊久候', alt: '改為 Day 4 早上先去札幌場外市場「北のグルメ亭」，再搭 JR 往小樽。', url: 'https://www.kitanogurume.co.jp/zh-tw/' },
-      { area: '札幌', subArea: '薄野・狸小路', origDay: 'Day 5 (01/12)', cat: '美食', name: '札幌かに本家 薄野店', reason: '該分店已永久歇業', alt: '改排 Day 5 晚餐「札幌かに本家 札幌站前本店」（11:30–22:00）。', url: 'https://www.kani-honke.co.jp/post/%E6%9C%AD%E5%B9%8C%E3%81%8B%E3%81%AB%E6%9C%AC%E5%AE%B6-%E6%9C%AD%E5%B9%8C%E9%A7%85%E5%89%8D%E6%9C%AC%E5%BA%97' },
-      { area: '札幌', subArea: '二條市場周邊', origDay: 'Day 4 (01/11)', cat: '美食', name: 'Soup Curry GARAKU 札幌本店', reason: '已於 2025/10 搬遷至南3条東2丁目且晚餐營業至 20:30；19:27 小樽回札幌 20:01 抵達過趕，且隔天 07:20 須集合', alt: '改為早點回飯店休息或於飯店旁狸小路輕食。', url: 'https://bobbytravel.tw/garaku/' },
-      { area: '小樽', subArea: '住之江', origDay: 'Day 4 (01/11)', cat: '景點', name: '小樽總鎮守 住吉神社', reason: 'Day 4 改為 08:30 吃場外市場、12:00 抵小樽以維持充足體力，且 Day 6 已安排北海道神宮', alt: '改為悠閒逛堺町通、Un délice 與室內花窗玻璃美術館。', url: 'https://www.visit-hokkaido.jp/tw/spot/detail_13045.html' },
-      { area: '函館', subArea: '東山（原誤記本町）', origDay: 'Day 9 (01/16)', cat: '美食', name: '地酒の蔵舎', reason: '查證確認為位於東山的酒類零售專賣店（10:00–19:00，週一休），非晚間內用居酒屋', alt: '改排「函館海鮮居酒屋 魚まさ 五稜郭總本店」（全席個室，17:00–22:00）或「成吉思汗大黑屋 函館五稜郭店」（16:00–23:30）。', url: 'https://jizakenokuraya.com/store/' },
-      { area: '札幌', subArea: '南區・藻岩山', origDay: 'Day 6 (01/13)', cat: '景點', name: '札幌藻岩山纜車百萬夜景', reason: 'Day 6 改排茨戶川冰上釣魚、奧芝商店、北大與晚間寄大行李，行程飽滿且 Day 8 已有函館山百萬夜景', alt: '留待 Day 8 (01/15) 專心欣賞函館山百萬夜景。', url: 'https://mt-moiwa.jp/guide/' },
-      { area: '札幌', subArea: '薄野・狸小路', origDay: 'Day 2 (01/09)', cat: '美食', name: '成吉思汗 大黑屋（札幌薄野分店）', reason: 'Day 2 晚餐改選氣氛較安靜、有四種肉拼盤與羊油煎特製もち的「生ラムジンギスカン 山小屋」', alt: '若仍想吃大黑屋可於函館五稜郭店補吃（已列於備用餐廳）。', url: 'https://www.bigfang.tw/blog/post/jingisukan-daikokuya-sapporo1go' },
-      { area: '札幌', subArea: '定山溪溫泉街', origDay: 'Day 4 (01/11)', cat: '甜點', name: 'tocchan cafe', reason: 'Day 3/4 對調後定山溪改排於 01/11 週一，遇該店週一固定公休', alt: '改排週一有開的「Birch terrace bakery & cafe」或「ZENERAL COFFEE STORE」（待新串補充更多選項確認）。', url: 'https://www.milione.jp/floorguide/birch-terrace/' }
-    ];
+  {
+    "area": "小樽",
+    "subArea": "小樽運河・堺町通",
+    "origDay": "原 Day 4",
+    "cat": "美食",
+    "name": "小樽三角市場用餐",
+    "reason": "市場人潮過度擁擠且排隊久候",
+    "alt": "改於札幌場外市場「北のグルメ亭」大啖海鮮早午餐，小樽午餐改吃「小樽・蕎麦屋 籔半」。",
+    "map": "Kitano Gurume Tei Sapporo"
+  },
+  {
+    "area": "札幌",
+    "subArea": "薄野・狸小路",
+    "origDay": "Day 5 (01/12)",
+    "cat": "美食",
+    "name": "札幌かに本家 薄野店",
+    "reason": "該分店已永久歇業",
+    "alt": "改排 Day 5 晚餐「札幌かに本家 札幌站前本店」（11:30–22:00）。",
+    "map": "Sapporo Kani Honke Sapporo Ekimae"
+  },
+  {
+    "area": "札幌",
+    "subArea": "二條市場周邊",
+    "origDay": "原 Day 4",
+    "cat": "美食",
+    "name": "Soup Curry GARAKU 札幌本店",
+    "reason": "搬遷後晚餐至 20:30，小樽回程趕赴過緊",
+    "alt": "已排 Day 1 Suage+ 與 Day 6 奧芝商店兩家名店湯咖哩。",
+    "map": "Soup Curry Suage+ Sapporo"
+  },
+  {
+    "area": "小樽",
+    "subArea": "住之江",
+    "origDay": "原 Day 4",
+    "cat": "景點",
+    "name": "小樽總鎮守 住吉神社",
+    "reason": "行程已排北海道神宮（成人式），保留小樽體力逛堺町通",
+    "alt": "改為悠閒逛堺町通、Un délice 與室內花窗玻璃美術館。",
+    "map": "Otaru Art Base Stained Glass Museum"
+  },
+  {
+    "area": "函館",
+    "subArea": "東山（原誤記本町）",
+    "origDay": "Day 9 (01/16)",
+    "cat": "美食",
+    "name": "地酒の蔵舎",
+    "reason": "查證為位於東山的酒類零售專賣店（10:00–19:00，週一休），非晚間內用居酒屋",
+    "alt": "改排「函館海鮮居酒屋 魚まさ 五稜郭總本店」（全席個室，17:00–22:00）或「成吉思汗大黑屋 函館五稜郭店」。",
+    "map": "Uomasa Goryokaku Main Store Hakodate"
+  },
+  {
+    "area": "札幌",
+    "subArea": "南區・藻岩山",
+    "origDay": "Day 6 (01/13)",
+    "cat": "景點",
+    "name": "札幌藻岩山纜車百萬夜景",
+    "reason": "Day 6 改排茨戶川冰上釣魚、奧芝商店、北大與寄大行李，且 Day 8 已有函館山百萬夜景",
+    "alt": "留待 Day 8 (01/15) 專心欣賞函館山百萬夜景。",
+    "map": "Mount Hakodate Ropeway"
+  },
+  {
+    "area": "札幌",
+    "subArea": "薄野・狸小路",
+    "origDay": "Day 3 (01/10)",
+    "cat": "美食",
+    "name": "成吉思汗 大黑屋（札幌薄野分店）",
+    "reason": "晚餐改選氣氛較安靜、有四種肉拼盤與羊油煎特製もち的「生ラムジンギスカン 山小屋」",
+    "alt": "若仍想吃大黑屋可於函館五稜郭店補吃（已列於備用餐廳）。",
+    "map": "Nama Lamb Jingisukan Yamagoya Sapporo"
+  },
+  {
+    "area": "札幌",
+    "subArea": "定山溪溫泉街",
+    "origDay": "Day 4 (01/11)",
+    "cat": "甜點",
+    "name": "tocchan cafe",
+    "reason": "定山溪排於 01/11 週一，遇該店週一固定公休",
+    "alt": "改選週一營業咖啡廳（Birch terrace／エクスクラメーション／雨ノ日と雪ノ日／坂ノ上の最中／フランセ／ZENERAL 待定）。",
+    "map": "Birch terrace bakery & cafe Jozankei"
+  }
+];
 
     const RULES_LIST = [
-      { id: 'R01', title: '修改前先確認規則（跨對話必遵守）', desc: '每次修改或討論行程前，皆須先檢視並確認本「規則」分頁內的所有現有規則，確保換對話串仍完整遵守。' },
-      { id: 'R02', title: '剔除項目留存與地區標示規則', desc: '凡從原本行程中移除的餐廳、景點或體驗，不可直接刪除，須移入「剔除」分頁保留紀錄，且須比照行程／必吃標註「城市＋小地區」。' },
-      { id: 'R03', title: '匯率 0.2255 與實際花費歸零記帳規則', desc: '日圓匯率固定使用 0.2255（活存換匯成本）；網頁版實際花費起始歸零由使用者自行輸入；記帳涵蓋機票、交通、住宿、美食、景點、伴手禮、其他 7 大分類；可選早餐亦須能獨立記錄金額並統計至總花費。' },
-      { id: 'R04', title: '早餐獨立分隔、勾選連動與五大類推薦規則', desc: '僅登別含早餐，札幌與函館皆不含早餐；住宿周邊早餐推薦移入行程分頁（涵蓋大眾食堂、日式定食、喫茶店、咖啡廳 Morning Set、飯糰專門店），依店家獨立分隔、可勾選且跨日同店名自動連動勾選。' },
-      { id: 'R05', title: '伴手禮與餐廳雙城補買規則', desc: '伴手禮商店與連鎖餐廳若札幌、函館皆有分店，兩邊城市皆須列出（六花亭、北菓樓開拓米果、LeTAO、Royce、Snaffle\x27s、成吉思汗大黑屋），方便札幌沒買滿或效期過短時在函館補齊。' },
-      { id: 'R06', title: '營業時間與公休日完整標註規則', desc: '行程與必吃中的所有店家、景點、交通皆須標註營業時間與公休日，排程主動避開當日公休，並標明僅收現金／需預約／歇業資訊。' },
-      { id: 'R07', title: '必吃排序與行程雙向連動規則', desc: '必吃清單依「地區（城市＋小地區）＞正餐＞甜點＞宵夜」排序，附 Google 地圖連結，並與行程打卡雙向連動。' },
-      { id: 'R08', title: '防風雪風險與體力節奏規劃規則', desc: '風雪高風險／長程拉車行程（定山溪、旭川）不排最後兩天，須留防風雪緩衝日；每日下午安排咖啡廳甜點休息，零下戶外以短距離步行＋地下街／拱廊／計程車為主；體驗單項每人不超過 ¥15,000；JR 單買優於周遊券。' },
-      { id: 'R09', title: '情侶雙方偏好與避開清單規則', desc: '男方：不逛流行服飾店與時尚百貨、早起避人潮、餐廳安靜、重視早餐品質、標註吸菸區與溫泉男女湯交換時間；女友：不逛純觀賞性日式庭園、不要螃蟹吃到飽／自助餐（改單點或會席）、偏好三點分離衛浴與浴缸；已預訂之登別住宿不列於行前必預約檢核表。' },
-      { id: 'R10', title: '手機放大字體不跑版排版規則', desc: '配合手機放大字體設定，網頁版頂部標題、導覽分頁與摘要列皆採自動換行與堆疊排版，避免跑版或文字截斷。' },
-      { id: 'R11', title: '雙軌同步對齊規則', desc: '採用 Google 試算表與手機版 HTML 雙軌並存，每次行程、餐廳、早餐、剔除或規則異動時，兩邊皆須同步更新並對齊一致（2026/11/20 新增）。' }
-    ];
+  {
+    "id": "R01",
+    "title": "修改前先確認規則（跨對話必遵守）",
+    "desc": "每次修改或討論行程前，皆須先檢視並確認本「規則」分頁內的所有現有規則，確保換對話串仍完整遵守。"
+  },
+  {
+    "id": "R02",
+    "title": "移出項目嚴禁刪除（剔除／彈性備用留存）規則",
+    "desc": "凡從原行程移出之餐廳、景點或體驗，嚴禁直接刪除，須依性質移入「剔除」分頁或「彈性備用區」完整保留紀錄，並標註「城市＋小地區」，以備日後查詢或恢復（2026/12/03 修訂）。"
+  },
+  {
+    "id": "R03",
+    "title": "匯率 0.2255 與實際花費歸零記帳規則",
+    "desc": "日圓匯率固定使用 0.2255（活存換匯成本）；網頁版實際花費起始歸零由使用者自行輸入；記帳涵蓋機票、交通、住宿、美食、景點、伴手禮、其他 7 大分類；可選早餐亦須能獨立記錄金額並統計至總花費。"
+  },
+  {
+    "id": "R04",
+    "title": "早餐獨立分隔、勾選連動與五大類推薦規則",
+    "desc": "僅登別含早餐，札幌與函館皆不含早餐；住宿周邊早餐推薦移入行程分頁（涵蓋大眾食堂、日式定食、喫茶店、咖啡廳 Morning Set、飯糰專門店），依店家獨立分隔、可勾選且跨日同店名自動連動勾選。"
+  },
+  {
+    "id": "R05",
+    "title": "伴手禮與餐廳雙城補買規則",
+    "desc": "伴手禮商店與連鎖餐廳若札幌、函館皆有分店，兩邊城市皆須列出（六花亭、北菓樓開拓米果、LeTAO、Royce、Snaffle's、成吉思汗大黑屋），方便札幌沒買滿或效期過短時在函館補齊。"
+  },
+  {
+    "id": "R06",
+    "title": "營業時間與公休日完整標註規則",
+    "desc": "行程與必吃中的所有店家、景點、交通皆須標註營業時間與公休日，排程主動避開當日公休，並標明僅收現金／需預約／歇業資訊。"
+  },
+  {
+    "id": "R07",
+    "title": "必吃排序與行程雙向連動規則",
+    "desc": "必吃清單依「地區（城市＋小地區）＞正餐＞甜點＞宵夜」排序，附 Google 地圖連結，並與行程打卡雙向連動。"
+  },
+  {
+    "id": "R08",
+    "title": "防風雪風險與體力節奏規劃規則",
+    "desc": "風雪高風險／長程拉車行程（定山溪、旭川）不排最後兩天，須留防風雪緩衝日；每日下午安排咖啡廳甜點休息，零下戶外以短距離步行＋地下街／拱廊／計程車為主；體驗單項每人不超過 ¥15,000；JR 單買優於周遊券。"
+  },
+  {
+    "id": "R09",
+    "title": "情侶雙方偏好與避開清單規則",
+    "desc": "男方：不逛流行服飾店與時尚百貨、早起避人潮、餐廳安靜、喜歡在地庶民美食（不要大部分正餐都是高單價餐廳）、重視早餐品質、標註吸菸區與溫泉男女湯交換時間；女友：不逛純觀賞性日式庭園、不要螃蟹吃到飽／自助餐、不喜歡一餐只吃單調單一品項（若有煎餃／叉燒等副食可點則可接受）、偏好三點分離衛浴與浴缸；已預訂之登別住宿不列於行前必預約檢核表（2026/12/03 修訂）。"
+  },
+  {
+    "id": "R10",
+    "title": "手機放大字體不跑版排版規則",
+    "desc": "配合手機放大字體設定，網頁版頂部標題、導覽分頁與摘要列皆採自動換行與堆疊排版，避免跑版或文字截斷。"
+  },
+  {
+    "id": "R11",
+    "title": "雙軌同步對齊規則",
+    "desc": "採用 Google 試算表與手機版 HTML 雙軌並存，每次行程、餐廳、早餐、剔除或規則異動時，兩邊皆須同步更新並對齊一致（2026/11/20 新增）。"
+  },
+  {
+    "id": "R12",
+    "title": "連結精簡規則（一般地點僅列 Google 地圖）",
+    "desc": "除非為特殊季節活動／祭典或線上預約入口，一般景點、餐廳、飯店與店家一律僅列出 Google 地圖連結，不提供官網連結（2026/12/03 新增）。"
+  }
+];
 
     const CAT_STYLE = {
       '航班': 'bg-indigo-100 text-indigo-800',
@@ -765,436 +1982,639 @@
     };
 
     const LOC_META = {
-      "d1-0": {
-            "addr": "〒066-0012 北海道千歳市美々 新千歳空港",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "入境後至 1F 搭機場連絡巴士（約 65–74 分）",
-                  "tm": "transit"
-            }
-      },
-      "d1-1": {
-            "addr": "Susukino, Chuo Ward, Sapporo, Hokkaido",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "下車步行 約 5 分",
-                  "tm": "walking"
-            }
-      },
-      "d1-2": {
-            "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "沿狸小路拱廊步行 約 6 分（450m）",
-                  "tm": "walking"
-            }
-      },
-      "d1-3": {
-            "addr": "Majisand, Minami 2 Jonishi 1 Chome, Chuo Ward, Sapporo",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "沿狸小路拱廊步行 約 2 分（150m）",
-                  "tm": "walking"
-            }
-      },
-      "d1-4": {
-            "addr": "本陣狸大明神社 札幌市中央区南3条西5丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 3 分（250m）",
-                  "tm": "walking"
-            }
-      },
-      "d1-5": {
-            "addr": "スープカレー Suage+ 札幌市中央区南4条西5丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 4 分（300m）",
-                  "tm": "walking"
-            }
-      },
-      "d1-6": {
-            "addr": "GELATERIA La Giostra 札幌市中央区南3条西7丁目",
-            "nextLeg": null
-      },
-      "d3-0": {
-            "addr": "42.965655, 141.161618",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "下車步行 約 2 分",
-                  "tm": "walking"
-            }
-      },
-      "d3-1": {
-            "addr": "北海道札幌市南区定山渓温泉西4丁目356 J・glacée",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "溫泉街步行 約 3 分（200m）",
-                  "tm": "walking"
-            }
-      },
-      "d3-2": {
-            "addr": "紅葉亭 札幌市南区定山渓温泉西4丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 8 分（600m）",
-                  "tm": "walking"
-            }
-      },
-      "d3-3": {
-            "addr": "北海道札幌市南区定山渓温泉東4丁目319 tocchan cafe",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行至定山溪神社前站 約 4 分",
-                  "tm": "walking"
-            }
-      },
-      "d3-4": {
-            "addr": "定山渓神社前バス停 札幌市南区定山渓温泉東3丁目",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "路線巴士 12H 約 10–15 分",
-                  "tm": "transit"
-            }
-      },
-      "d3-5": {
-            "addr": "北海道札幌市南区定山渓608-2 豊平峡温泉",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "17:00 河童 Liner 末班車直達薄野（約 65 分）",
-                  "tm": "transit"
-            }
-      },
-      "d3-6": {
-            "addr": "北海道札幌市南区定山渓608-2 豊平峡温泉",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "薄野下車步行 約 5 分",
-                  "tm": "walking"
-            }
-      },
-      "d3-7": {
-            "addr": "麺屋 雪風 すすきの本店 札幌市中央区南7条西4丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 7 分（550m）",
-                  "tm": "walking"
-            }
-      },
-      "d3-8": {
-            "addr": "酒と銀シャリ せいす 札幌市中央区南2条西6丁目",
-            "nextLeg": null
-      },
-      "d5-0": {
-            "addr": "1 Chome Odorinishi, Chuo Ward, Sapporo, Hokkaido 060-0042",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "18:50 返抵大通／札幌站後步行至站前本店（約 10 分）",
-                  "tm": "walking"
-            }
-      },
-      "d5-1": {
-            "addr": "札幌かに本家 札幌駅前本店 札幌市中央区北3条西2丁目1-18",
-            "nextLeg": null
-      },
-      "d7-0": {
-            "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
-            "nextLeg": {
-                  "icon": "🚇",
-                  "text": "地鐵南北線至 JR 札幌站（約 10 分）",
-                  "tm": "transit"
-            }
-      },
-      "d7-1": {
-            "addr": "JR Noboribetsu Station, Hokkaido, Japan",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "道南巴士上登別溫泉街（約 15 分）",
-                  "tm": "transit"
-            }
-      },
-      "d7-2": {
-            "addr": "登別地獄谷 北海道登別市登別温泉町",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "溫泉街步行至飯店 約 8 分（600m）",
-                  "tm": "walking"
-            }
-      },
-      "d7-3": {
-            "addr": "北海道登別市登別温泉町29 ホテルゆもと登別",
-            "nextLeg": null
-      },
-      "d8-0": {
-            "addr": "北海道登別市登別温泉町29 ホテルゆもと登別",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "對面搭道南巴士往 JR 登別站（約 15 分）",
-                  "tm": "transit"
-            }
-      },
-      "d8-1": {
-            "addr": "〒040-0063 北海道函館市若松町12-13",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "JR 函館站步行 約 3 分（250m）",
-                  "tm": "walking"
-            }
-      },
-      "d8-2": {
-            "addr": "北海道函館市若松町6-3 ホテルリソル函館",
-            "nextLeg": {
-                  "icon": "🚃",
-                  "text": "市電 函館駅前➔十字街＋步行（約 12 分）",
-                  "tm": "transit"
-            }
-      },
-      "d8-3": {
-            "addr": "金森赤レンガ倉庫 北海道函館市末広町14-12",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行至函館山纜車站 約 10 分（上坡，冷可搭計程車 4 分）",
-                  "tm": "walking"
-            }
-      },
-      "d8-4": {
-            "addr": "函館山ロープウェイ 北海道函館市元町19-7",
-            "nextLeg": null
-      },
-      "d9-0": {
-            "addr": "函館朝市 北海道函館市若松町9-19",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行至摩周丸 約 4 分（或 JR 函館站搭特急往大沼 25 分）",
-                  "tm": "walking"
-            }
-      },
-      "d9-1": {
-            "addr": "函館市青函連絡船記念館摩周丸 北海道函館市若松町12",
-            "nextLeg": {
-                  "icon": "🚃",
-                  "text": "市電 函館駅前➔五稜郭公園前＋步行（約 25 分）",
-                  "tm": "transit"
-            }
-      },
-      "d9-2": {
-            "addr": "五稜郭タワー 北海道函館市五稜郭町43-9",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行至六花亭五稜郭店 約 5 分（350m）",
-                  "tm": "walking"
-            }
-      },
-      "d9-3": {
-            "addr": "六花亭 五稜郭店 北海道函館市五稜郭町27-6",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "公車或計程車 約 10 分（2.2km）",
-                  "tm": "transit"
-            }
-      },
-      "d9-4": {
-            "addr": "北海道函館市万代町16-25 酒ブティック越前屋",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "公車或計程車回五稜郭 約 10 分",
-                  "tm": "transit"
-            }
-      },
-      "d9-5": {
-            "addr": "湯の川温泉 松倉川河口 北海道函館市湯川町",
-            "nextLeg": {
-                  "icon": "🚃",
-                  "text": "市電 湯の川温泉➔五稜郭公園前（約 18 分）",
-                  "tm": "transit"
-            }
-      },
-      "d9-6": {
-            "addr": "北海道函館市本町4-7 函館海鮮居酒屋 魚まさ 五稜郭総本店",
-            "nextLeg": null
-      },
-      "d10-0": {
-            "addr": "函館朝市 北海道函館市若松町9-19",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "回飯店取行李至函館站前搭帝產巴士（約 3 分）",
-                  "tm": "walking"
-            }
-      },
-      "d10-1": {
-            "addr": "〒042-0952 北海道函館市高松町511",
-            "nextLeg": {
-                  "icon": "✈️",
-                  "text": "機場報到登機（約 2 小時前）",
-                  "tm": "transit"
-            }
-      },
-      "d10-2": {
-            "addr": "〒042-0952 北海道函館市高松町511",
-            "nextLeg": null
-      },
-      "d2-0": {
-            "addr": "北海道札幌市中央区北11条西22丁目4-1 北のグルメ亭",
-            "nextLeg": {
-                  "icon": "🚆",
-                  "text": "飯店免費接駁回市區或 JR 桑園➔札幌（約 15 分）",
-                  "tm": "transit"
-            }
-      },
-      "d2-1": {
-            "addr": "札幌ステラプレイス 札幌市中央区北5条西2丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "站前步行 約 7 分（500m）",
-                  "tm": "walking"
-            }
-      },
-      "d2-2": {
-            "addr": "北海道庁旧本庁舎 札幌市中央区北3条西6丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 5 分（350m）",
-                  "tm": "walking"
-            }
-      },
-      "d2-3": {
-            "addr": "雪印パーラー 札幌本店 札幌市中央区北2条西3丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 3 分（200m）",
-                  "tm": "walking"
-            }
-      },
-      "d2-4": {
-            "addr": "北菓楼 札幌本館 札幌市中央区北1条西5丁目",
-            "nextLeg": {
-                  "icon": "🚇",
-                  "text": "大通地下街步行約 10 分或地鐵 1 站至薄野",
-                  "tm": "transit"
-            }
-      },
-      "d2-5": {
-            "addr": "北海道札幌市中央区南4条西4-13-2 第5グリーンビル1F 生ラムジンギスカン山小屋",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 5 分（380m）",
-                  "tm": "walking"
-            }
-      },
-      "d2-6": {
-            "addr": "パフェ、珈琲、酒、佐藤 札幌市中央区南1条西2丁目",
-            "nextLeg": null
-      },
-      "d4-0": {
-            "addr": "北海道神宮 札幌市中央区宮ケ丘474",
-            "nextLeg": {
-                  "icon": "🚕",
-                  "text": "計程車約 10 分至 JR 琴似／桑園站➔JR 往小樽（約 35 分）",
-                  "tm": "transit"
-            }
-      },
-      "d4-1": {
-            "addr": "〒047-0032 北海道小樽市稲穂2丁目22-15",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行至堺町通 約 12 分（或計程車 4 分）",
-                  "tm": "walking"
-            }
-      },
-      "d4-2": {
-            "addr": "北菓楼 小樽本館 北海道小樽市堺町7-22",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 8 分（600m）",
-                  "tm": "walking"
-            }
-      },
-      "d4-3": {
-            "addr": "北海道小樽市住ノ江1丁目5-1 アンデリス",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行 約 12 分（或計程車 4 分）",
-                  "tm": "walking"
-            }
-      },
-      "d4-4": {
-            "addr": "北海道小樽市色内1丁目2-17 小樽芸術村 ステンドグラス美術館",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行至運河淺草橋 約 3 分（200m）",
-                  "tm": "walking"
-            }
-      },
-      "d4-5": {
-            "addr": "〒047-0007 北海道小樽市港町5",
-            "nextLeg": {
-                  "icon": "🚆",
-                  "text": "步行回小樽站搭 JR 函館本線至「發寒站」步行 9 分（約 40 分）",
-                  "tm": "transit"
-            }
-      },
-      "d4-6": {
-            "addr": "〒063-0828 北海道札幌市西区発寒8条12丁目1-1",
-            "nextLeg": null
-      },
-      "d6-0": {
-            "addr": "〒060-0808 北海道札幌市北区北8条西3丁目28",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "冰釣返回札幌站北口後步行至奧芝商店 約 5 分（400m）",
-                  "tm": "walking"
-            }
-      },
-      "d6-1": {
-            "addr": "奥芝商店 駅前創成寺 札幌市中央区北4条西1丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行至北海道大學校園 約 12 分（或計程車 4 分）",
-                  "tm": "walking"
-            }
-      },
-      "d6-2": {
-            "addr": "〒060-0809 北海道札幌市北区北9条西5丁目",
-            "nextLeg": {
-                  "icon": "🚆",
-                  "text": "從札幌站搭 1 站 JR 至苗穗站步行 3 分（或計程車 8 分）",
-                  "tm": "transit"
-            }
-      },
-      "d6-3": {
-            "addr": "〒065-0007 北海道札幌市東区北7条東9丁目2-20",
-            "nextLeg": {
-                  "icon": "🚌",
-                  "text": "巴士或計程車返回大通公園（約 12 分）",
-                  "tm": "transit"
-            }
-      },
-      "d6-4": {
-            "addr": "〒060-0042 北海道札幌市中央区大通西3丁目",
-            "nextLeg": {
-                  "icon": "🚶",
-                  "text": "步行回 Hotel Vista 約 5 分（350m）",
-                  "tm": "walking"
-            }
-      },
-      "d6-5": {
-            "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
-            "nextLeg": null
-      }
+  "d1-0": {
+    "addr": "〒066-0012 北海道千歳市美々 新千歳空港",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "入境後至 1F 搭機場連絡巴士（約 65–74 分）",
+      "tm": "transit"
+    }
+  },
+  "d1-1": {
+    "addr": "Susukino, Chuo Ward, Sapporo, Hokkaido",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "下車步行 約 5 分",
+      "tm": "walking"
+    }
+  },
+  "d1-2": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "沿狸小路拱廊步行 約 6 分（450m）",
+      "tm": "walking"
+    }
+  },
+  "d1-3": {
+    "addr": "Majisand, Minami 2 Jonishi 1 Chome, Chuo Ward, Sapporo",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "沿狸小路拱廊步行 約 2 分（150m）",
+      "tm": "walking"
+    }
+  },
+  "d1-4": {
+    "addr": "本陣狸大明神社 札幌市中央区南3条西5丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行 約 3 分（250m）",
+      "tm": "walking"
+    }
+  },
+  "d1-5": {
+    "addr": "スープカレー Suage+ 札幌市中央区南4条西5丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行 約 4 分（300m）",
+      "tm": "walking"
+    }
+  },
+  "d1-6": {
+    "addr": "GELATERIA La Giostra 札幌市中央区南3条西7丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "沿拱廊散步回飯店 約 4 分",
+      "tm": "walking"
+    }
+  },
+  "d1-7": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": null
+  },
+  "d2-0": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": {
+      "icon": "🚇",
+      "text": "地鐵南北線往 JR 札幌站（約 10 分）",
+      "tm": "transit"
+    }
+  },
+  "d2-1": {
+    "addr": "〒047-0032 北海道小樽市稲穂2丁目22-15",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "出站步行至籔半 約 3 分（250m）",
+      "tm": "walking"
+    }
+  },
+  "d2-2": {
+    "addr": "北海道小樽市稲穂2丁目19-14 蕎麦屋 籔半",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "散步往堺町通 約 10 分（或計程車 4 分）",
+      "tm": "walking"
+    }
+  },
+  "d2-3": {
+    "addr": "北菓楼 小樽本館 北海道小樽市堺町7-22",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行 約 8 分（600m）",
+      "tm": "walking"
+    }
+  },
+  "d2-4": {
+    "addr": "北海道小樽市住ノ江1丁目5-1 アンデリス",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行 約 12 分（或計程車 4 分）",
+      "tm": "walking"
+    }
+  },
+  "d2-5": {
+    "addr": "北海道小樽市色内1丁目2-17 小樽芸術村 ステンドグラス美術館",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至運河淺草橋 約 3 分（200m）",
+      "tm": "walking"
+    }
+  },
+  "d2-6": {
+    "addr": "〒047-0007 北海道小樽市港町5",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "沿堺町／運河散步至迴轉壽司 約 8–10 分",
+      "tm": "walking"
+    }
+  },
+  "d2-7": {
+    "addr": "北海道小樽市堺町3-1 回転寿し 和楽 小樽店",
+    "nextLeg": {
+      "icon": "🚆",
+      "text": "步行至南小樽站／小樽站搭 JR 返札幌（約 40 分）",
+      "tm": "transit"
+    }
+  },
+  "d2-8": {
+    "addr": "〒060-0806 北海道札幌市北区北6条西4丁目 JR札幌駅",
+    "nextLeg": {
+      "icon": "🚇",
+      "text": "地下街步行或地鐵至大通／佐藤聖代（約 12 分）",
+      "tm": "transit"
+    }
+  },
+  "d2-9": {
+    "addr": "パフェ、珈琲、酒、佐藤 札幌市中央区南1条西2丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "散步回 Hotel Vista 約 7 分",
+      "tm": "walking"
+    }
+  },
+  "d2-10": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": null
+  },
+  "d3-0": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "飯店免費接駁車或 JR 桑園站步行 8 分",
+      "tm": "transit"
+    }
+  },
+  "d3-1": {
+    "addr": "北海道札幌市中央区北11条西22丁目4-1 北のグルメ亭",
+    "nextLeg": {
+      "icon": "🚕",
+      "text": "計程車直達北海道神宮 約 8–10 分",
+      "tm": "driving"
+    }
+  },
+  "d3-2": {
+    "addr": "北海道神宮 札幌市中央区宮ケ丘474",
+    "nextLeg": {
+      "icon": "🚇",
+      "text": "圓山公園站搭地鐵東西線至宮之澤站＋步行 7 分（約 20 分）",
+      "tm": "transit"
+    }
+  },
+  "d3-3": {
+    "addr": "北海道札幌市西区宮の沢2条2丁目11-36 白い恋人パーク",
+    "nextLeg": {
+      "icon": "🚇",
+      "text": "地鐵東西線回大通➔札幌站（約 25 分；或計程車 4 分順逛 AEON 發寒）",
+      "tm": "transit"
+    }
+  },
+  "d3-4": {
+    "addr": "札幌ステラプレイス 札幌市中央区北5条西2丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "站前步行 約 7 分（500m）",
+      "tm": "walking"
+    }
+  },
+  "d3-5": {
+    "addr": "北海道庁旧本庁舎 札幌市中央区北3条西6丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行 約 5 分（350m）",
+      "tm": "walking"
+    }
+  },
+  "d3-6": {
+    "addr": "雪印パーラー 札幌本店 札幌市中央区北2条西3丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行 約 3 分（200m）",
+      "tm": "walking"
+    }
+  },
+  "d3-7": {
+    "addr": "北菓楼 札幌本館 札幌市中央区北1条西5丁目",
+    "nextLeg": {
+      "icon": "🚇",
+      "text": "大通地下街步行約 10 分或地鐵 1 站至薄野",
+      "tm": "transit"
+    }
+  },
+  "d3-8": {
+    "addr": "北海道札幌市中央区南4条西4-13-2 第5グリーンビル1F 生ラムジンギスカン山小屋",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行回 Hotel Vista 約 4 分",
+      "tm": "walking"
+    }
+  },
+  "d3-9": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": null
+  },
+  "d4-0": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "買飯糰後步行至大通西1／薄野站牌（約 5 分）",
+      "tm": "walking"
+    }
+  },
+  "d4-1": {
+    "addr": "42.965655, 141.161618",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "定山溪湯之町下車步行 約 2 分",
+      "tm": "walking"
+    }
+  },
+  "d4-2": {
+    "addr": "北海道札幌市南区定山渓温泉西4丁目356 ふる川果日",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "溫泉街步行 約 3 分（200m）",
+      "tm": "walking"
+    }
+  },
+  "d4-3": {
+    "addr": "紅葉亭 札幌市南区定山渓温泉西4丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至咖啡廳約 5–8 分",
+      "tm": "walking"
+    }
+  },
+  "d4-4": {
+    "addr": "北海道札幌市南区定山渓温泉東3丁目 Birch terrace bakery & cafe",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至定山溪神社前站牌 約 2 分",
+      "tm": "walking"
+    }
+  },
+  "d4-5": {
+    "addr": "定山渓神社前バス停 札幌市南区定山渓温泉東3丁目",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "一般路線巴士 12H 約 10–15 分",
+      "tm": "transit"
+    }
+  },
+  "d4-6": {
+    "addr": "北海道札幌市南区定山渓608-2 豊平峡温泉",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "17:00 河童 Liner 末班車直達薄野（約 65 分）",
+      "tm": "transit"
+    }
+  },
+  "d4-7": {
+    "addr": "北海道札幌市南区定山渓608-2 豊平峡温泉",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "薄野下車步行至麵屋雪風 約 5 分",
+      "tm": "walking"
+    }
+  },
+  "d4-8": {
+    "addr": "麺屋 雪風 すすきの本店 札幌市中央区南7条西4丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至 SEIS 約 7 分（550m）",
+      "tm": "walking"
+    }
+  },
+  "d4-9": {
+    "addr": "酒と銀シャリ せいす 札幌市中央区南2条西6丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行回飯店 約 2 分",
+      "tm": "walking"
+    }
+  },
+  "d4-10": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": null
+  },
+  "d5-0": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至大通西 1 丁目集合點 約 10 分",
+      "tm": "walking"
+    }
+  },
+  "d5-1": {
+    "addr": "1 Chome Odorinishi, Chuo Ward, Sapporo, Hokkaido 060-0042",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "18:50 回抵市區步行至螃蟹本家 約 10 分",
+      "tm": "walking"
+    }
+  },
+  "d5-2": {
+    "addr": "札幌かに本家 札幌駅前本店 札幌市中央区北3条西2丁目1-18",
+    "nextLeg": {
+      "icon": "🚇",
+      "text": "地鐵南北線回薄野／大通（約 8 分）",
+      "tm": "transit"
+    }
+  },
+  "d5-3": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": null
+  },
+  "d6-0": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": {
+      "icon": "🚇",
+      "text": "地鐵至札幌站北口步行 3 分",
+      "tm": "transit"
+    }
+  },
+  "d6-1": {
+    "addr": "〒060-0808 北海道札幌市北区北8条西3丁目28",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "冰釣解散步行至奧芝商店 約 5 分（400m）",
+      "tm": "walking"
+    }
+  },
+  "d6-2": {
+    "addr": "奥芝商店 駅前創成寺 札幌市中央区北4条西1丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至北海道大學校園 約 12 分（或計程車 4 分）",
+      "tm": "walking"
+    }
+  },
+  "d6-3": {
+    "addr": "〒060-0809 北海道札幌市北区北9条西5丁目",
+    "nextLeg": {
+      "icon": "🚆",
+      "text": "從札幌站搭 1 站 JR 至苗穗站步行 3 分（或計程車 8 分）",
+      "tm": "transit"
+    }
+  },
+  "d6-4": {
+    "addr": "〒065-0007 北海道札幌市東区北7条東9丁目2-20",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "巴士或計程車返回大通／狸小路晚餐（約 12 分）",
+      "tm": "transit"
+    }
+  },
+  "d6-5": {
+    "addr": "北海道札幌市中央区南2条西6丁目 瑠玖＆魚平",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至大通公園 約 5 分",
+      "tm": "walking"
+    }
+  },
+  "d6-6": {
+    "addr": "〒060-0042 北海道札幌市中央区大通西3丁目",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行回 Hotel Vista 約 5 分（350m）",
+      "tm": "walking"
+    }
+  },
+  "d6-7": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": null
+  },
+  "d7-0": {
+    "addr": "〒060-0063 北海道札幌市中央区南3条西5丁目16",
+    "nextLeg": {
+      "icon": "🚇",
+      "text": "地鐵南北線至 JR 札幌站（約 10 分）",
+      "tm": "transit"
+    }
+  },
+  "d7-1": {
+    "addr": "JR Noboribetsu Station, Hokkaido, Japan",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "道南巴士上登別溫泉街（約 15–20 分）",
+      "tm": "transit"
+    }
+  },
+  "d7-2": {
+    "addr": "北海道登別市登別温泉町60 PIZZERIA ASTRA",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "溫泉街步行至地獄谷 約 8 分",
+      "tm": "walking"
+    }
+  },
+  "d7-3": {
+    "addr": "登別地獄谷 北海道登別市登別温泉町",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "溫泉街步行至飯店 約 8 分（600m）",
+      "tm": "walking"
+    }
+  },
+  "d7-4": {
+    "addr": "北海道登別市登別温泉町29 ホテルゆもと登別",
+    "nextLeg": null
+  },
+  "d8-0": {
+    "addr": "北海道登別市登別温泉町29 ホテルゆもと登別",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "09:20 對面搭道南巴士往 JR 登別站（約 15–27 分）",
+      "tm": "transit"
+    }
+  },
+  "d8-1": {
+    "addr": "〒040-0063 北海道函館市若松町12-13",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "JR 函館站步行 約 3 分（250m）",
+      "tm": "walking"
+    }
+  },
+  "d8-2": {
+    "addr": "北海道函館市若松町6-3 ホテルリソル函館",
+    "nextLeg": {
+      "icon": "🚃",
+      "text": "市電 函館駅前➔十字街＋步行至灣區（約 12 分）",
+      "tm": "transit"
+    }
+  },
+  "d8-3": {
+    "addr": "北海道函館市末広町14-17 ラッキーピエロ マリーナ末広店",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "旁邊即金森紅磚倉庫（步行 2 分）",
+      "tm": "walking"
+    }
+  },
+  "d8-4": {
+    "addr": "金森赤レンガ倉庫 北海道函館市末広町14-12",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至函館山纜車站 約 10 分（上坡，冷可搭計程車 4 分）",
+      "tm": "walking"
+    }
+  },
+  "d8-5": {
+    "addr": "函館山ロープウェイ 北海道函館市元町19-7",
+    "nextLeg": {
+      "icon": "🚃",
+      "text": "市電返函館站前用餐（約 12 分）",
+      "tm": "transit"
+    }
+  },
+  "d8-6": {
+    "addr": "北海道函館市若松町20-1 キラリス函館B1F 根室花まる",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行回 Hotel Resol 約 2 分",
+      "tm": "walking"
+    }
+  },
+  "d8-7": {
+    "addr": "北海道函館市若松町6-3 ホテルリソル函館",
+    "nextLeg": null
+  },
+  "d9-0": {
+    "addr": "北海道函館市若松町6-3 ホテルリソル函館",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行 3 分至對面函館朝市",
+      "tm": "walking"
+    }
+  },
+  "d9-1": {
+    "addr": "函館朝市 北海道函館市若松町9-19",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至摩周丸 約 4 分（或 JR 搭特急往大沼 25 分）",
+      "tm": "walking"
+    }
+  },
+  "d9-2": {
+    "addr": "函館市青函連絡船記念館摩周丸 北海道函館市若松町12",
+    "nextLeg": {
+      "icon": "🚃",
+      "text": "市電 函館駅前➔五稜郭公園前＋步行（約 25 分）",
+      "tm": "transit"
+    }
+  },
+  "d9-3": {
+    "addr": "五稜郭タワー 北海道函館市五稜郭町43-9",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "步行至六花亭五稜郭店 約 5 分（350m）",
+      "tm": "walking"
+    }
+  },
+  "d9-4": {
+    "addr": "六花亭 五稜郭店 北海道函館市五稜郭町27-6",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "公車或計程車 約 10 分（2.2km）",
+      "tm": "transit"
+    }
+  },
+  "d9-5": {
+    "addr": "北海道函館市万代町16-25 酒ブティック越前屋",
+    "nextLeg": {
+      "icon": "🚌",
+      "text": "公車或計程車回五稜郭 約 10 分",
+      "tm": "transit"
+    }
+  },
+  "d9-6": {
+    "addr": "湯の川温泉 松倉川河口 北海道函館市湯川町",
+    "nextLeg": {
+      "icon": "🚃",
+      "text": "市電 湯の川温泉➔五稜郭公園前（約 18 分）",
+      "tm": "transit"
+    }
+  },
+  "d9-7": {
+    "addr": "北海道函館市本町4-7 函館海鮮居酒屋 魚まさ 五稜郭総本店",
+    "nextLeg": {
+      "icon": "🚃",
+      "text": "市電或計程車回 Hotel Resol（約 15 分）",
+      "tm": "transit"
+    }
+  },
+  "d9-8": {
+    "addr": "北海道函館市若松町6-3 ホテルリソル函館",
+    "nextLeg": null
+  },
+  "d10-0": {
+    "addr": "北海道函館市若松町6-3 ホテルリソル函館",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "寄放行李步行至函館朝市（約 3 分）",
+      "tm": "walking"
+    }
+  },
+  "d10-1": {
+    "addr": "函館朝市 北海道函館市若松町9-19",
+    "nextLeg": {
+      "icon": "🚶",
+      "text": "回飯店取行李至函館站前搭帝產巴士（約 3 分）",
+      "tm": "walking"
+    }
+  },
+  "d10-2": {
+    "addr": "〒042-0952 北海道函館市高松町511",
+    "nextLeg": {
+      "icon": "✈️",
+      "text": "機場報到登機（約 2 小時前）",
+      "tm": "transit"
+    }
+  },
+  "d10-3": {
+    "addr": "〒042-0952 北海道函館市高松町511",
+    "nextLeg": null
+  }
 };
 
     const GAS_URL = 'https://script.google.com/macros/s/AKfycbwDMqSvB_RNqohpC2Iy0nN-Lf-C31u42rPakVFYilB-YfSWMzjXb7GBYzUQYkzK5xBy/exec';
     const API_TOKEN = 'hkd2027-sync';
 
     const BUDGET_CATS = [
-      { key: '機票', label: '✈️ 機票', estJpy: 0, estTwd: 40480 },
-      { key: '住宿', label: '🏨 住宿（9晚）', estJpy: 104844, estTwd: 0 },
-      { key: '交通', label: '🚆 交通 / 行李', estJpy: 62980, estTwd: 0 },
-      { key: '美食', label: '🍜 美食 / 甜點', estJpy: 147200, estTwd: 0 },
-      { key: '景點', label: '🎫 景點 / 體驗', estJpy: 55300, estTwd: 0 },
-      { key: '伴手禮', label: '🎁 伴手禮 / 購物', estJpy: 30000, estTwd: 0 },
-      { key: '其他', label: '📦 其他 / 網卡保險', estJpy: 20000, estTwd: 3600 }
-    ];
+  {
+    "key": "機票",
+    "label": "✈️ 機票",
+    "estJpy": 0,
+    "estTwd": 40480
+  },
+  {
+    "key": "住宿",
+    "label": "🏨 住宿（9晚）",
+    "estJpy": 104844,
+    "estTwd": 0
+  },
+  {
+    "key": "交通",
+    "label": "🚆 交通 / 行李",
+    "estJpy": 65520,
+    "estTwd": 0
+  },
+  {
+    "key": "美食",
+    "label": "🍜 美食 / 甜點",
+    "estJpy": 145000,
+    "estTwd": 0
+  },
+  {
+    "key": "景點",
+    "label": "🎫 景點 / 體驗",
+    "estJpy": 55497,
+    "estTwd": 0
+  },
+  {
+    "key": "伴手禮",
+    "label": "🎁 伴手禮 / 購物",
+    "estJpy": 30000,
+    "estTwd": 0
+  },
+  {
+    "key": "其他",
+    "label": "📦 其他 / 網卡保險",
+    "estJpy": 20000,
+    "estTwd": 3600
+  }
+];
 
     function defaultBudgetCat(itCat) {
       if (itCat === '航班') return '機票';
@@ -1217,11 +2637,13 @@
     try {
       foodChecked = JSON.parse(localStorage.getItem('hkd2027_food') || '{}');
       bookingChecked = JSON.parse(localStorage.getItem('hkd2027_booking') || '{}');
+      breakfastChecked = JSON.parse(localStorage.getItem('hkd2027_breakfast') || '{}');
       itineraryRecords = JSON.parse(localStorage.getItem('hkd2027_records') || '{}');
       customExpenses = JSON.parse(localStorage.getItem('hkd2027_custom_exp') || '{}');
     } catch (e) {
       foodChecked = {};
       bookingChecked = {};
+      breakfastChecked = {};
       itineraryRecords = {};
       customExpenses = {};
     }
@@ -1238,6 +2660,7 @@
       try {
         localStorage.setItem('hkd2027_food', JSON.stringify(foodChecked));
         localStorage.setItem('hkd2027_booking', JSON.stringify(bookingChecked));
+        localStorage.setItem('hkd2027_breakfast', JSON.stringify(breakfastChecked));
         localStorage.setItem('hkd2027_records', JSON.stringify(itineraryRecords));
         localStorage.setItem('hkd2027_custom_exp', JSON.stringify(customExpenses));
       } catch (e) {}
@@ -1267,8 +2690,10 @@
           Object.entries(json.data).forEach(([id, rec]) => {
             if (id.startsWith('f')) {
               foodChecked[id] = !!rec.checked;
-            } else if (id.startsWith('b')) {
+            } else if (id.startsWith('b') && !id.startsWith('brk-')) {
               bookingChecked[id] = !!rec.checked;
+            } else if (id.startsWith('brk-')) {
+              breakfastChecked[id] = !!rec.checked;
             } else if (id.startsWith('exp-')) {
               if (rec.note === '__DELETED__') {
                 delete customExpenses[id];
@@ -1296,7 +2721,6 @@
               };
             }
           });
-          // Sync linked status in memory
           MUST_EAT.forEach(f => {
             if (f.linkedId) {
               const itRec = itineraryRecords[f.linkedId];
@@ -1308,11 +2732,12 @@
           });
           saveLocal();
           renderItinerary();
+          renderBackupSpotsList();
           renderFoodFilters();
           renderFoodList();
           renderBookingList();
-      renderExcludedList();
-      renderRulesList();
+          renderExcludedList();
+          renderRulesList();
           renderBudgetTab();
           setSyncStatus('ok', '☁️ 已同步');
         } else {
@@ -1384,6 +2809,27 @@
       }).join('');
     }
 
+    function collectBreakfastExpenses() {
+      const rows = [];
+      [2, 3, 4, 5, 6, 7].forEach(dayNum => {
+        BREAKFAST_OPTS.sapporo.forEach(b => {
+          const rec = itineraryRecords[`d${dayNum}-${b.id}`];
+          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
+            rows.push({ cost: Number(rec.cost), currency: rec.currency || 'JPY', budgetCat: rec.budgetCat || '美食' });
+          }
+        });
+      });
+      [9, 10].forEach(dayNum => {
+        BREAKFAST_OPTS.hakodate.forEach(b => {
+          const rec = itineraryRecords[`d${dayNum}-${b.id}`];
+          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
+            rows.push({ cost: Number(rec.cost), currency: rec.currency || 'JPY', budgetCat: rec.budgetCat || '美食' });
+          }
+        });
+      });
+      return rows;
+    }
+
     function updateSummaryTotals(rate) {
       let totalItems = 0;
       let doneItems = 0;
@@ -1404,29 +2850,9 @@
         });
       });
 
-      
-
-      [2, 3, 4, 5, 6, 7].forEach(dayNum => {
-        BREAKFAST_OPTS.sapporo.forEach(b => {
-          const rec = itineraryRecords[`d${dayNum}-${b.id}`];
-          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
-            const bCat = rec.budgetCat || '美食';
-            if (!actMap[bCat]) actMap[bCat] = { jpy: 0, twd: 0 };
-            if (rec.currency === 'TWD') actMap[bCat].twd += Number(rec.cost);
-            else actMap[bCat].jpy += Number(rec.cost);
-          }
-        });
-      });
-      [9, 10].forEach(dayNum => {
-        BREAKFAST_OPTS.hakodate.forEach(b => {
-          const rec = itineraryRecords[`d${dayNum}-${b.id}`];
-          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
-            const bCat = rec.budgetCat || '美食';
-            if (!actMap[bCat]) actMap[bCat] = { jpy: 0, twd: 0 };
-            if (rec.currency === 'TWD') actMap[bCat].twd += Number(rec.cost);
-            else actMap[bCat].jpy += Number(rec.cost);
-          }
-        });
+      collectBreakfastExpenses().forEach(row => {
+        if (row.currency === 'TWD') totalTwd += row.cost;
+        else totalJpy += row.cost;
       });
 
       Object.values(customExpenses).forEach(exp => {
@@ -1439,29 +2865,7 @@
       const doneEl = document.getElementById('itineraryDoneCount');
       if (doneEl) doneEl.textContent = `${doneItems} / ${totalItems}`;
 
-      
-      [2, 3, 4, 5, 6, 7].forEach(dayNum => {
-        BREAKFAST_OPTS.sapporo.forEach(b => {
-          const rec = itineraryRecords[`d${dayNum}-${b.id}`];
-          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
-            const amt = Number(rec.cost);
-            if (rec.currency === 'TWD') totalTwd += amt;
-            else totalJpy += amt;
-          }
-        });
-      });
-      [9, 10].forEach(dayNum => {
-        BREAKFAST_OPTS.hakodate.forEach(b => {
-          const rec = itineraryRecords[`d${dayNum}-${b.id}`];
-          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
-            const amt = Number(rec.cost);
-            if (rec.currency === 'TWD') totalTwd += amt;
-            else totalJpy += amt;
-          }
-        });
-      });
-
-      const estTwd = 40480 + Math.round(436289 * rate);
+      const estTwd = BUDGET_CATS.reduce((acc, c) => acc + Math.round(c.estTwd + c.estJpy * rate), 0);
       const estEl = document.getElementById('estimatedTotalDisplay');
       if (estEl) estEl.textContent = `約 NT$${estTwd.toLocaleString()}`;
 
@@ -1497,6 +2901,13 @@
             else actMap[bCat].jpy += Number(rec.cost);
           }
         });
+      });
+
+      collectBreakfastExpenses().forEach(row => {
+        const bCat = row.budgetCat || '美食';
+        if (!actMap[bCat]) actMap[bCat] = { jpy: 0, twd: 0 };
+        if (row.currency === 'TWD') actMap[bCat].twd += row.cost;
+        else actMap[bCat].jpy += row.cost;
       });
 
       Object.values(customExpenses).forEach(exp => {
@@ -1592,7 +3003,7 @@
             : '';
 
           const urlBtn = it.url
-            ? `<a href="${it.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[36px] px-2.5 py-1 text-xs font-semibold rounded-lg bg-sky-50 text-sky-700 border border-sky-200">資訊 ↗</a>`
+            ? `<a href="${it.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[36px] px-2.5 py-1 text-xs font-semibold rounded-lg bg-sky-50 text-sky-700 border border-sky-200">活動/預約 ↗</a>`
             : '';
           const mapBtn = it.map
             ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.map)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[36px] px-2.5 py-1 text-xs font-semibold rounded-lg bg-slate-100 text-slate-700 border border-slate-200">📍 地圖</a>`
@@ -1696,7 +3107,6 @@
             const bActualBadge = bHasCost
               ? `<span class="text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-md">實花(${bCurCat}) ${bRec.currency === 'TWD' ? 'NT$' : '¥'}${Number(bRec.cost).toLocaleString()}</span>`
               : '';
-            const bUrlBtn = b.url ? `<a href="${b.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[32px] px-2 py-0.5 text-[11px] font-semibold rounded-lg bg-sky-50 text-sky-700 border border-sky-200">資訊 ↗</a>` : '';
             const bMapBtn = b.map ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.map)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[32px] px-2 py-0.5 text-[11px] font-semibold rounded-lg bg-slate-100 text-slate-700 border border-slate-200">📍 地圖</a>` : '';
             const bIsOpen = openEditorId === bItemId;
             const bEditor = bIsOpen ? `
@@ -1746,7 +3156,7 @@
                     ${bRec.note ? `<div class="mt-1 text-[11px] bg-amber-50 text-amber-900 px-2 py-1 rounded border border-amber-200">📝 ${escapeHtml(bRec.note)}</div>` : ''}
                     <div class="mt-1.5 flex flex-wrap items-center gap-1.5">
                       <button type="button" data-edit-id="${bItemId}" class="edit-rec-btn inline-flex items-center justify-center min-h-[32px] px-2.5 py-0.5 text-[11px] font-semibold rounded-lg ${bIsOpen ? 'bg-slate-800 text-white' : 'bg-emerald-50 text-emerald-700 border border-emerald-200'}">✏️ 實記</button>
-                      ${bUrlBtn}${bMapBtn}
+                      ${bMapBtn}
                     </div>
                     ${bEditor}
                   </div>
@@ -1755,7 +3165,7 @@
             `;
           }).join('');
           brkHtml = `
-            <details class="bg-amber-50/70 border border-amber-200 rounded-xl px-3 py-2" ${d.day === 3 ? 'open' : ''}>
+            <details class="bg-amber-50/70 border border-amber-200 rounded-xl px-3 py-2" ${d.day === 4 ? 'open' : ''}>
               <summary class="cursor-pointer text-xs font-bold text-amber-950 flex flex-wrap items-center justify-between gap-1">
                 <span>☀️ 今日可選早餐（擇一・多日連動打勾・可記帳）</span>
                 <span class="text-[11px] font-semibold text-amber-700">${brkList.length} 間推薦 ▾</span>
@@ -1805,6 +3215,27 @@
       }).join('');
     }
 
+    function renderBackupSpotsList() {
+      const box = document.getElementById('backupSpotsList');
+      const cnt = document.getElementById('backupSpotsCount');
+      if (!box) return;
+      if (cnt) cnt.textContent = `${BACKUP_SPOTS.length} 處 ▾`;
+      box.innerHTML = BACKUP_SPOTS.map(s => `
+        <div class="p-3 rounded-xl bg-sky-50/40 border border-sky-200/80 space-y-1.5">
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-800 text-white">${s.area}</span>
+            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-200 text-slate-800">${s.subArea}</span>
+          </div>
+          <div class="text-sm font-bold text-slate-900">${s.name}</div>
+          <div class="text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200/80 rounded-md px-2 py-0.5 inline-block">🕒 營業：${s.hours}</div>
+          <p class="text-xs text-slate-600 leading-relaxed">${s.detail}</p>
+          <div class="flex items-center justify-end">
+            <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.map)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[34px] px-2.5 text-xs font-semibold rounded-lg bg-slate-100 text-slate-700 border border-slate-200">📍 地圖</a>
+          </div>
+        </div>
+      `).join('');
+    }
+
     function renderFoodList() {
       const container = document.getElementById('foodList');
       const total = MUST_EAT.length;
@@ -1836,9 +3267,6 @@
         const cardsHtml = list.map(f => {
           const checked = !!foodChecked[f.id];
           const mStyle = mealBadgeStyle[f.mealType] || 'bg-slate-100 text-slate-700';
-          const urlBtn = f.url
-            ? `<a href="${f.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[34px] px-2.5 text-xs font-semibold rounded-lg bg-sky-50 text-sky-700 border border-sky-200">資訊 ↗</a>`
-            : '';
           const mapBtn = f.map
             ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(f.map)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[34px] px-2.5 text-xs font-semibold rounded-lg bg-slate-100 text-slate-700 border border-slate-200">📍 地圖</a>`
             : '';
@@ -1859,7 +3287,7 @@
                 </label>
               </div>
               <p class="text-xs text-slate-600 leading-relaxed pl-7">${f.detail}</p>
-              <div class="flex items-center justify-end gap-1.5 pl-7">${urlBtn}${mapBtn}</div>
+              <div class="flex items-center justify-end gap-1.5 pl-7">${mapBtn}</div>
             </div>
           `;
         }).join('');
@@ -1895,13 +3323,11 @@
           <div class="text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-200/80 rounded-md px-2 py-0.5 inline-block">🕒 營業：${b.hours}</div>
           <p class="text-xs text-slate-600 leading-relaxed">${b.detail}</p>
           <div class="flex items-center justify-end gap-1.5">
-            ${b.url ? `<a href="${b.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[34px] px-2.5 text-xs font-semibold rounded-lg bg-sky-50 text-sky-700 border border-sky-200">資訊 ↗</a>` : ''}
             <a href="${b.mapUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[34px] px-2.5 text-xs font-semibold rounded-lg bg-slate-100 text-slate-700 border border-slate-200">📍 地圖</a>
           </div>
         </div>
       `).join('');
     }
-
 
     function renderExcludedList() {
       const container = document.getElementById('excludedList');
@@ -1916,7 +3342,7 @@
           <div class="text-sm font-bold text-slate-900 line-through">${item.name}</div>
           <div class="text-xs text-rose-700"><span class="font-semibold">剔除原因：</span>${item.reason}</div>
           <div class="text-xs text-emerald-800 bg-emerald-50 p-2 rounded-lg border border-emerald-200"><span class="font-semibold">替代方案：</span>${item.alt}</div>
-          ${item.url ? `<div><a href="${item.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-1 text-xs font-semibold rounded-lg bg-sky-50 text-sky-700 border border-sky-200">替代店官網 ↗</a></div>` : ''}
+          ${item.map ? `<div><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.map)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-2.5 py-1 text-xs font-semibold rounded-lg bg-slate-100 text-slate-700 border border-slate-200">📍 替代地點地圖</a></div>` : ''}
         </div>
       `).join('');
     }
@@ -1978,7 +3404,7 @@
 
     function exportMyMapsCsv() {
       const esc = (v) => '"' + String(v || '').replace(/[\r\n]+/g, ' ').replace(/"/g, '""') + '"';
-      const header = '名稱,地址,天數,時間,類別,備註,連結';
+      const header = '名稱,地址,天數,時間,類別,備註,Google地圖';
       const dataRows = [];
       DAYS.forEach(d => {
         d.items.forEach((it, idx) => {
@@ -1986,6 +3412,7 @@
           const addr = (m && m.addr) || it.map || '';
           if (!addr) return;
           const desc = [it.hours ? `營業：${it.hours}` : '', it.note || ''].filter(Boolean).join('；');
+          const gmap = it.map ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.map)}` : '';
           dataRows.push([
             `D${d.day} ${it.name}`,
             addr,
@@ -1993,22 +3420,33 @@
             it.time,
             it.cat,
             desc,
-            it.url || ''
+            gmap
           ].map(esc).join(','));
         });
       });
       BACKUP_FOOD.forEach(b => {
         dataRows.push([
-          `備用 ${b.name}`,
+          `備用餐廳 ${b.name}`,
           b.addr,
           '備用餐廳',
           b.hours,
           b.mealType,
           b.detail,
-          b.url || b.mapUrl || ''
+          b.mapUrl || ''
         ].map(esc).join(','));
       });
-      const csv = [header, ...dataRows].join('\n');
+      BACKUP_SPOTS.forEach(s => {
+        dataRows.push([
+          `備案景點 ${s.name}`,
+          s.addr,
+          `備案景點-${s.area}`,
+          s.hours,
+          '備案景點',
+          s.detail,
+          `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.map)}`
+        ].map(esc).join(','));
+      });
+      const csv = '\uFEFF' + [header, ...dataRows].join('\n');
       const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
@@ -2072,7 +3510,7 @@
         const bcatEl = document.getElementById(`bcat-${id}`);
         const noteEl = document.getElementById(`note-${id}`);
         const prev = itineraryRecords[id] || { checked: false };
-        const chosenCat = bcatEl ? bcatEl.value : (itemObj ? defaultBudgetCat(itemObj.cat) : '其他');
+        const chosenCat = bcatEl ? bcatEl.value : (itemObj ? defaultBudgetCat(itemObj.cat) : '美食');
         const updated = {
           checked: !!prev.checked,
           cost: costEl ? costEl.value.trim() : '',
@@ -2087,7 +3525,7 @@
         renderBudgetTab();
         syncToCloud({
           id,
-          category: `${itemObj ? `D${dayNum}-${itemObj.cat}` : `D${dayNum}`}|${chosenCat}`,
+          category: `${itemObj ? `D${dayNum}-${itemObj.cat}` : `D${dayNum}-早餐`}|${chosenCat}`,
           name: itemObj ? itemObj.name : bNameFallback,
           ...updated
         });
@@ -2235,8 +3673,6 @@
         const bkObj = BOOKINGS.find(b => b.id === id);
         saveLocal();
         renderBookingList();
-      renderExcludedList();
-      renderRulesList();
         syncToCloud({
           id,
           category: '預約清單',
@@ -2255,8 +3691,11 @@
     renderDayFilters();
     renderFoodFilters();
     renderItinerary();
+    renderBackupSpotsList();
     renderFoodList();
     renderBookingList();
+    renderExcludedList();
+    renderRulesList();
     renderBudgetTab();
     updateCurrency();
     loadFromCloud();
