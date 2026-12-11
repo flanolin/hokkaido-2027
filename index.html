@@ -82,7 +82,7 @@
         </div>
         <div class="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5">
           <span class="text-xs font-semibold text-slate-500">全行程預計總花費</span>
-          <span class="text-sm font-bold text-slate-700" id="estimatedTotalDisplay">約 NT$135,440</span>
+          <span class="text-sm font-bold text-slate-700" id="estimatedTotalDisplay">約 NT$136,026</span>
         </div>
         <div class="pt-1.5 border-t border-slate-100 flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5">
           <span class="text-xs font-semibold text-emerald-800">累計實際花費（雲端實記）</span>
@@ -193,7 +193,7 @@
         <div class="grid grid-cols-2 gap-2 pt-1">
           <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
             <div class="text-[11px] font-semibold text-slate-500">全行程預計總花費</div>
-            <div class="text-sm font-bold text-slate-900 mt-0.5" id="budgetTabEstTotal">約 NT$135,440</div>
+            <div class="text-sm font-bold text-slate-900 mt-0.5" id="budgetTabEstTotal">約 NT$136,026</div>
           </div>
           <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
             <div class="text-[11px] font-semibold text-emerald-800">累計實際花費</div>
@@ -247,7 +247,7 @@
 
       <!-- Category Breakdown -->
       <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 space-y-2.5">
-        <h3 class="text-sm font-bold text-slate-900">📊 各分類預期 vs 實際</h3>
+        <h3 class="text-sm font-bold text-slate-900">📊 各分類預期 vs 實際（點擊大分類可展開細項）</h3>
         <div id="budgetCategoryList" class="space-y-2.5"></div>
       </div>
 
@@ -1053,7 +1053,7 @@
         "cat": "購物",
         "hours": "10:00–21:00（無休）",
         "note": "JR 札幌站搭 1 站至苗穗站步行 3 分；正對面即札幌啤酒博物館。往中島公園以大眾運輸為主（JR＋南北線 2 人 ¥840）；若遇風雪或過 18:45 可改搭計程車備案（2 人約 ¥1,700–¥1,900）。",
-        "costJpy": 420,
+        "costJpy": 0,
         "map": "Ario Sapporo"
       },
       {
@@ -1137,6 +1137,7 @@
         "time": "15:35 - 16:25",
         "name": "飯店寄放行李 ➔ 極樂通溫泉街 ＆ 黃昏白天地獄谷散策",
         "cat": "景點",
+        "budgetCat": "美食",
         "hours": "地獄谷 24H / 極樂通商店冬季開至 21:00–22:00 / 閻魔堂 17:00・20:00",
         "note": "下車過馬路 1 分先於ゆもと登別寄放行李，走 10 分鐘拍黃昏白雪地獄谷；極樂通商店開到晚上 21:00–22:00，飯後走鬼火之路時也能再逛！",
         "costJpy": 1500,
@@ -1173,10 +1174,10 @@
       {
         "time": "06:30 - 08:40",
         "name": "🚪 晨湯交換 ＆ 早餐 ➔ 08:40 退房過馬路搭道南巴士往 JR 登別站",
-        "cat": "溫泉",
+        "cat": "交通",
         "hours": "換湯 04:00–09:30 / 早餐 ポプラ 07:00–09:30 / adex 08:00 起（週一二休）",
         "note": "06:30 男方先泡交換後晨湯、07:30 吃早餐、08:40 退房過馬路 1 分搭道南巴士（不支援 IC 卡），預留約 45 分緩衝穩搭 09:54 北斗 6 號！",
-        "costJpy": 0,
+        "costJpy": 900,
         "map": "Hotel Yumoto Noboribetsu"
       },
       {
@@ -1211,6 +1212,7 @@
         "time": "14:30 - 15:50",
         "name": "金森紅磚倉庫 ＆ 八幡坂 ＆ 元町教堂群・舊公會堂（Pikmin Bloom 迷你漫步）",
         "cat": "景點",
+        "budgetCat": "美食",
         "hours": "倉庫商場 09:30–19:00 / Winter Lights 日落–22:00 / Pikmin Bloom 2026/12/07 起常設免費",
         "note": "【女友加分活動】① Pikmin Bloom「隨時都能迷你漫步 in 函館元町地區」（8 個點滑 5 個拿金色禮物貼紙白皮克敏花苗！）；② 順步拍元町教堂群＆舊函館區公會堂雪景；③ 路過點心嘗鮮：金森倉庫旁「幸運小丑漢堡／長谷川商店灣區店」（均有內用座位免帶回飯店，合點嘗鮮不佔正餐）與 Snaffle's 起司蛋糕！",
         "costJpy": 1000,
@@ -2968,57 +2970,106 @@
     const API_TOKEN = 'hkd2027-sync';
 
     const BUDGET_CATS = [
-  {
-    "key": "機票",
-    "label": "✈️ 機票",
-    "estJpy": 0,
-    "estTwd": 40480
-  },
-  {
-    "key": "住宿",
-    "label": "🏨 住宿（9晚）",
-    "estJpy": 104844,
-    "estTwd": 0
-  },
-  {
-    "key": "交通",
-    "label": "🚆 交通 / 行李",
-    "estJpy": 49800,
-    "estTwd": 0
-  },
-  {
-    "key": "美食",
-    "label": "🍜 美食 / 甜點",
-    "estJpy": 145000,
-    "estTwd": 0
-  },
-  {
-    "key": "景點",
-    "label": "🎫 景點 / 體驗",
-    "estJpy": 55497,
-    "estTwd": 0
-  },
-  {
-    "key": "伴手禮",
-    "label": "🎁 伴手禮 / 購物",
-    "estJpy": 30000,
-    "estTwd": 0
-  },
-  {
-    "key": "其他",
-    "label": "📦 其他 / 網卡保險",
-    "estJpy": 20000,
-    "estTwd": 3600
-  }
-];
+      {
+        "key": "機票",
+        "label": "✈️ 機票",
+        "estJpy": 0,
+        "estTwd": 40480,
+        "extraEst": [
+          { "tag": "已訂", "name": "星宇航空來回機票（JX850 桃園➔新千歲、JX861 函館➔桃園，2人含稅與23kg托運）", "twd": 40480, "jpy": 0 }
+        ]
+      },
+      {
+        "key": "住宿",
+        "label": "🏨 住宿（9晚）",
+        "estJpy": 104844,
+        "estTwd": 0,
+        "extraEst": []
+      },
+      {
+        "key": "交通",
+        "label": "🚆 交通 / 行李",
+        "estJpy": 49800,
+        "estTwd": 0,
+        "extraEst": [
+          { "tag": "D3", "name": "JR 札幌⇄桑園（場外市場來回預估）", "jpy": 580, "twd": 0 },
+          { "tag": "彈性", "name": "市區地鐵、函館市電、Day 7 短程計程車與大雪應急備用", "jpy": 12000, "twd": 0 }
+        ]
+      },
+      {
+        "key": "美食",
+        "label": "🍜 美食 / 甜點",
+        "estJpy": 145000,
+        "estTwd": 0,
+        "extraEst": [
+          { "tag": "早餐", "name": "可選早餐 8 天預估（札幌 6 天＋函館 2 天）", "jpy": 16000, "twd": 0 },
+          { "tag": "彈性", "name": "宵夜點心、Seicomart 超商與彈性餐飲緩衝", "jpy": 6400, "twd": 0 }
+        ]
+      },
+      {
+        "key": "景點",
+        "label": "🎫 景點 / 體驗",
+        "estJpy": 37800,
+        "estTwd": 4577,
+        "extraEst": [
+          { "tag": "D5 已訂", "name": "Klook 旭山動物園＋美瑛＋四季彩之丘一日遊團費（2人）", "twd": 2460, "jpy": 0 },
+          { "tag": "D6 已訂", "name": "KKday 茨戶川冰上釣西太公魚半日體驗（2人）", "twd": 2117, "jpy": 0 }
+        ]
+      },
+      {
+        "key": "伴手禮",
+        "label": "🎁 伴手禮 / 購物",
+        "estJpy": 30000,
+        "estTwd": 0,
+        "extraEst": [
+          { "tag": "彈性", "name": "六花亭、北一硝子、LeTAO、Snaffle's、藥妝免稅品與 Workman 等購物預備", "jpy": 23500, "twd": 0 }
+        ]
+      },
+      {
+        "key": "其他",
+        "label": "📦 其他 / 網卡保險",
+        "estJpy": 20000,
+        "estTwd": 3600,
+        "extraEst": [
+          { "tag": "行前", "name": "日本高速 eSIM 上網卡＋海外旅平險與不便險（2人）", "twd": 3600, "jpy": 0 },
+          { "tag": "備用", "name": "不可預期應急備用金（大雪交通差額、臨時計程車、零星支出）", "jpy": 20000, "twd": 0 }
+        ]
+      }
+    ];
 
-    function defaultBudgetCat(itCat) {
-      if (itCat === '航班') return '機票';
+    const VALID_BUDGET_KEYS = new Set(BUDGET_CATS.map(c => c.key));
+
+    function defaultBudgetCat(itCat, explicitBudgetCat) {
+      if (explicitBudgetCat && VALID_BUDGET_KEYS.has(explicitBudgetCat)) return explicitBudgetCat;
+      if (itCat === '航班' || itCat === '機票') return '機票';
       if (itCat === '住宿') return '住宿';
       if (itCat === '交通') return '交通';
-      if (itCat === '美食' || itCat === '甜點') return '美食';
-      if (itCat === '購物') return '伴手禮';
+      if (itCat === '美食' || itCat === '甜點' || itCat === '早餐') return '美食';
+      if (itCat === '購物' || itCat === '伴手禮') return '伴手禮';
+      if (itCat === '其他') return '其他';
       return '景點';
+    }
+
+    function parseCloudBudgetCat(rawCategory, fallbackItemCat, explicitBudgetCat) {
+      const str = String(rawCategory || '').trim();
+      if (str.includes('|')) {
+        const right = str.split('|')[1].trim();
+        if (VALID_BUDGET_KEYS.has(right)) return right;
+      }
+      if (str.startsWith('實記-')) {
+        const right = str.replace('實記-', '').trim();
+        if (VALID_BUDGET_KEYS.has(right)) return right;
+      }
+      const dashIdx = str.indexOf('-');
+      if (dashIdx >= 0) {
+        const suffix = str.slice(dashIdx + 1).trim();
+        if (suffix) return defaultBudgetCat(suffix, '');
+      }
+      return defaultBudgetCat(fallbackItemCat, explicitBudgetCat);
+    }
+
+    function isPositiveCost(val) {
+      return val !== '' && val !== null && val !== undefined && !isNaN(Number(val)) && Number(val) > 0;
     }
 
     let activeDay = 'ALL';
@@ -3084,19 +3135,23 @@
         const res = await fetch(`${GAS_URL}?token=${encodeURIComponent(API_TOKEN)}&t=${Date.now()}`);
         const json = await res.json();
         if (json && json.ok && json.data) {
+          const nextFood = {};
+          const nextBooking = {};
+          const nextBreakfast = {};
+          const nextRecords = {};
+          const nextCustom = {};
+
           Object.entries(json.data).forEach(([id, rec]) => {
             if (id.startsWith('f')) {
-              foodChecked[id] = !!rec.checked;
+              nextFood[id] = !!rec.checked;
             } else if (id.startsWith('b') && !id.startsWith('brk-')) {
-              bookingChecked[id] = !!rec.checked;
+              nextBooking[id] = !!rec.checked;
             } else if (id.startsWith('brk-')) {
-              breakfastChecked[id] = !!rec.checked;
+              nextBreakfast[id] = !!rec.checked;
             } else if (id.startsWith('exp-')) {
-              if (rec.note === '__DELETED__') {
-                delete customExpenses[id];
-              } else {
-                const bCat = (rec.category || '').replace('實記-', '') || '伴手禮';
-                customExpenses[id] = {
+              if (rec.note !== '__DELETED__') {
+                const bCat = parseCloudBudgetCat(rec.category, '伴手禮');
+                nextCustom[id] = {
                   id,
                   budgetCat: bCat,
                   name: rec.name || '未命名花費',
@@ -3108,16 +3163,26 @@
               }
             } else {
               const catParts = String(rec.category || '').split('|');
-              itineraryRecords[id] = {
+              const explicitCat = (catParts[1] && VALID_BUDGET_KEYS.has(catParts[1].trim())) ? catParts[1].trim() : '';
+              nextRecords[id] = {
                 checked: !!rec.checked,
                 cost: rec.cost === '' || rec.cost === null || rec.cost === undefined ? '' : rec.cost,
                 currency: rec.currency || 'JPY',
-                budgetCat: catParts[1] || '',
+                budgetCat: explicitCat,
+                cloudCategory: rec.category || '',
+                cloudName: rec.name || '',
                 note: rec.note || '',
                 updatedAt: rec.updatedAt || ''
               };
             }
           });
+
+          foodChecked = nextFood;
+          bookingChecked = nextBooking;
+          breakfastChecked = nextBreakfast;
+          itineraryRecords = nextRecords;
+          customExpenses = nextCustom;
+
           MUST_EAT.forEach(f => {
             if (f.linkedId) {
               const itRec = itineraryRecords[f.linkedId];
@@ -3210,53 +3275,152 @@
       const rows = [];
       [2, 3, 4, 5, 6, 7].forEach(dayNum => {
         BREAKFAST_OPTS.sapporo.forEach(b => {
-          const rec = itineraryRecords[`d${dayNum}-${b.id}`];
-          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
-            rows.push({ cost: Number(rec.cost), currency: rec.currency || 'JPY', budgetCat: rec.budgetCat || '美食' });
+          const recId = `d${dayNum}-${b.id}`;
+          const rec = itineraryRecords[recId];
+          if (rec && isPositiveCost(rec.cost)) {
+            rows.push({
+              id: recId,
+              tag: `D${dayNum} 早餐`,
+              name: b.name,
+              cost: Number(rec.cost),
+              currency: rec.currency || 'JPY',
+              budgetCat: rec.budgetCat || parseCloudBudgetCat(rec.cloudCategory, '美食'),
+              note: rec.note || ''
+            });
           }
         });
       });
       [9, 10].forEach(dayNum => {
         BREAKFAST_OPTS.hakodate.forEach(b => {
-          const rec = itineraryRecords[`d${dayNum}-${b.id}`];
-          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
-            rows.push({ cost: Number(rec.cost), currency: rec.currency || 'JPY', budgetCat: rec.budgetCat || '美食' });
+          const recId = `d${dayNum}-${b.id}`;
+          const rec = itineraryRecords[recId];
+          if (rec && isPositiveCost(rec.cost)) {
+            rows.push({
+              id: recId,
+              tag: `D${dayNum} 早餐`,
+              name: b.name,
+              cost: Number(rec.cost),
+              currency: rec.currency || 'JPY',
+              budgetCat: rec.budgetCat || parseCloudBudgetCat(rec.cloudCategory, '美食'),
+              note: rec.note || ''
+            });
           }
         });
       });
       return rows;
     }
 
-    function updateSummaryTotals(rate) {
-      let totalItems = 0;
-      let doneItems = 0;
-      let totalJpy = 0;
-      let totalTwd = 0;
+    function collectAllActualExpenses() {
+      const entries = [];
+      const seenIds = new Set();
 
       DAYS.forEach(d => {
         d.items.forEach((it, idx) => {
-          totalItems++;
           const id = `d${d.day}-${idx}`;
+          seenIds.add(id);
           const rec = itineraryRecords[id];
-          if (rec && rec.checked) doneItems++;
-          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
-            const amt = Number(rec.cost);
-            if (rec.currency === 'TWD') totalTwd += amt;
-            else totalJpy += amt;
+          if (rec && isPositiveCost(rec.cost)) {
+            const bCat = rec.budgetCat || parseCloudBudgetCat(rec.cloudCategory, it.cat, it.budgetCat);
+            entries.push({
+              id,
+              tag: `D${d.day}`,
+              name: it.name,
+              cost: Number(rec.cost),
+              currency: rec.currency || 'JPY',
+              budgetCat: bCat,
+              note: rec.note || ''
+            });
           }
         });
       });
 
       collectBreakfastExpenses().forEach(row => {
-        if (row.currency === 'TWD') totalTwd += row.cost;
-        else totalJpy += row.cost;
+        seenIds.add(row.id);
+        entries.push(row);
+      });
+
+      Object.entries(itineraryRecords).forEach(([id, rec]) => {
+        if (!seenIds.has(id) && rec && isPositiveCost(rec.cost)) {
+          const bCat = rec.budgetCat || parseCloudBudgetCat(rec.cloudCategory, '其他');
+          entries.push({
+            id,
+            tag: '雲端紀錄',
+            name: rec.cloudName || id,
+            cost: Number(rec.cost),
+            currency: rec.currency || 'JPY',
+            budgetCat: bCat,
+            note: rec.note || ''
+          });
+        }
       });
 
       Object.values(customExpenses).forEach(exp => {
-        if (exp && !isNaN(Number(exp.cost))) {
-          if (exp.currency === 'TWD') totalTwd += Number(exp.cost);
-          else totalJpy += Number(exp.cost);
+        if (exp && isPositiveCost(exp.cost)) {
+          const bCat = VALID_BUDGET_KEYS.has(exp.budgetCat) ? exp.budgetCat : '伴手禮';
+          entries.push({
+            id: exp.id,
+            tag: '額外記帳',
+            name: exp.name || '未命名花費',
+            cost: Number(exp.cost),
+            currency: exp.currency || 'JPY',
+            budgetCat: bCat,
+            note: exp.note || ''
+          });
         }
+      });
+
+      return entries;
+    }
+
+    function collectEstimatedItemsByCat() {
+      const map = {};
+      BUDGET_CATS.forEach(c => { map[c.key] = []; });
+
+      DAYS.forEach(d => {
+        d.items.forEach((it, idx) => {
+          if (it.costJpy && it.costJpy > 0) {
+            const bCat = defaultBudgetCat(it.cat, it.budgetCat);
+            if (!map[bCat]) map[bCat] = [];
+            map[bCat].push({
+              tag: `D${d.day}`,
+              name: it.name,
+              jpy: it.costJpy,
+              twd: 0
+            });
+          }
+        });
+      });
+
+      BUDGET_CATS.forEach(c => {
+        (c.extraEst || []).forEach(ex => {
+          map[c.key].push({
+            tag: ex.tag || '預估',
+            name: ex.name,
+            jpy: ex.jpy || 0,
+            twd: ex.twd || 0
+          });
+        });
+      });
+
+      return map;
+    }
+
+    function updateSummaryTotals(rate) {
+      let totalItems = 0;
+      let doneItems = 0;
+      DAYS.forEach(d => {
+        d.items.forEach((it, idx) => {
+          totalItems++;
+          const rec = itineraryRecords[`d${d.day}-${idx}`];
+          if (rec && rec.checked) doneItems++;
+        });
+      });
+
+      let totalJpy = 0;
+      let totalTwd = 0;
+      collectAllActualExpenses().forEach(e => {
+        if (e.currency === 'TWD') totalTwd += e.cost;
+        else totalJpy += e.cost;
       });
 
       const doneEl = document.getElementById('itineraryDoneCount');
@@ -3280,39 +3444,27 @@
       if (bAct) bAct.textContent = actStr;
     }
 
+    let openBudgetCats = {};
+
     function renderBudgetTab() {
       const rate = getRate();
       updateSummaryTotals(rate);
 
       const actMap = {};
-      BUDGET_CATS.forEach(c => { actMap[c.key] = { jpy: 0, twd: 0 }; });
-
-      DAYS.forEach(d => {
-        d.items.forEach((it, idx) => {
-          const id = `d${d.day}-${idx}`;
-          const rec = itineraryRecords[id];
-          if (rec && rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost))) {
-            const bCat = rec.budgetCat || defaultBudgetCat(it.cat);
-            if (!actMap[bCat]) actMap[bCat] = { jpy: 0, twd: 0 };
-            if (rec.currency === 'TWD') actMap[bCat].twd += Number(rec.cost);
-            else actMap[bCat].jpy += Number(rec.cost);
-          }
-        });
+      const actItemsMap = {};
+      BUDGET_CATS.forEach(c => {
+        actMap[c.key] = { jpy: 0, twd: 0 };
+        actItemsMap[c.key] = [];
       });
 
-      collectBreakfastExpenses().forEach(row => {
-        const bCat = row.budgetCat || '美食';
-        if (!actMap[bCat]) actMap[bCat] = { jpy: 0, twd: 0 };
-        if (row.currency === 'TWD') actMap[bCat].twd += row.cost;
-        else actMap[bCat].jpy += row.cost;
+      collectAllActualExpenses().forEach(e => {
+        const bCat = VALID_BUDGET_KEYS.has(e.budgetCat) ? e.budgetCat : '其他';
+        if (e.currency === 'TWD') actMap[bCat].twd += e.cost;
+        else actMap[bCat].jpy += e.cost;
+        actItemsMap[bCat].push(e);
       });
 
-      Object.values(customExpenses).forEach(exp => {
-        const bCat = exp.budgetCat || '伴手禮';
-        if (!actMap[bCat]) actMap[bCat] = { jpy: 0, twd: 0 };
-        if (exp.currency === 'TWD') actMap[bCat].twd += Number(exp.cost || 0);
-        else actMap[bCat].jpy += Number(exp.cost || 0);
-      });
+      const estItemsMap = collectEstimatedItemsByCat();
 
       const catContainer = document.getElementById('budgetCategoryList');
       if (catContainer) {
@@ -3320,28 +3472,100 @@
           const estTwd = Math.round(c.estTwd + c.estJpy * rate);
           const act = actMap[c.key] || { jpy: 0, twd: 0 };
           const actTwd = Math.round(act.twd + act.jpy * rate);
-          const pct = estTwd > 0 ? Math.min(100, Math.round((actTwd / estTwd) * 100)) : 0;
+          const rawPct = estTwd > 0 ? Math.round((actTwd / estTwd) * 100) : 0;
+          const barPct = Math.min(100, rawPct);
           const actParts = [];
           if (act.jpy > 0) actParts.push(`¥${act.jpy.toLocaleString()}`);
           if (act.twd > 0) actParts.push(`NT$${act.twd.toLocaleString()}`);
           const actLabel = actParts.length > 0 ? `${actParts.join(' + ')} (約 NT$${actTwd.toLocaleString()})` : 'NT$0';
 
+          const actList = actItemsMap[c.key] || [];
+          const estList = estItemsMap[c.key] || [];
+          const isOpen = !!openBudgetCats[c.key];
+
+          const actListHtml = actList.length > 0
+            ? actList.map(item => {
+                const itemTwd = item.currency === 'TWD' ? Math.round(item.cost) : Math.round(item.cost * rate);
+                const origStr = item.currency === 'TWD'
+                  ? `NT$${item.cost.toLocaleString()}`
+                  : `¥${item.cost.toLocaleString()} (約 NT$${itemTwd.toLocaleString()})`;
+                return `
+                  <div class="flex flex-wrap items-start justify-between gap-1.5 py-1.5 border-b border-emerald-100 last:border-b-0">
+                    <div class="min-w-0 flex-1">
+                      <div class="flex items-center gap-1.5 flex-wrap">
+                        <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 shrink-0">${escapeHtml(item.tag)}</span>
+                        <span class="text-xs font-semibold text-slate-800 break-words">${escapeHtml(item.name)}</span>
+                      </div>
+                      ${item.note ? `<div class="text-[11px] text-slate-500 mt-0.5 pl-1">📝 ${escapeHtml(item.note)}</div>` : ''}
+                    </div>
+                    <div class="text-xs font-bold text-emerald-700 shrink-0">${origStr}</div>
+                  </div>
+                `;
+              }).join('')
+            : `<div class="text-xs text-slate-400 py-1">目前尚無實記花費紀錄</div>`;
+
+          const estListHtml = estList.map(item => {
+            const itemTwd = Math.round((item.twd || 0) + (item.jpy || 0) * rate);
+            const estParts = [];
+            if (item.jpy > 0) estParts.push(`¥${item.jpy.toLocaleString()}`);
+            if (item.twd > 0) estParts.push(`NT$${item.twd.toLocaleString()}`);
+            const estOrig = item.jpy > 0
+              ? `${estParts.join(' + ')} (約 NT$${itemTwd.toLocaleString()})`
+              : `NT$${item.twd.toLocaleString()}`;
+            return `
+              <div class="flex flex-wrap items-start justify-between gap-1.5 py-1.5 border-b border-slate-200/70 last:border-b-0">
+                <div class="min-w-0 flex-1 flex items-center gap-1.5 flex-wrap">
+                  <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-200 text-slate-700 shrink-0">${escapeHtml(item.tag)}</span>
+                  <span class="text-xs text-slate-700 break-words">${escapeHtml(item.name)}</span>
+                </div>
+                <div class="text-xs font-semibold text-slate-600 shrink-0">${estOrig}</div>
+              </div>
+            `;
+          }).join('');
+
           return `
-            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 space-y-1.5">
-              <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <span class="text-sm font-bold text-slate-900">${c.label}</span>
-                <span class="text-xs font-semibold text-slate-500">預計約 NT$${estTwd.toLocaleString()}</span>
+            <details data-budget-cat="${escapeHtml(c.key)}" class="budget-cat-details rounded-xl bg-slate-50 border border-slate-200 overflow-hidden" ${isOpen ? 'open' : ''}>
+              <summary class="cursor-pointer list-none p-3 space-y-1.5 active:bg-slate-100/80 transition">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <div class="flex items-center gap-1.5 flex-wrap">
+                    <span class="text-sm font-bold text-slate-900">${c.label}</span>
+                    ${actList.length > 0 ? `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">已記 ${actList.length} 筆</span>` : ''}
+                  </div>
+                  <span class="text-xs font-semibold text-slate-500">預計約 NT$${estTwd.toLocaleString()}</span>
+                </div>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <span class="text-xs font-semibold text-emerald-700">實際：${actLabel}</span>
+                  <span class="text-xs font-bold ${actTwd > estTwd ? 'text-rose-600' : 'text-slate-600'}">${rawPct}% · 細項 ▾</span>
+                </div>
+                <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                  <div class="${actTwd > estTwd ? 'bg-rose-500' : 'bg-emerald-500'} h-1.5 rounded-full transition-all" style="width:${barPct}%"></div>
+                </div>
+              </summary>
+              <div class="px-3 pb-3 pt-2 border-t border-slate-200 bg-white space-y-3">
+                <div class="rounded-lg bg-emerald-50/50 border border-emerald-200/80 p-2.5 space-y-1">
+                  <div class="flex flex-wrap items-center justify-between gap-1 text-[11px] font-bold text-emerald-900">
+                    <span>🧾 實記花費細項（${actList.length} 筆）</span>
+                    <span>小計：${actLabel}</span>
+                  </div>
+                  <div class="pt-1">${actListHtml}</div>
+                </div>
+                <div class="rounded-lg bg-slate-50 border border-slate-200/80 p-2.5 space-y-1">
+                  <div class="flex flex-wrap items-center justify-between gap-1 text-[11px] font-bold text-slate-700">
+                    <span>📋 預計預算構成（${estList.length} 項）</span>
+                    <span>合計：約 NT$${estTwd.toLocaleString()}</span>
+                  </div>
+                  <div class="pt-1">${estListHtml}</div>
+                </div>
               </div>
-              <div class="flex flex-wrap items-baseline justify-between gap-2">
-                <span class="text-xs font-semibold text-emerald-700">實際：${actLabel}</span>
-                <span class="text-xs font-bold text-slate-600">${pct}%</span>
-              </div>
-              <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
-                <div class="${actTwd > estTwd ? 'bg-rose-500' : 'bg-emerald-500'} h-1.5 rounded-full transition-all" style="width:${pct}%"></div>
-              </div>
-            </div>
+            </details>
           `;
         }).join('');
+
+        catContainer.querySelectorAll('.budget-cat-details').forEach(det => {
+          det.addEventListener('toggle', () => {
+            openBudgetCats[det.dataset.budgetCat] = det.open;
+          });
+        });
       }
 
       const expContainer = document.getElementById('customExpList');
@@ -3383,9 +3607,9 @@
         const itemsHtml = d.items.map((it, idx) => {
           const itemId = `d${d.day}-${idx}`;
           const rec = itineraryRecords[itemId] || { checked: false, cost: '', currency: 'JPY', budgetCat: '', note: '' };
-          const curBudgetCat = rec.budgetCat || defaultBudgetCat(it.cat);
+          const curBudgetCat = rec.budgetCat || parseCloudBudgetCat(rec.cloudCategory, it.cat, it.budgetCat);
           const isChecked = !!rec.checked;
-          const hasCost = rec.cost !== '' && rec.cost !== null && rec.cost !== undefined && !isNaN(Number(rec.cost));
+          const hasCost = isPositiveCost(rec.cost);
           if (hasCost) {
             if (rec.currency === 'TWD') dayActTwd += Number(rec.cost);
             else dayActJpy += Number(rec.cost);
@@ -3504,7 +3728,7 @@
             const bRec = itineraryRecords[bItemId] || { cost: '', currency: 'JPY', budgetCat: '美食', note: '' };
             const bChecked = !!breakfastChecked[b.id];
             const bCurCat = bRec.budgetCat || '美食';
-            const bHasCost = bRec.cost !== '' && bRec.cost !== null && bRec.cost !== undefined && !isNaN(Number(bRec.cost));
+            const bHasCost = isPositiveCost(bRec.cost);
             if (bHasCost) {
               if (bRec.currency === 'TWD') dayActTwd += Number(bRec.cost);
               else dayActJpy += Number(bRec.cost);
@@ -3924,7 +4148,7 @@
         const bcatEl = document.getElementById(`bcat-${id}`);
         const noteEl = document.getElementById(`note-${id}`);
         const prev = itineraryRecords[id] || { checked: false };
-        const chosenCat = bcatEl ? bcatEl.value : (itemObj ? defaultBudgetCat(itemObj.cat) : '美食');
+        const chosenCat = bcatEl ? bcatEl.value : (itemObj ? defaultBudgetCat(itemObj.cat, itemObj.budgetCat) : '美食');
         const updated = {
           checked: !!prev.checked,
           cost: costEl ? costEl.value.trim() : '',
