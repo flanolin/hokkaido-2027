@@ -82,7 +82,7 @@
         </div>
         <div class="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5">
           <span class="text-xs font-semibold text-slate-500">全行程預計總花費</span>
-          <span class="text-sm font-bold text-slate-700" id="estimatedTotalDisplay">約 NT$144,035</span>
+          <span class="text-sm font-bold text-slate-700" id="estimatedTotalDisplay">約 NT$143,331</span>
         </div>
         <div class="pt-1.5 border-t border-slate-100 flex flex-wrap items-baseline justify-between gap-x-2 gap-y-0.5">
           <span class="text-xs font-semibold text-emerald-800">累計實際花費（雲端實記）</span>
@@ -206,7 +206,7 @@
         <div class="grid grid-cols-2 gap-2 pt-1">
           <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200">
             <div class="text-[11px] font-semibold text-slate-500">全行程預計總花費</div>
-            <div class="text-sm font-bold text-slate-900 mt-0.5" id="budgetTabEstTotal">約 NT$144,035</div>
+            <div class="text-sm font-bold text-slate-900 mt-0.5" id="budgetTabEstTotal">約 NT$143,331</div>
           </div>
           <div class="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200">
             <div class="text-[11px] font-semibold text-emerald-800">累計實際花費</div>
@@ -437,9 +437,19 @@
       <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 space-y-2.5">
         <div class="flex items-center justify-between">
           <h2 class="text-base font-bold text-slate-900">✅ 行前必預約檢核表</h2>
-          <span id="bookingProgressText" class="text-xs font-bold text-sky-700">0 / 9</span>
+          <span id="bookingProgressText" class="text-xs font-bold text-sky-700">0 / 7</span>
         </div>
         <div id="bookingList" class="space-y-2"></div>
+      </div>
+
+      <!-- Pre-Trip Winter Checklist -->
+      <div class="bg-white rounded-2xl p-4 shadow-sm border border-emerald-200 space-y-2.5">
+        <div class="flex items-center justify-between">
+          <h2 class="text-base font-bold text-slate-900">🧳 北海道冬季出發前檢查表</h2>
+          <span id="preTripProgressText" class="text-xs font-bold text-emerald-700">0 / 18</span>
+        </div>
+        <p class="text-xs text-slate-500">依本趟行程客製（含 JR 領票實體卡、電子票、防滑保暖與出發前 7 天複查），勾選狀態自動存於手機。</p>
+        <div id="preTripList" class="space-y-3"></div>
       </div>
     </section>
 
@@ -830,7 +840,7 @@
   {
     "day": 4,
     "date": "01/11 (一・成人の日)",
-    "title": "小樽雪景一日遊（三角市場打卡・籔半・堺町通・青之運河點燈）➔ 回札幌 SAMURAI.＆佐藤聖代",
+    "title": "小樽住吉神社・雪景一日遊（三角市場打卡・籔半・堺町通・青之運河點燈）➔ 回札幌 SAMURAI.＆佐藤聖代",
     "area": "札幌 ➔ 小樽 ➔ 薄野",
     "items": [
       {
@@ -842,16 +852,27 @@
         "map": "Hotel Vista Sapporo Odori"
       },
       {
-        "time": "08:00 - 08:35",
-        "name": "JR 函館本線（札幌 ➔ 小樽）",
+        "time": "08:00 - 08:32",
+        "name": "JR 函館本線（札幌 ➔ 南小樽）",
         "cat": "交通",
-        "hours": "每日約 06:00–23:30 密集發車（無休）",
-        "note": "單程 ¥800/人（2 人 ¥1,600），沿石狩灣雪海風景前往小樽，約 10:15 抵 JR 小樽站。",
+        "hours": "車程約 30–40 分（班次密集，同票價 ¥800/人）",
+        "note": "早起搭乘 JR 快速列車先於「南小樽站」下車（2 人單程 ¥1,600），順路先參拜清晨無人的小樽住吉神社。",
         "costJpy": 1600,
-        "map": "JR Otaru Station"
+        "map": "Minami-Otaru Station"
       },
       {
-        "time": "08:35 - 09:20",
+        "time": "08:40 - 09:20",
+        "name": "小樽總鎮守 小樽住吉神社（雪白鳥居參道）",
+        "cat": "景點",
+        "hours": "冬季參拜 06:00–16:00（無休・免費）｜社務所 09:00–17:00",
+        "note": "JR 南小樽站步行 8 分鐘！北海道三大例祭之一的小樽總鎮守，雪白層疊奉納鳥居參道俯瞰小樽港超好拍，09:00 社務所開門可求御朱印與御守；參拜後搭 JR 1 站（3分）或步行至小樽站接續三角市場。",
+        "costJpy": 0,
+        "url": "http://www.otarusumiyoshijinja.or.jp/",
+        "map": "Otaru Sumiyoshi Shrine",
+        "story": "⛩️ 亮點特色：1868 年鎮座的小樽總鎮守，階梯參道沿途排列成排朱紅奉納鳥居，冬季覆雪時回望鳥居與小樽港海景極具震撼力；09:00 社務所開門可領取限定御朱印與精巧御守。"
+      },
+      {
+        "time": "09:40 - 10:20",
         "name": "小樽三角市場（逛逛打卡）",
         "cat": "景點",
         "hours": "07:00–17:00（全年無休）",
@@ -860,7 +881,7 @@
         "map": "小樽三角市場"
       },
       {
-        "time": "09:30 - 10:55",
+        "time": "10:25 - 11:05",
         "name": "【順路再去】舊國鐵手宮線跡地 ＆ 日本銀行舊小樽支店金融資料館",
         "cat": "景點",
         "hours": "冬季 10:00–17:00（週三休，今日週一成人の日免費開館）",
@@ -1195,25 +1216,25 @@
     "area": "登別 ➔ 函館",
     "items": [
       {
-        "time": "06:30 - 08:40",
-        "name": "🚪 晨湯交換 ＆ 早餐 ➔ 08:40 退房過馬路搭道南巴士往 JR 登別站",
+        "time": "07:00 - 10:10",
+        "name": "🚪 晨湯交換 ＆ 早餐 ➔ 10:00 退房過馬路搭道南巴士往 JR 登別站",
         "cat": "交通",
         "hours": "換湯 04:00–09:30 / 早餐 ポプラ 07:00–09:30 / adex 08:00 起（週一二休）",
-        "note": "06:30 男方先泡交換後晨湯、07:30 吃早餐、08:40 退房過馬路 1 分搭道南巴士（不支援 IC 卡），預留約 45 分緩衝穩搭 09:54 北斗 6 號！",
+        "note": "換搭 11:00 北斗 8 號，早上可悠閒泡完男女換湯晨湯＋吃飯店早餐，10:00 退房過馬路至巴士總站搭道南巴士（約 15–20 分，2 人 ¥900）；若當天退房尖峰人潮過多或下大雪，現場請飯店改叫計程車（約 ¥2,500–¥3,000）即可。",
         "costJpy": 900,
         "map": "Hotel Yumoto Noboribetsu"
       },
       {
-        "time": "09:54 - 12:17",
-        "name": "JR 特急北斗 6 號 登別 ➔ 函館（車上補眠 2 小時）",
+        "time": "11:00 - 13:35",
+        "name": "JR 特急北斗 8 號 登別 ➔ 函館（✅ 已訂妥・5 號車 13C/13D 海側・已付 ¥12,460）",
         "cat": "交通",
-        "hours": "每日運行（全車指定席・無休）",
-        "note": "全車指定席現行票價 ¥7,790/人（2 人 ¥15,580），沿途欣賞噴火灣海景。",
-        "costJpy": 15580,
+        "hours": "✅ 已訂妥並付款（¥12,460／2人）｜11:00 登別發 ➔ 13:35 函館着",
+        "note": "【已訂妥並付款・えきねっと特惠 ¥6,230/人，2人 ¥12,460，現省 ¥3,120！】座位：5 號車 13C・13D（海側最前排，遠離廁所且近行李區）。⚠️ 務必攜帶原刷卡實體信用卡，於札幌期間（D3/D4/D6）先在 JR 札幌站指定席售票機領取紙本車票！",
+        "costJpy": 12460,
         "map": "JR Hakodate Station"
       },
       {
-        "time": "12:30 - 12:45",
+        "time": "13:40 - 13:50",
         "name": "Hotel Resol 函館 寄放行李（已訂）",
         "cat": "住宿",
         "hours": "Check-in 15:00 起（可先寄放領行李）/ 免費飲料吧至 24:00（無休）",
@@ -1222,18 +1243,18 @@
         "map": "Hotel Resol Hakodate"
       },
       {
-        "time": "12:55 - 14:15",
+        "time": "13:55 - 15:00",
         "name": "五島軒 本店 雪河亭（百年明治洋食午餐）",
         "cat": "美食",
         "hours": "11:30–15:00（L.O. 14:30）、17:00–20:30（週二休，週五營業）",
-        "note": "可刷卡｜搭 09:54 北斗 6 號後約 12:55 抵達，距 L.O. 14:30 足足有 1.5 小時超從容！十字街站步行 3 分，吃完步行 5 分即達金森紅磚倉庫。（含蟹肉可樂餅配菜預估 ¥5,200）",
+        "note": "建議寄行李後搭計程車 5 分鐘直達（距午餐 L.O. 14:30 尚有 35 分鐘，週五離峰免排隊）；明治百年洋食經典牛肉咖哩與漢堡排（若 JR 遇大雪誤點超過 20 分則順延至 D10 午餐）。（2 人約 ¥4,800）",
         "costJpy": 5200,
         "map": "Gotoken Main Branch Restaurant Sekkatei Hakodate",
         "story": "🍽️ 推薦必點：明治經典英式／法式咖哩、鴨肉咖哩或漢堡排洋食套餐（皆附沙拉、湯品與配菜，豐盛不單調）。\n🏛️ 歷史特色：1879 年創業的函館百年洋食名舖，現存建築完工於約 80 年前並獲指定為國家有形文化財，環境典雅安靜。"
       },
       {
-        "time": "14:30 - 15:50",
-        "name": "金森紅磚倉庫 ＆ 八幡坂 ＆ 元町教堂群・舊公會堂（Pikmin Bloom 迷你漫步）",
+        "time": "15:05 - 16:10",
+        "name": "元町教堂群 ＆ 八幡坂（Pikmin Bloom 迷你漫步）➔ 晚間順逛金森紅磚倉庫點燈",
         "cat": "景點",
         "budgetCat": "美食",
         "hours": "倉庫商場 09:30–19:00 / Winter Lights 日落–22:00 / Pikmin Bloom 2026/12/07 起常設免費",
@@ -1244,11 +1265,11 @@
         "story": "🏛️ 歷史特色：函館是 1859 年日本最早開港三港之一，元町坡道匯聚舊函館區公會堂、哈リストス正教會與金森紅磚倉庫。\n🌱 Pikmin Bloom 彩蛋：2026/12/07 起開跑的常設免費活動，邊逛元町邊滑 5 個特殊地點即可領取限定金色花苗與明信片！"
       },
       {
-        "time": "16:00 - 18:30",
+        "time": "16:15 - 18:00",
         "name": "函館山百萬夜景（纜車來回）",
         "cat": "景點",
         "hours": "冬季纜車 10:00–21:00（強風時可能停駛）",
-        "note": "💡 上去 2F 先抽號碼牌，再去 3F 看夜景！不趕冬花火（改 Day 9 看），從容賞百萬夜景。",
+        "note": "1 月中旬日落約 16:25，16:15 搭纜車上山完美卡位藍調與百萬夜景！下山後 18:05–18:50 順逛金森紅磚倉庫夜間點燈（商場開至 19:00）再前往根室花丸。",
         "costJpy": 3600,
         "map": "Mount Hakodate Ropeway",
         "story": "🏛️ 地理特色：函館地形是少見的「陸連島」（沙洲將火山與陸地相連），左右兩側津輕海峽與函館灣切出對稱雙弧線，加上市區限高無高樓遮擋，造就米其林三星百萬夜景。"
@@ -1526,7 +1547,7 @@
     "area": "札幌",
     "subArea": "札幌站・大通",
     "mealType": "宵夜",
-    "linkedId": "d4-12",
+    "linkedId": "d4-13",
     "hours": "日–四 13:00–24:00 / 五六 13:00–01:00（無休）",
     "name": "芭菲、咖啡、酒、佐藤",
     "day": "D4 宵夜",
@@ -1562,7 +1583,7 @@
     "area": "小樽",
     "subArea": "小樽站前",
     "mealType": "正餐",
-    "linkedId": "d4-4",
+    "linkedId": "d4-5",
     "hours": "11:15–14:30 L.O.、17:00–20:00 L.O.（週二・週三休）",
     "name": "小樽・蕎麦屋 籔半",
     "day": "D4 午餐",
@@ -1574,7 +1595,7 @@
     "area": "小樽",
     "subArea": "堺町通周邊",
     "mealType": "甜點",
-    "linkedId": "d4-6",
+    "linkedId": "d4-7",
     "hours": "10:00–17:00（週二・週三公休）",
     "name": "Un délice (アンデリス) 小樽",
     "day": "D4 下午",
@@ -1634,7 +1655,7 @@
     "area": "札幌",
     "subArea": "薄野・狸小路",
     "mealType": "正餐",
-    "linkedId": "d4-11",
+    "linkedId": "d4-12",
     "hours": "12:00–15:30、17:30–22:30（L.O. 22:00・無休）",
     "name": "Rojiura Curry SAMURAI. さくら店",
     "day": "D4 晚餐",
@@ -1696,7 +1717,7 @@
     "subArea": "小樽運河",
     "day": "D4 傍晚",
     "map": "小樽倉庫No.1",
-    "linkedId": "d4-9",
+    "linkedId": "d4-10",
     "mealType": "宵夜",
     "hours": "11:00–22:00（L.O. 21:00・全年無休，可刷卡）",
     "detail": "小樽運河百年石造倉庫現釀德國啤酒＋小點心暖身（不佔正餐胃口）"
@@ -1896,6 +1917,15 @@
     "mealType": "晚餐",
     "detail": "原 D9 晚餐改選阿佐利本店 A5 壽喜燒，移列備選；全席掘りごたつ個室與活烏賊刺身。",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=魚まさ+五稜郭総本店"
+  },
+  {
+    "id": "bf22",
+    "area": "札幌・中島公園通",
+    "type": "午/晚餐",
+    "name": "MEDICINEMAN（メディスンマン・老辣妹推薦）",
+    "hours": "週一四五 11:30–15:00、17:00–20:30（L.O. 20:00）；週末假日 11:30–20:30（L.O. 20:00）；週二・週三公休",
+    "detail": "老辣妹推薦！2001 年開業在地人氣湯咖哩（4.4★），清澈藥膳香料系湯底溫潤不膩口、蔬菜煎烤不油膩，不可預約，2人約 ¥3,500（注意週二三公休，D6 週三無法排入）。",
+    "map": "Medicineman Sapporo"
   }
 ];
 
@@ -2029,11 +2059,6 @@
     "when": "預計 01/08 (五) 18:30 晚餐｜可線上預約與刷卡，免吹風排隊（含配菜酒水預估 ¥5,000）"
   },
   {
-    "id": "b2",
-    "name": "✅ 已訂妥：定山溪溫泉日歸套票（含河童 Liner 來回＋1日券＋豐平峽溫泉）",
-    "when": "【已訂妥並付款 ¥7,000】01/09 (六) 去程 09:18 薄野 ➔ 10:05 定山溪神社前；回程 17:00 豐平峽 ➔ 18:05 薄野（搭車與泡湯務必出示購票帳號手機電子票，不含毛巾，車內禁食）"
-  },
-  {
     "id": "b4",
     "name": "狸小路 SEIS 居酒屋訂位",
     "when": "預計 01/09 (六) 19:30 餐後喝酒＋小菜續攤｜日本三連休首日週六建議出發前 2–4 週訂位"
@@ -2057,11 +2082,6 @@
     "id": "b11",
     "name": "道南巴士「高速溫泉號」預約（1/14 13:40 札幌➔登別）",
     "when": "預計 01/14 (四) 13:40 札幌站前 7 號發車 ➔ 15:20 直達登別溫泉｜完全預約制（最晚發車前 2 小時，建議提早 1 個月預訂）"
-  },
-  {
-    "id": "b5",
-    "name": "JR 北海道特急指定席（1/15 登別➔函館 09:54 北斗 6 號）",
-    "when": "2026/12/07 14:00 起えきねっと事前受付（12/14 開賣）｜1/14 改搭高速溫泉號，JR 僅需鎖定 1/15 09:54 北斗 6 號（¥7,790/人）"
   },
   {
     "id": "b_asari",
@@ -2873,7 +2893,7 @@
   {
     "key": "交通",
     "label": "🚆 交通 / 行李",
-    "estJpy": 50460,
+    "estJpy": 47340,
     "estTwd": 0,
     "extraEst": [
       {
@@ -3915,10 +3935,74 @@
       `).join('');
     }
 
+    const PRE_TRIP_CHECKLIST = [
+      { id: "pt1",  cat: "📅 出發前 7 天複查", name: "複查需預約／易公休店家最新營業公告", note: "2027/01/01 前後｜重點確認 tocchan cafe（官方 IG 臨時休）、食事処 ながもり、紅葉亭、阿佐利本店、氷雪の門、SEIS、山小屋、tabibitoキッチン" },
+      { id: "pt2",  cat: "📅 出發前 7 天複查", name: "購買日本高速 eSIM / 上網卡（2人）", note: "出發前 2 週｜確認手機支援 eSIM 與啟用步驟，截圖安裝 QR Code" },
+      { id: "pt3",  cat: "📅 出發前 7 天複查", name: "投保海外旅遊平安險＋不便險", note: "出發前 1–2 週｜務必含「冬季大雪班機延誤／行程取消」與「海外突發疾病醫療」" },
+      { id: "pt4",  cat: "📅 出發前 7 天複查", name: "填寫 Visit Japan Web（VJW）", note: "出發前 3–7 天｜完成入境審查與海關申報並截圖 QR Code 離線保存" },
+      { id: "pt5",  cat: "🎫 證件與票券", name: "護照正本（效期 6 個月以上）＋ 影本備份", note: "拍照存雲端與手機相簿備用" },
+      { id: "pt6",  cat: "🎫 證件與票券", name: "刷 JR 北斗 8 號的「同一張實體信用卡」", note: "⚠️ 超關鍵！需持原卡於 D3/D4/D6 在 JR 札幌站指定席售票機先領取 1/15 紙本車票" },
+      { id: "pt7",  cat: "🎫 證件與票券", name: "確認 QuickTrip 帳號登入（1/9 定山溪溫泉套票）", note: "搭車與進豐平峽溫泉須開啟原購票帳號手機電子票畫面，沒電無法使用" },
+      { id: "pt8",  cat: "🎫 證件與票券", name: "Klook 旭川一日遊（1/12）＆ KKday 冰釣（1/13）憑證", note: "截圖電子憑證與集合地點（大通西1丁目 / Lawson 札幌北8條西店）" },
+      { id: "pt9",  cat: "🎫 證件與票券", name: "日幣現金 ＋ 兩張以上海外信用卡", note: "SAMURAI、紅葉亭、大黑屋、函館朝市活蟹與食券機建議備足日幣現金" },
+      { id: "pt10", cat: "🎫 證件與票券", name: "三間飯店訂房確認信離線備份", note: "Hotel Vista 札幌大通、ホテルゆもと登別、Hotel Resol 函館" },
+      { id: "pt11", cat: "🧥 冬季雪地裝備", name: "防滑防水雪靴（或可拆式冰爪／防滑鞋套）", note: "小樽坂道與函館八幡坂冬季結冰極滑，務必穿深紋防滑靴" },
+      { id: "pt12", cat: "🧥 冬季雪地裝備", name: "洋蔥式穿搭（吸濕發熱衣＋中層＋防風防水羽絨）", note: "北海道室內暖氣極強，避免穿太厚無法脫的套頭衫，內層避免純棉悶汗" },
+      { id: "pt13", cat: "🧥 冬季雪地裝備", name: "毛帽、圍巾、防水觸控手套、厚羊毛襪", note: "1/12 四季彩之丘雪上摩托車與 1/13 茨戶川冰釣必備防水防風手套" },
+      { id: "pt14", cat: "🧥 冬季雪地裝備", name: "暖暖包（貼式＋手握＋足底）", note: "1/15 函館山夜景與 1/16 湯之川海邊冬花火抗寒必備" },
+      { id: "pt15", cat: "🧥 冬季雪地裝備", name: "隨身小毛巾 ＋ 保濕乳液／護唇膏／太陽眼鏡", note: "1/9 豐平峽溫泉套票不含毛巾可自備；室內暖氣極乾需保濕；雪地反光防雪盲" },
+      { id: "pt16", cat: "📱 3C・App 與個人物品", name: "行動電源（放隨身手提行李・禁托運）＋ 多孔充電頭", note: "零下低溫手機極易掉電關機；日本插座與台灣雙孔扁插相同免轉接頭" },
+      { id: "pt17", cat: "📱 3C・App 與個人物品", name: "預載交通與旅遊 App（交通卡／離線地圖／叫車）", note: "綁定 Suica/ICOCA、下載札幌/小樽/函館 Google 離線地圖、安裝 GO/Uber 與 Pikmin Bloom" },
+      { id: "pt18", cat: "📱 3C・App 與個人物品", name: "個人常備藥品 ＋ 折疊購物袋 ＋ 隨身煙灰袋", note: "感冒/腸胃/暈車藥；北海道多數街道禁菸，依吸菸區指南使用" }
+    ];
+    let preTripChecked = {};
+    try { preTripChecked = JSON.parse(localStorage.getItem('hkd2027_pretrip') || '{}'); } catch (e) { preTripChecked = {}; }
+
+    function renderPreTripList() {
+      const container = document.getElementById('preTripList');
+      if (!container) return;
+      const done = PRE_TRIP_CHECKLIST.filter(i => preTripChecked[i.id]).length;
+      const prog = document.getElementById('preTripProgressText');
+      if (prog) prog.textContent = `${done} / ${PRE_TRIP_CHECKLIST.length}`;
+      const groups = [];
+      PRE_TRIP_CHECKLIST.forEach(item => {
+        let g = groups.find(x => x.cat === item.cat);
+        if (!g) { g = { cat: item.cat, items: [] }; groups.push(g); }
+        g.items.push(item);
+      });
+      container.innerHTML = groups.map(g => `
+        <div class="space-y-1.5">
+          <div class="text-xs font-extrabold text-emerald-900 bg-emerald-50 px-2.5 py-1 rounded-lg">${g.cat}</div>
+          ${g.items.map(item => {
+            const checked = !!preTripChecked[item.id];
+            return `
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl border ${checked ? 'border-emerald-300 bg-emerald-50/50' : 'border-slate-200 bg-slate-50'} cursor-pointer">
+                <input type="checkbox" data-pretrip-id="${item.id}" ${checked ? 'checked' : ''} class="pretrip-chk mt-0.5 w-5 h-5 accent-emerald-600 rounded shrink-0" />
+                <div class="space-y-0.5">
+                  <div class="text-xs sm:text-sm font-bold ${checked ? 'line-through text-slate-400' : 'text-slate-900'}">${item.name}</div>
+                  <div class="text-[11px] text-slate-600 leading-relaxed">${item.note}</div>
+                </div>
+              </label>
+            `;
+          }).join('')}
+        </div>
+      `).join('');
+    }
+
+    document.addEventListener('change', (e) => {
+      if (e.target && e.target.classList && e.target.classList.contains('pretrip-chk')) {
+        const pid = e.target.dataset.pretripId;
+        preTripChecked[pid] = e.target.checked;
+        try { localStorage.setItem('hkd2027_pretrip', JSON.stringify(preTripChecked)); } catch (err) {}
+        renderPreTripList();
+      }
+    });
+
     function renderBookingList() {
       const container = document.getElementById('bookingList');
       const done = BOOKINGS.filter(b => bookingChecked[b.id]).length;
       document.getElementById('bookingProgressText').textContent = `${done} / ${BOOKINGS.length}`;
+      renderPreTripList();
 
       container.innerHTML = BOOKINGS.map(b => {
         const checked = !!bookingChecked[b.id];
